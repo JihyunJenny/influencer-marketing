@@ -2,7 +2,7 @@
 
 Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` string on the site is listed side by side below for proofreading.
 
-> **Placeholders still to fill in:** `[CONTACT_EMAIL]`, `[AFFILIATE_SIGNUP_LINK]`
+> **Placeholder still to fill in:** `[AFFILIATE_SIGNUP_LINK]`
 
 ## 1. Site Metadata & Landing Page (7 strings)
 
@@ -14,7 +14,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 4 | `landingSubtitle` | 촬영 전에 배정받은 카테고리를 선택해 필수 가이드와 레퍼런스 영상을 확인해 주세요. | Select your assigned category before filming to review the required guidelines and reference videos. |
 | 5 | `landingCategoriesHeading` | 카테고리 선택 | Select a category |
 | 6 | `landingTip` | 모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다. | Every category page includes **Part 1 (Category guide)** and **Part 2 (Common guide)**. |
-| 7 | `footer` | 문의: [CONTACT_EMAIL] | Contact: [CONTACT_EMAIL] |
+| 7 | `footer` | 문의: jenny.seo@yamibuy.com | Contact: jenny.seo@yamibuy.com |
 
 ## 2. UI Labels & Controls (29 strings)
 
@@ -50,7 +50,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 28 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
 | 29 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
-## 3. Categories & Part 1 — 홈 & 주방가전 (Home & Kitchen Appliances) (59 strings)
+## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (83 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -108,13 +108,37 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 52 | `text` | [주방가전] 단순 요리 영상이 아니라 핵심 기능(온도 조절, 열 보존, 분리형 케이블, 팬 2종 등)이 눈에 띄게 시연되었나요? | [Kitchen Appliances] Are the core features (temperature control, heat retention, detachable cord, both pans, etc.) clearly demonstrated rather than just cooking steps? |
 | 53 | `text` | [밀폐진공용기 & 식기] 말로만 설명하지 않고 기능 → 시연 → 일반 제품과의 차이를 눈에 보이게 보여줬나요? | [Vacuum-Seal Airtight Containers & Dishware] Did you visually show "feature → live demo → how it beats regular products" instead of only talking about it? |
 | 54 | `title` | 맘 & 베이비 | Mom & Baby |
-| 55 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
-| 56 | `title` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
-| 57 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
-| 58 | `title` | 브랜딩 | Branding |
-| 59 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 55 | `summary` | 전체 제품 프리뷰 · 아기와 실제 사용 · 강조 포인트 | Full product preview · Real-life use with your baby · Key highlights |
+| 56 | `intro` | 맘 & 베이비 영상이 좋은 성과를 내는 데에는 공통된 이유가 있어요. 성과가 좋았던 영상들은 **구매한 제품을 처음에 한 번에 보여주고**, 이어서 **내 아기와 함께 실제로 사용하는 모습**을 보여줍니다. 시청자가 *"우리 아이에게도 똑같은 제품을 사주고 싶다"*고 느끼게 만드는 것이 목표예요. | Top-performing Mom & Baby videos share a clear formula. The best videos **show all the purchased products together right at the start**, then follow up with **real-life scenes using them with your own baby**. The goal is to make viewers think, *"I want to buy this exact same product for my child too."* |
+| 57 | `videoNote` | 여러 레퍼런스 중 아기와 함께 제품을 실제로 사용하는 장면만 모아 편집 | Edited compilation of real-life product-use scenes with babies from multiple references |
+| 58 | `title` | 1. 오프닝: 구매한 제품 전체 프리뷰 = 훅 | 1. Opening: Full Product Preview = Hook |
+| 59 | `item` | 영상 초반에 이번 영상에서 소개할 **제품을 한 번에 모두 보여주세요.** 어떤 제품이 나올지 미리 보여주는 것 자체가 훅이 됩니다. | At the beginning of the video, **show all the products you'll feature at once.** Previewing what's coming up acts as the hook itself. |
+| 60 | `item` | 이 프리뷰는 **YAMI 박스 언박싱과 함께** 보여주세요. (공통 가이드 ① 언박싱: 영상 시작 10초 이내) | Show this preview **alongside your YAMI box unboxing**. (Common guide ① Unboxing: within the first 10 seconds) |
+| 61 | `title` | 2. 내 아기와 함께 실제로 사용하기 | 2. Real-Life Use With Your Baby |
+| 62 | `item` | 제품을 나열하는 데서 끝내지 말고, **아기와 함께 직접 사용하는 장면**을 보여주세요. (이유식 먹이기, 간식 주기, 목욕·스킨케어 등) | Don't stop at lining up the products—show **scenes actually using them with your baby** (feeding baby food, giving snacks, bath time, skincare, etc.). |
+| 63 | `item` | 아기의 반응과 엄마·아빠가 느끼는 편리함이 자연스럽게 담기도록 촬영해 주세요. | Film naturally so both your baby's reactions and how convenient the product is for parents come through. |
+| 64 | `item` | 제품의 권장 월령과 사용법에 맞게 사용해 주세요. | Please use each product according to its recommended age range (months) and instructions. |
+| 65 | `title` | 3. 이렇게 강조해 주세요 | 3. Key Points to Highlight |
+| 66 | `item` | 강조 포인트 | What to highlight |
+| 67 | `item` | 이렇게 보여주세요 (예시) | How to show it (examples) |
+| 68 | `item` | 미국에서 믿을 수 있는 한국 육아용품 구하기가 어렵다 | Hard to find trustworthy Korean baby products in the U.S. |
+| 69 | `item` | "미국에서는 믿고 먹일 한국 이유식/육아템 찾기가 정말 어려운데, YAMI에는 다 있어요"처럼 실제 경험을 이야기하기 | Share your real experience—e.g., "It's so hard to find Korean baby food and baby essentials you can trust in the U.S., and YAMI has everything." |
+| 70 | `item` | 깨끗한 성분 | Clean ingredients |
+| 71 | `item` | 이유식·간식의 **성분표를 클로즈업**하고, 어떤 점이 안심되는지 설명하기 | Get a **close-up of the ingredient label** on the baby food or snacks and explain what gives you peace of mind |
+| 72 | `item` | 실제로 얻는 베네핏 | Real-life benefits |
+| 73 | `item` | 아기가 잘 먹는 모습, 육아가 편해지는 순간 등 아기와 함께하는 장면 속에서 보여주기 | Show it right inside moments with your baby—like your baby happily eating or moments when parenting gets easier |
+| 74 | `item` | 왜 YAMI인가 | Why YAMI |
+| 75 | `item` | 미국에서 구하기 어려운 한국·일본 육아용품의 다양한 셀렉션 + 경쟁력 있는 가격 (공통 가이드 ③) | Wide product selection of hard-to-find Korean & Japanese baby products in the U.S. + competitive pricing (Common guide ③) |
+| 76 | `keyPoint` | 전체 제품 프리뷰(훅) → 내 아기와 실제 사용 → "우리 아이에게도 사주고 싶다". 제품의 장점과 함께 'YAMI에서 사야 하는 이유'를 꼭 연결해 주세요. | Full product preview (hook) → real-life use with your baby → "I want to buy this for my child too." Always connect the product's strengths to why shoppers should buy on YAMI. |
+| 77 | `text` | 영상 초반(10초 이내) YAMI 박스 언박싱과 함께 구매한 제품 전체 프리뷰를 훅으로 보여줬나요? | Did you open with a full product preview as your hook alongside the YAMI box unboxing (within the first 10 seconds)? |
+| 78 | `text` | 권장 월령과 사용법에 맞게 내 아기와 함께 실제로 사용하는 장면(반응·편리함)을 담았나요? | Did you film real-life use with your baby (reactions and convenience) following the recommended age range (months) and instructions? |
+| 79 | `text` | 이유식·간식의 성분표 클로즈업, 실제 베네핏, 그리고 YAMI에서 사야 하는 이유(한국·일본 육아용품 셀렉션 & 가격)를 함께 연결했나요? | Did you include a close-up of the ingredient label, real-life benefits, and why to buy on YAMI (Korean & Japanese baby product selection and pricing)? |
+| 80 | `title` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
+| 81 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 82 | `title` | 브랜딩 | Branding |
+| 83 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
 
-## 4. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (49 strings)
+## 5. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (49 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|

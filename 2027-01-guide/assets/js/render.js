@@ -127,6 +127,23 @@
 
   function formatInline(pair) {
     var raw = escapeHtml(t(pair));
+    /* Markdown-style links: [label](href) */
+    raw = raw.replace(
+      /\[([^\]]+)\]\(([^)]+)\)/g,
+      function (_, label, href) {
+        var resolvedHref = href;
+        if (/^[a-z0-9\-]+\.html(?:#[a-z0-9\-]+)?$/i.test(href)) {
+          var parts = href.split("#");
+          resolvedHref = buildPageHref(parts[0]) + (parts[1] ? "#" + parts[1] : "");
+        }
+        return '<a class="inline-link" href="' + resolvedHref + '">' + label + "</a>";
+      }
+    );
+    /* Auto-link bare email addresses as mailto: */
+    raw = raw.replace(
+      /(^|[\s:(])([a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,})/g,
+      '$1<a class="inline-link" href="mailto:$2">$2</a>'
+    );
     /* Bold: **text** */
     raw = raw.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
     /* Italic: *text* */
@@ -262,6 +279,39 @@
     appEl.appendChild(frag);
   }
 
+  /* ---------- Shared Video Block Renderer ---------- */
+  function createVideoBlock(videos, videoNote) {
+    var vBlock = el("div", "video-block");
+    var vHead = el("div", "video-block-head");
+    var vLabel = el("span", "video-block-label");
+    vLabel.appendChild(el("span", "video-dot"));
+    vLabel.appendChild(document.createTextNode(t(data.ui.referenceVideo)));
+    vHead.appendChild(vLabel);
+
+    if (videoNote) {
+      vHead.appendChild(el("span", "video-note", escapeHtml(t(videoNote))));
+    }
+    vBlock.appendChild(vHead);
+
+    var vGrid = el("div", "video-grid" + (videos.length > 1 ? " is-multi" : ""));
+    videos.forEach(function (vid, idx) {
+      var item = el("div", "video-item");
+      if (vid.label) {
+        item.appendChild(el("div", "video-item-label", escapeHtml(t(vid.label))));
+      } else if (videos.length > 1) {
+        item.appendChild(
+          el("div", "video-item-label", escapeHtml(t(data.ui.videoClipLabel) + " " + (idx + 1)))
+        );
+      }
+      var videoEl = getOrCreateVideo(vid.src);
+      videoEl.textContent = t(data.ui.videoUnsupported);
+      item.appendChild(videoEl);
+      vGrid.appendChild(item);
+    });
+    vBlock.appendChild(vGrid);
+    return vBlock;
+  }
+
   /* ---------- Render Section Card (shared by Part 1 & Part 2) ---------- */
   function renderSectionCard(sec) {
     var card = el("article", "guide-card");
@@ -282,35 +332,7 @@
 
     /* Reference Videos */
     if (sec.videos && sec.videos.length > 0) {
-      var vBlock = el("div", "video-block");
-      var vHead = el("div", "video-block-head");
-      var vLabel = el("span", "video-block-label");
-      vLabel.appendChild(el("span", "video-dot"));
-      vLabel.appendChild(document.createTextNode(t(data.ui.referenceVideo)));
-      vHead.appendChild(vLabel);
-
-      if (sec.videoNote) {
-        vHead.appendChild(el("span", "video-note", escapeHtml(t(sec.videoNote))));
-      }
-      vBlock.appendChild(vHead);
-
-      var vGrid = el("div", "video-grid" + (sec.videos.length > 1 ? " is-multi" : ""));
-      sec.videos.forEach(function (vid, idx) {
-        var item = el("div", "video-item");
-        if (vid.label) {
-          item.appendChild(el("div", "video-item-label", escapeHtml(t(vid.label))));
-        } else if (sec.videos.length > 1) {
-          item.appendChild(
-            el("div", "video-item-label", escapeHtml(t(data.ui.videoClipLabel) + " " + (idx + 1)))
-          );
-        }
-        var videoEl = getOrCreateVideo(vid.src);
-        videoEl.textContent = t(data.ui.videoUnsupported);
-        item.appendChild(videoEl);
-        vGrid.appendChild(item);
-      });
-      vBlock.appendChild(vGrid);
-      card.appendChild(vBlock);
+      card.appendChild(createVideoBlock(sec.videos, sec.videoNote));
     }
 
     /* Optional lead paragraph */
@@ -628,9 +650,20 @@
     part1.appendChild(p1Head);
 
     if (category.status === "ready" && category.sections && category.sections.length > 0) {
+      if (category.videos && category.videos.length > 0) {
+        var vCard = el("div", "guide-card part-video-card");
+        vCard.appendChild(createVideoBlock(category.videos, category.videoNote));
+        part1.appendChild(vCard);
+      }
       category.sections.forEach(function (sec) {
         part1.appendChild(renderSectionCard(sec));
       });
+      if (category.keyPoint) {
+        var partKp = el("div", "key-point-box part-key-point");
+        partKp.appendChild(el("div", "key-point-label", escapeHtml(t(data.ui.keyPoint))));
+        partKp.appendChild(el("p", "key-point-text", formatInline(category.keyPoint)));
+        part1.appendChild(partKp);
+      }
     } else {
       var soonCard = el("div", "coming-soon-card");
       soonCard.appendChild(

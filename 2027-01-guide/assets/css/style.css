@@ -1031,6 +1031,25 @@ button {
   border-top: 1px solid var(--border);
 }
 
+.inline-link {
+  color: var(--accent-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.inline-link:hover {
+  color: var(--accent);
+}
+
+.part-video-card {
+  margin-bottom: 16px;
+}
+
+.part-key-point {
+  margin-top: 16px;
+}
+
 /* ==========================================================================
    Responsive Enhancements (Tablet & Desktop, up to 1280px+)
    ========================================================================== */

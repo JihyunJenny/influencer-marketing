@@ -32,8 +32,8 @@ window.GUIDE_CONTENT = {
       en: "Every category page includes **Part 1 (Category guide)** and **Part 2 (Common guide)**."
     },
     footer: {
-      ko: "문의: [CONTACT_EMAIL]",
-      en: "Contact: [CONTACT_EMAIL]"
+      ko: "문의: jenny.seo@yamibuy.com",
+      en: "Contact: jenny.seo@yamibuy.com"
     }
   },
 
@@ -411,17 +411,150 @@ window.GUIDE_CONTENT = {
     {
       id: "mom-baby",
       href: "mom-baby.html",
-      status: "coming-soon",
+      status: "ready",
       title: {
         ko: "맘 & 베이비",
         en: "Mom & Baby"
       },
       summary: {
-        ko: "카테고리 가이드 준비 중입니다",
-        en: "Category guide coming soon"
+        ko: "전체 제품 프리뷰 · 아기와 실제 사용 · 강조 포인트",
+        en: "Full product preview · Real-life use with your baby · Key highlights"
       },
-      sections: [],
-      checklist: []
+      intro: {
+        ko: "맘 & 베이비 영상이 좋은 성과를 내는 데에는 공통된 이유가 있어요. 성과가 좋았던 영상들은 **구매한 제품을 처음에 한 번에 보여주고**, 이어서 **내 아기와 함께 실제로 사용하는 모습**을 보여줍니다. 시청자가 *\"우리 아이에게도 똑같은 제품을 사주고 싶다\"*고 느끼게 만드는 것이 목표예요.",
+        en: "Top-performing Mom & Baby videos share a clear formula. The best videos **show all the purchased products together right at the start**, then follow up with **real-life scenes using them with your own baby**. The goal is to make viewers think, *\"I want to buy this exact same product for my child too.\"*"
+      },
+      videoNote: {
+        ko: "여러 레퍼런스 중 아기와 함께 제품을 실제로 사용하는 장면만 모아 편집",
+        en: "Edited compilation of real-life product-use scenes with babies from multiple references"
+      },
+      videos: [
+        {
+          src: "assets/videos/mom-baby/momandbaby-ref.mp4"
+        }
+      ],
+      sections: [
+        {
+          id: "mb-opening",
+          title: {
+            ko: "1. 오프닝: 구매한 제품 전체 프리뷰 = 훅",
+            en: "1. Opening: Full Product Preview = Hook"
+          },
+          bullets: [
+            {
+              ko: "영상 초반에 이번 영상에서 소개할 **제품을 한 번에 모두 보여주세요.** 어떤 제품이 나올지 미리 보여주는 것 자체가 훅이 됩니다.",
+              en: "At the beginning of the video, **show all the products you'll feature at once.** Previewing what's coming up acts as the hook itself."
+            },
+            {
+              ko: "이 프리뷰는 **YAMI 박스 언박싱과 함께** 보여주세요. (공통 가이드 ① 언박싱: 영상 시작 10초 이내)",
+              en: "Show this preview **alongside your YAMI box unboxing**. (Common guide ① Unboxing: within the first 10 seconds)"
+            }
+          ]
+        },
+        {
+          id: "mb-real-use",
+          title: {
+            ko: "2. 내 아기와 함께 실제로 사용하기",
+            en: "2. Real-Life Use With Your Baby"
+          },
+          bullets: [
+            {
+              ko: "제품을 나열하는 데서 끝내지 말고, **아기와 함께 직접 사용하는 장면**을 보여주세요. (이유식 먹이기, 간식 주기, 목욕·스킨케어 등)",
+              en: "Don't stop at lining up the products—show **scenes actually using them with your baby** (feeding baby food, giving snacks, bath time, skincare, etc.)."
+            },
+            {
+              ko: "아기의 반응과 엄마·아빠가 느끼는 편리함이 자연스럽게 담기도록 촬영해 주세요.",
+              en: "Film naturally so both your baby's reactions and how convenient the product is for parents come through."
+            },
+            {
+              ko: "제품의 권장 월령과 사용법에 맞게 사용해 주세요.",
+              en: "Please use each product according to its recommended age range (months) and instructions."
+            }
+          ]
+        },
+        {
+          id: "mb-highlights",
+          title: {
+            ko: "3. 이렇게 강조해 주세요",
+            en: "3. Key Points to Highlight"
+          },
+          table: {
+            headers: [
+              { ko: "강조 포인트", en: "What to highlight" },
+              { ko: "이렇게 보여주세요 (예시)", en: "How to show it (examples)" }
+            ],
+            rows: [
+              [
+                {
+                  ko: "미국에서 믿을 수 있는 한국 육아용품 구하기가 어렵다",
+                  en: "Hard to find trustworthy Korean baby products in the U.S."
+                },
+                {
+                  ko: "\"미국에서는 믿고 먹일 한국 이유식/육아템 찾기가 정말 어려운데, YAMI에는 다 있어요\"처럼 실제 경험을 이야기하기",
+                  en: "Share your real experience—e.g., \"It's so hard to find Korean baby food and baby essentials you can trust in the U.S., and YAMI has everything.\""
+                }
+              ],
+              [
+                {
+                  ko: "깨끗한 성분",
+                  en: "Clean ingredients"
+                },
+                {
+                  ko: "이유식·간식의 **성분표를 클로즈업**하고, 어떤 점이 안심되는지 설명하기",
+                  en: "Get a **close-up of the ingredient label** on the baby food or snacks and explain what gives you peace of mind"
+                }
+              ],
+              [
+                {
+                  ko: "실제로 얻는 베네핏",
+                  en: "Real-life benefits"
+                },
+                {
+                  ko: "아기가 잘 먹는 모습, 육아가 편해지는 순간 등 아기와 함께하는 장면 속에서 보여주기",
+                  en: "Show it right inside moments with your baby—like your baby happily eating or moments when parenting gets easier"
+                }
+              ],
+              [
+                {
+                  ko: "왜 YAMI인가",
+                  en: "Why YAMI"
+                },
+                {
+                  ko: "미국에서 구하기 어려운 한국·일본 육아용품의 다양한 셀렉션 + 경쟁력 있는 가격 (공통 가이드 ③)",
+                  en: "Wide product selection of hard-to-find Korean & Japanese baby products in the U.S. + competitive pricing (Common guide ③)"
+                }
+              ]
+            ]
+          }
+        }
+      ],
+      keyPoint: {
+        ko: "전체 제품 프리뷰(훅) → 내 아기와 실제 사용 → \"우리 아이에게도 사주고 싶다\". 제품의 장점과 함께 'YAMI에서 사야 하는 이유'를 꼭 연결해 주세요.",
+        en: "Full product preview (hook) → real-life use with your baby → \"I want to buy this for my child too.\" Always connect the product's strengths to why shoppers should buy on YAMI."
+      },
+      checklist: [
+        {
+          id: "mb-chk-1",
+          text: {
+            ko: "영상 초반(10초 이내) YAMI 박스 언박싱과 함께 구매한 제품 전체 프리뷰를 훅으로 보여줬나요?",
+            en: "Did you open with a full product preview as your hook alongside the YAMI box unboxing (within the first 10 seconds)?"
+          }
+        },
+        {
+          id: "mb-chk-2",
+          text: {
+            ko: "권장 월령과 사용법에 맞게 내 아기와 함께 실제로 사용하는 장면(반응·편리함)을 담았나요?",
+            en: "Did you film real-life use with your baby (reactions and convenience) following the recommended age range (months) and instructions?"
+          }
+        },
+        {
+          id: "mb-chk-3",
+          text: {
+            ko: "이유식·간식의 성분표 클로즈업, 실제 베네핏, 그리고 YAMI에서 사야 하는 이유(한국·일본 육아용품 셀렉션 & 가격)를 함께 연결했나요?",
+            en: "Did you include a close-up of the ingredient label, real-life benefits, and why to buy on YAMI (Korean & Japanese baby product selection and pricing)?"
+          }
+        }
+      ]
     },
     {
       id: "beauty-personal-care",
