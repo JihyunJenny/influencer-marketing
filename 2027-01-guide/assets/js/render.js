@@ -739,6 +739,19 @@
     p2Head.appendChild(el("p", "part-intro", formatInline(data.common.intro)));
     part2.appendChild(p2Head);
 
+    /* Ground Rule Callout (top of Part 2, right after intro and before ①) */
+    if (data.common.groundRule) {
+      var gr = el("div", "ground-rule-box");
+      gr.id = "common-ground-rule";
+      gr.appendChild(el("h3", "ground-rule-title", escapeHtml(t(data.common.groundRule.title))));
+      var grUl = el("ul", "guide-list");
+      data.common.groundRule.bullets.forEach(function (b) {
+        grUl.appendChild(el("li", "", formatInline(b)));
+      });
+      gr.appendChild(grUl);
+      part2.appendChild(gr);
+    }
+
     data.common.sections.forEach(function (sec) {
       part2.appendChild(renderSectionCard(sec));
     });

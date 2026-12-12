@@ -762,6 +762,26 @@ window.GUIDE_CONTENT = {
       ko: "이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *\"이 제품은 YAMI에서 사야겠다\"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤는 선택입니다. **설날, 블랙프라이데이 등 프로모션 캠페인에 배정되셨다면 [프로모션 캠페인 가이드](campaign.html)도 꼭 확인해 주세요.**",
       en: "The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *\"I need to buy this on YAMI.\"* Below, ①–④ are required and ⑤ is optional. **If you're assigned to a promotional campaign like Lunar New Year (Seollal) or Black Friday, be sure to check the [Promotional Campaigns Guide](campaign.html) as well.**"
     },
+    groundRule: {
+      title: {
+        ko: "🗣️ 기본 원칙: 한국어 콘텐츠",
+        en: "🗣️ Ground rule: Korean-language content"
+      },
+      bullets: [
+        {
+          ko: "모든 영상은 **한국어로 말하는 콘텐츠**여야 합니다. (멘트, 내레이션 모두 한국어)",
+          en: "Every video must be **Korean**-speaking content. All talking and narration should be in **Korean**."
+        },
+        {
+          ko: "영어를 추가하고 싶다면 **EN 자막(EN caption)**으로만 넣어주세요.",
+          en: "If you want to include English, add it **only as English captions (EN captions)**."
+        },
+        {
+          ko: "자막은 영어로 추가할 수 있지만, 영상 자체는 꼭 한국어로 진행해 주세요.",
+          en: "English captions are welcome, but the video itself must be spoken in **Korean**."
+        }
+      ]
+    },
     sections: [
       {
         id: "common-unboxing",
@@ -962,6 +982,13 @@ window.GUIDE_CONTENT = {
       }
     ],
     checklist: [
+      {
+        id: "common-chk-0",
+        text: {
+          ko: "영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만)",
+          en: "Is all speaking in the video in Korean? (English only as EN captions)"
+        }
+      },
       {
         id: "common-chk-1",
         text: {
