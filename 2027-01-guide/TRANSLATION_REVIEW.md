@@ -54,7 +54,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 31 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
 | 32 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
-## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (83 strings)
+## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (91 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -87,60 +87,68 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 27 | `item` | 팬별로 어울리는 요리를 하나씩 만들며 차이점 보여주기 | Making one dish suited to each pan to show how they differ |
 | 28 | `keyPoint` | 요리 영상이 아니라 '기능 시연' 영상입니다. | This isn't a cooking video—it's a feature demo video. |
 | 29 | `title` | 1-3. 밀폐진공용기 & 식기 | 1-3. Vacuum-Seal Airtight Containers & Dishware |
-| 30 | `item` | 단순히 음식을 담는 장면이 아니라, **일반 용기·식기와 비교했을 때 어떤 불편함을 해결해 주는지** 보여주세요. | Don't just show food going into a container—show **what everyday frustrations it solves compared to regular containers and dishware**. |
-| 31 | `item` | **말로만 설명하지 말고, 눈에 보이게 시연해 주세요.** 레퍼런스 영상을 참고해 각 기능이 실제로 눈에 띄도록 촬영해 주세요. | **Don't just explain it—demonstrate it visually.** Check the reference video and film each feature so it clearly stands out on screen. |
-| 32 | `item` | 기능 | Feature |
-| 33 | `item` | 이렇게 보여주세요 | How to show it |
-| 34 | `item` | 밀봉·진공 기술 | Vacuum-seal technology |
-| 35 | `item` | **김 봉지를 넣고** 공기가 빠지며 봉지가 쪼그라드는 장면 → 공기를 완벽하게 빼서 신선 식품을 더 오래 보관 | **Place a seaweed snack pack inside** and show it shrinking as the air gets pumped out → removes air completely to keep fresh food fresher longer |
-| 36 | `item` | 신선함 유지 | Freshness retention |
-| 37 | `item` | (가능하면) 같은 재료를 **이 용기 vs 일반 용기**에 넣고 며칠 뒤 상태를 비교하는 Before & After | (If possible) A before-and-after comparing the same ingredient stored in **this container vs. a regular container** after a few days |
-| 38 | `item` | 밀폐력 | Leakproof seal |
-| 39 | `item` | **물을 넣고 흔들어도** 새지 않는 장면 | **Filling it with water and shaking it** to show zero leaks |
-| 40 | `item` | 전면 유리 (뚜껑 포함) | Full glass body (including lid) |
-| 41 | `item` | 밖에서도 내용물이 잘 보이는 장면 | A clear view of what's inside from the outside |
-| 42 | `item` | 전자레인지 사용 가능 | Microwave safe |
-| 43 | `item` | 용기째 그대로 전자레인지에 돌리는 장면 | Putting the container straight into the microwave |
-| 44 | `item` | 식기세척기 사용 가능 | Dishwasher safe |
-| 45 | `item` | 용기와 식기를 식기세척기에 넣는 장면 | Loading the containers and dishware into the dishwasher |
-| 46 | `item` | 다양한 사이즈 | Multiple sizes |
-| 47 | `item` | 사이즈별로 나란히 놓거나 겹쳐 쌓은 장면 | Lining up the different sizes side by side or stacking them neatly |
-| 48 | `item` | 심플한 구조 = 쉬운 세척 | Simple design = easy to wash |
-| 49 | `item` | 분리하고 세척하는 간단한 과정 | A quick clip of taking the parts apart and washing them effortlessly |
-| 50 | `keyPoint` | "기능 → 시연 → 일반 제품과의 차이"를 한 번에 보여주세요. | Show "feature → live demo → how it beats regular products" all at once. |
-| 51 | `text` | [헤트라스] 언박싱 후 실제 사용 공간에 배치하고, 패키지 디자인이 인테리어 소품처럼 보이게 촬영했나요? | [Hetras] After unboxing, did you place each item in its real-life space so the packaging shines as decor? |
-| 52 | `text` | [주방가전] 단순 요리 영상이 아니라 핵심 기능(온도 조절, 열 보존, 분리형 케이블, 팬 2종 등)이 눈에 띄게 시연되었나요? | [Kitchen Appliances] Are the core features (temperature control, heat retention, detachable cord, both pans, etc.) clearly demonstrated rather than just cooking steps? |
-| 53 | `text` | [밀폐진공용기 & 식기] 말로만 설명하지 않고 기능 → 시연 → 일반 제품과의 차이를 눈에 보이게 보여줬나요? | [Vacuum-Seal Airtight Containers & Dishware] Did you visually show "feature → live demo → how it beats regular products" instead of only talking about it? |
-| 54 | `title` | 맘 & 베이비 | Mom & Baby |
-| 55 | `summary` | 전체 제품 프리뷰 · 아기와 실제 사용 · 강조 포인트 | Full product preview · Real-life use with your baby · Key highlights |
-| 56 | `intro` | 맘 & 베이비 영상이 좋은 성과를 내는 데에는 공통된 이유가 있어요. 성과가 좋았던 영상들은 **구매한 제품을 처음에 한 번에 보여주고**, 이어서 **내 아기와 함께 실제로 사용하는 모습**을 보여줍니다. 시청자가 *"우리 아이에게도 똑같은 제품을 사주고 싶다"*고 느끼게 만드는 것이 목표예요. | Top-performing Mom & Baby videos share a clear formula. The best videos **show all the purchased products together right at the start**, then follow up with **real-life scenes using them with your own baby**. The goal is to make viewers think, *"I want to buy this exact same product for my child too."* |
-| 57 | `videoNote` | 여러 레퍼런스 중 아기와 함께 제품을 실제로 사용하는 장면만 모아 편집 | Edited compilation of real-life product-use scenes with babies from multiple references |
-| 58 | `title` | 1. 오프닝: 구매한 제품 전체 프리뷰 = 훅 | 1. Opening: Full Product Preview = Hook |
-| 59 | `item` | 영상 초반에 이번 영상에서 소개할 **제품을 한 번에 모두 보여주세요.** 어떤 제품이 나올지 미리 보여주는 것 자체가 훅이 됩니다. | At the beginning of the video, **show all the products you'll feature at once.** Previewing what's coming up acts as the hook itself. |
-| 60 | `item` | 이 프리뷰는 **YAMI 박스 언박싱과 함께** 보여주세요. (공통 가이드 ① 언박싱: 영상 시작 10초 이내) | Show this preview **alongside your YAMI box unboxing**. (Common guide ① Unboxing: within the first 10 seconds) |
-| 61 | `title` | 2. 내 아기와 함께 실제로 사용하기 | 2. Real-Life Use With Your Baby |
-| 62 | `item` | 제품을 나열하는 데서 끝내지 말고, **아기와 함께 직접 사용하는 장면**을 보여주세요. (이유식 먹이기, 간식 주기, 목욕·스킨케어 등) | Don't stop at lining up the products—show **scenes actually using them with your baby** (feeding baby food, giving snacks, bath time, skincare, etc.). |
-| 63 | `item` | 아기의 반응과 엄마·아빠가 느끼는 편리함이 자연스럽게 담기도록 촬영해 주세요. | Film naturally so both your baby's reactions and how convenient the product is for parents come through. |
-| 64 | `item` | 제품의 권장 월령과 사용법에 맞게 사용해 주세요. | Please use each product according to its recommended age range (months) and instructions. |
-| 65 | `title` | 3. 이렇게 강조해 주세요 | 3. Key Points to Highlight |
-| 66 | `item` | 강조 포인트 | What to highlight |
-| 67 | `item` | 이렇게 보여주세요 (예시) | How to show it (examples) |
-| 68 | `item` | 미국에서 믿을 수 있는 한국 육아용품 구하기가 어렵다 | Hard to find trustworthy Korean baby products in the U.S. |
-| 69 | `item` | "미국에서는 믿고 먹일 한국 이유식/육아템 찾기가 정말 어려운데, YAMI에는 다 있어요"처럼 실제 경험을 이야기하기 | Share your real experience—e.g., "It's so hard to find Korean baby food and baby essentials you can trust in the U.S., and YAMI has everything." |
-| 70 | `item` | 깨끗한 성분 | Clean ingredients |
-| 71 | `item` | 이유식·간식의 **성분표를 클로즈업**하고, 어떤 점이 안심되는지 설명하기 | Get a **close-up of the ingredient label** on the baby food or snacks and explain what gives you peace of mind |
-| 72 | `item` | 실제로 얻는 베네핏 | Real-life benefits |
-| 73 | `item` | 아기가 잘 먹는 모습, 육아가 편해지는 순간 등 아기와 함께하는 장면 속에서 보여주기 | Show it right inside moments with your baby—like your baby happily eating or moments when parenting gets easier |
-| 74 | `item` | 왜 YAMI인가 | Why YAMI |
-| 75 | `item` | 미국에서 구하기 어려운 한국·일본 육아용품의 다양한 셀렉션 + 경쟁력 있는 가격 (공통 가이드 ③) | Wide product selection of hard-to-find Korean & Japanese baby products in the U.S. + competitive pricing (Common guide ③) |
-| 76 | `keyPoint` | 전체 제품 프리뷰(훅) → 내 아기와 실제 사용 → "우리 아이에게도 사주고 싶다". 제품의 장점과 함께 'YAMI에서 사야 하는 이유'를 꼭 연결해 주세요. | Full product preview (hook) → real-life use with your baby → "I want to buy this for my child too." Always connect the product's strengths to why shoppers should buy on YAMI. |
-| 77 | `text` | 영상 초반(10초 이내) YAMI 박스 언박싱과 함께 구매한 제품 전체 프리뷰를 훅으로 보여줬나요? | Did you open with a full product preview as your hook alongside the YAMI box unboxing (within the first 10 seconds)? |
-| 78 | `text` | 권장 월령과 사용법에 맞게 내 아기와 함께 실제로 사용하는 장면(반응·편리함)을 담았나요? | Did you film real-life use with your baby (reactions and convenience) following the recommended age range (months) and instructions? |
-| 79 | `text` | 이유식·간식의 성분표 클로즈업, 실제 베네핏, 그리고 YAMI에서 사야 하는 이유(한국·일본 육아용품 셀렉션 & 가격)를 함께 연결했나요? | Did you include a close-up of the ingredient label, real-life benefits, and why to buy on YAMI (Korean & Japanese baby product selection and pricing)? |
-| 80 | `title` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
-| 81 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
-| 82 | `title` | 브랜딩 | Branding |
-| 83 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 30 | `heading` | 네오플램(Neoflam) 전용 밀폐용기: 제품 특징 | Neoflam Dedicated Airtight Containers: Product Features |
+| 31 | `item` | 전용 펌프를 활용한 진공 밀봉 기술로 용기 내부의 공기를 효과적으로 제거하여 식재료의 신선함을 오래 유지합니다. | Vacuum-seal technology using a dedicated vacuum pump effectively removes air inside the container to keep ingredients fresh longer. |
+| 32 | `item` | 고품질 내열 유리 소재로 제작되어 전자레인지에 직접 데울 수 있어 일상적인 조리 및 가온 니즈를 충족합니다. | Made with high-quality heat-resistant glass, it can go straight into the microwave for everyday cooking and reheating needs. |
+| 33 | `item` | 밀봉 링과 튼튼한 잠금 장치 설계로 뒤집어도 국물이 새지 않아 안심하고 휴대할 수 있습니다. | Designed with a sealing ring and sturdy locking clips so liquids won't leak even when flipped upside down, making it safe to carry anywhere. |
+| 34 | `item` | 매끄러운 유리 표면은 기름때가 잘 끼지 않아 세척이 간편하고 냄새 배임이 적습니다. | The smooth glass surface resists grease buildup, making it easy to clean and less prone to lingering odors. |
+| 35 | `item` | 심플하고 깔끔한 투명 디자인으로 냉장고 내부를 한눈에 알아보기 쉽게 정돈할 수 있습니다. | The simple, clean transparent design keeps your fridge neatly organized so you can see everything at a glance. |
+| 36 | `note` | **레퍼런스 영상을 참고해, 위 특징을 말로만 설명하지 말고 모두 화면으로 보여주세요.** 촬영 방법은 아래 표를 참고해 주세요. | **Check the reference video and visually show every feature above on screen instead of only talking about them.** Refer to the table below for how to film each one. |
+| 37 | `item` | 단순히 음식을 담는 장면이 아니라, **일반 용기·식기와 비교했을 때 어떤 불편함을 해결해 주는지** 보여주세요. | Don't just show food going into a container—show **what everyday frustrations it solves compared to regular containers and dishware**. |
+| 38 | `item` | **말로만 설명하지 말고, 눈에 보이게 시연해 주세요.** 레퍼런스 영상을 참고해 각 기능이 실제로 눈에 띄도록 촬영해 주세요. | **Don't just explain it—demonstrate it visually.** Check the reference video and film each feature so it clearly stands out on screen. |
+| 39 | `item` | 기능 | Feature |
+| 40 | `item` | 이렇게 보여주세요 | How to show it |
+| 41 | `item` | 밀봉·진공 기술 | Vacuum-seal technology |
+| 42 | `item` | **김 봉지를 넣고 전용 펌프로 공기를 빼면** 봉지가 쪼그라드는 장면 → 공기를 완벽하게 빼서 신선 식품을 더 오래 보관 | **Place a seaweed snack pack inside and pump out the air with the dedicated vacuum pump** so the pack shrinks → removes air completely to keep fresh food fresher longer |
+| 43 | `item` | 신선함 유지 | Freshness retention |
+| 44 | `item` | (가능하면) 같은 재료를 **이 용기 vs 일반 용기**에 넣고 며칠 뒤 상태를 비교하는 Before & After | (If possible) A before-and-after comparing the same ingredient stored in **this container vs. a regular container** after a few days |
+| 45 | `item` | 밀폐력 | Leakproof seal |
+| 46 | `item` | **물을 넣고 흔들어도** 새지 않는 장면 | **Filling it with water and shaking it** to show zero leaks |
+| 47 | `item` | 전면 유리 (뚜껑 포함) | Full glass body (including lid) |
+| 48 | `item` | 밖에서도 내용물이 잘 보이는 장면 | A clear view of what's inside from the outside |
+| 49 | `item` | 전자레인지 사용 가능 | Microwave safe |
+| 50 | `item` | 용기째 그대로 전자레인지에 돌리는 장면 | Putting the container straight into the microwave |
+| 51 | `item` | 식기세척기 사용 가능 | Dishwasher safe |
+| 52 | `item` | 용기와 식기를 식기세척기에 넣는 장면 | Loading the containers and dishware into the dishwasher |
+| 53 | `item` | 다양한 사이즈 | Multiple sizes |
+| 54 | `item` | 사이즈별로 나란히 놓거나 겹쳐 쌓은 장면 | Lining up the different sizes side by side or stacking them neatly |
+| 55 | `item` | 심플한 구조 = 쉬운 세척 | Simple design = easy to wash |
+| 56 | `item` | 분리하고 세척하는 간단한 과정 | A quick clip of taking the parts apart and washing them effortlessly |
+| 57 | `keyPoint` | "기능 → 시연 → 일반 제품과의 차이"를 한 번에 보여주세요. | Show "feature → live demo → how it beats regular products" all at once. |
+| 58 | `text` | [헤트라스] 언박싱 후 실제 사용 공간에 배치하고, 패키지 디자인이 인테리어 소품처럼 보이게 촬영했나요? | [Hetras] After unboxing, did you place each item in its real-life space so the packaging shines as decor? |
+| 59 | `text` | [주방가전] 단순 요리 영상이 아니라 핵심 기능(온도 조절, 열 보존, 분리형 케이블, 팬 2종 등)이 눈에 띄게 시연되었나요? | [Kitchen Appliances] Are the core features (temperature control, heat retention, detachable cord, both pans, etc.) clearly demonstrated rather than just cooking steps? |
+| 60 | `text` | [밀폐진공용기 & 식기] 말로만 설명하지 않고 기능 → 시연 → 일반 제품과의 차이를 눈에 보이게 보여줬나요? | [Vacuum-Seal Airtight Containers & Dishware] Did you visually show "feature → live demo → how it beats regular products" instead of only talking about it? |
+| 61 | `text` | 네오플램 제품 특징 5가지를 모두 화면으로 보여줬나요? | Did you show all 5 Neoflam product features visually on screen? |
+| 62 | `title` | 맘 & 베이비 | Mom & Baby |
+| 63 | `summary` | 전체 제품 프리뷰 · 아기와 실제 사용 · 강조 포인트 | Full product preview · Real-life use with your baby · Key highlights |
+| 64 | `intro` | 맘 & 베이비 영상이 좋은 성과를 내는 데에는 공통된 이유가 있어요. 성과가 좋았던 영상들은 **구매한 제품을 처음에 한 번에 보여주고**, 이어서 **내 아기와 함께 실제로 사용하는 모습**을 보여줍니다. 시청자가 *"우리 아이에게도 똑같은 제품을 사주고 싶다"*고 느끼게 만드는 것이 목표예요. | Top-performing Mom & Baby videos share a clear formula. The best videos **show all the purchased products together right at the start**, then follow up with **real-life scenes using them with your own baby**. The goal is to make viewers think, *"I want to buy this exact same product for my child too."* |
+| 65 | `videoNote` | 여러 레퍼런스 중 아기와 함께 제품을 실제로 사용하는 장면만 모아 편집 | Edited compilation of real-life product-use scenes with babies from multiple references |
+| 66 | `title` | 1. 오프닝: 구매한 제품 전체 프리뷰 = 훅 | 1. Opening: Full Product Preview = Hook |
+| 67 | `item` | 영상 초반에 이번 영상에서 소개할 **제품을 한 번에 모두 보여주세요.** 어떤 제품이 나올지 미리 보여주는 것 자체가 훅이 됩니다. | At the beginning of the video, **show all the products you'll feature at once.** Previewing what's coming up acts as the hook itself. |
+| 68 | `item` | 이 프리뷰는 **YAMI 박스 언박싱과 함께** 보여주세요. (공통 가이드 ① 언박싱: 영상 시작 10초 이내) | Show this preview **alongside your YAMI box unboxing**. (Common guide ① Unboxing: within the first 10 seconds) |
+| 69 | `title` | 2. 내 아기와 함께 실제로 사용하기 | 2. Real-Life Use With Your Baby |
+| 70 | `item` | 제품을 나열하는 데서 끝내지 말고, **아기와 함께 직접 사용하는 장면**을 보여주세요. (이유식 먹이기, 간식 주기, 목욕·스킨케어 등) | Don't stop at lining up the products—show **scenes actually using them with your baby** (feeding baby food, giving snacks, bath time, skincare, etc.). |
+| 71 | `item` | 아기의 반응과 엄마·아빠가 느끼는 편리함이 자연스럽게 담기도록 촬영해 주세요. | Film naturally so both your baby's reactions and how convenient the product is for parents come through. |
+| 72 | `item` | 제품의 권장 월령과 사용법에 맞게 사용해 주세요. | Please use each product according to its recommended age range (months) and instructions. |
+| 73 | `title` | 3. 이렇게 강조해 주세요 | 3. Key Points to Highlight |
+| 74 | `item` | 강조 포인트 | What to highlight |
+| 75 | `item` | 이렇게 보여주세요 (예시) | How to show it (examples) |
+| 76 | `item` | 미국에서 믿을 수 있는 한국 육아용품 구하기가 어렵다 | Hard to find trustworthy Korean baby products in the U.S. |
+| 77 | `item` | "미국에서는 믿고 먹일 한국 이유식/육아템 찾기가 정말 어려운데, YAMI에는 다 있어요"처럼 실제 경험을 이야기하기 | Share your real experience—e.g., "It's so hard to find Korean baby food and baby essentials you can trust in the U.S., and YAMI has everything." |
+| 78 | `item` | 깨끗한 성분 | Clean ingredients |
+| 79 | `item` | 이유식·간식의 **성분표를 클로즈업**하고, 어떤 점이 안심되는지 설명하기 | Get a **close-up of the ingredient label** on the baby food or snacks and explain what gives you peace of mind |
+| 80 | `item` | 실제로 얻는 베네핏 | Real-life benefits |
+| 81 | `item` | 아기가 잘 먹는 모습, 육아가 편해지는 순간 등 아기와 함께하는 장면 속에서 보여주기 | Show it right inside moments with your baby—like your baby happily eating or moments when parenting gets easier |
+| 82 | `item` | 왜 YAMI인가 | Why YAMI |
+| 83 | `item` | 미국에서 구하기 어려운 한국·일본 육아용품의 다양한 셀렉션 + 경쟁력 있는 가격 (공통 가이드 ③) | Wide product selection of hard-to-find Korean & Japanese baby products in the U.S. + competitive pricing (Common guide ③) |
+| 84 | `keyPoint` | 전체 제품 프리뷰(훅) → 내 아기와 실제 사용 → "우리 아이에게도 사주고 싶다". 제품의 장점과 함께 'YAMI에서 사야 하는 이유'를 꼭 연결해 주세요. | Full product preview (hook) → real-life use with your baby → "I want to buy this for my child too." Always connect the product's strengths to why shoppers should buy on YAMI. |
+| 85 | `text` | 영상 초반(10초 이내) YAMI 박스 언박싱과 함께 구매한 제품 전체 프리뷰를 훅으로 보여줬나요? | Did you open with a full product preview as your hook alongside the YAMI box unboxing (within the first 10 seconds)? |
+| 86 | `text` | 권장 월령과 사용법에 맞게 내 아기와 함께 실제로 사용하는 장면(반응·편리함)을 담았나요? | Did you film real-life use with your baby (reactions and convenience) following the recommended age range (months) and instructions? |
+| 87 | `text` | 이유식·간식의 성분표 클로즈업, 실제 베네핏, 그리고 YAMI에서 사야 하는 이유(한국·일본 육아용품 셀렉션 & 가격)를 함께 연결했나요? | Did you include a close-up of the ingredient label, real-life benefits, and why to buy on YAMI (Korean & Japanese baby product selection and pricing)? |
+| 88 | `title` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
+| 89 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 90 | `title` | 브랜딩 | Branding |
+| 91 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
 
 ## 4. Promotional Campaigns (campaign.html — 프로모션 캠페인) (17 strings)
 

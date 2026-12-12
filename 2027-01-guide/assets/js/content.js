@@ -320,6 +320,38 @@ window.GUIDE_CONTENT = {
               src: "assets/videos/home-kitchen/container-dishware-ref.mp4"
             }
           ],
+          featureBlock: {
+            heading: {
+              ko: "네오플램(Neoflam) 전용 밀폐용기: 제품 특징",
+              en: "Neoflam Dedicated Airtight Containers: Product Features"
+            },
+            bullets: [
+              {
+                ko: "전용 펌프를 활용한 진공 밀봉 기술로 용기 내부의 공기를 효과적으로 제거하여 식재료의 신선함을 오래 유지합니다.",
+                en: "Vacuum-seal technology using a dedicated vacuum pump effectively removes air inside the container to keep ingredients fresh longer."
+              },
+              {
+                ko: "고품질 내열 유리 소재로 제작되어 전자레인지에 직접 데울 수 있어 일상적인 조리 및 가온 니즈를 충족합니다.",
+                en: "Made with high-quality heat-resistant glass, it can go straight into the microwave for everyday cooking and reheating needs."
+              },
+              {
+                ko: "밀봉 링과 튼튼한 잠금 장치 설계로 뒤집어도 국물이 새지 않아 안심하고 휴대할 수 있습니다.",
+                en: "Designed with a sealing ring and sturdy locking clips so liquids won't leak even when flipped upside down, making it safe to carry anywhere."
+              },
+              {
+                ko: "매끄러운 유리 표면은 기름때가 잘 끼지 않아 세척이 간편하고 냄새 배임이 적습니다.",
+                en: "The smooth glass surface resists grease buildup, making it easy to clean and less prone to lingering odors."
+              },
+              {
+                ko: "심플하고 깔끔한 투명 디자인으로 냉장고 내부를 한눈에 알아보기 쉽게 정돈할 수 있습니다.",
+                en: "The simple, clean transparent design keeps your fridge neatly organized so you can see everything at a glance."
+              }
+            ],
+            note: {
+              ko: "**레퍼런스 영상을 참고해, 위 특징을 말로만 설명하지 말고 모두 화면으로 보여주세요.** 촬영 방법은 아래 표를 참고해 주세요.",
+              en: "**Check the reference video and visually show every feature above on screen instead of only talking about them.** Refer to the table below for how to film each one."
+            }
+          },
           bullets: [
             {
               ko: "단순히 음식을 담는 장면이 아니라, **일반 용기·식기와 비교했을 때 어떤 불편함을 해결해 주는지** 보여주세요.",
@@ -339,8 +371,8 @@ window.GUIDE_CONTENT = {
               [
                 { ko: "밀봉·진공 기술", en: "Vacuum-seal technology" },
                 {
-                  ko: "**김 봉지를 넣고** 공기가 빠지며 봉지가 쪼그라드는 장면 → 공기를 완벽하게 빼서 신선 식품을 더 오래 보관",
-                  en: "**Place a seaweed snack pack inside** and show it shrinking as the air gets pumped out → removes air completely to keep fresh food fresher longer"
+                  ko: "**김 봉지를 넣고 전용 펌프로 공기를 빼면** 봉지가 쪼그라드는 장면 → 공기를 완벽하게 빼서 신선 식품을 더 오래 보관",
+                  en: "**Place a seaweed snack pack inside and pump out the air with the dedicated vacuum pump** so the pack shrinks → removes air completely to keep fresh food fresher longer"
                 }
               ],
               [
@@ -420,6 +452,13 @@ window.GUIDE_CONTENT = {
           text: {
             ko: "[밀폐진공용기 & 식기] 말로만 설명하지 않고 기능 → 시연 → 일반 제품과의 차이를 눈에 보이게 보여줬나요?",
             en: "[Vacuum-Seal Airtight Containers & Dishware] Did you visually show \"feature → live demo → how it beats regular products\" instead of only talking about it?"
+          }
+        },
+        {
+          id: "hk-chk-4",
+          text: {
+            ko: "네오플램 제품 특징 5가지를 모두 화면으로 보여줬나요?",
+            en: "Did you show all 5 Neoflam product features visually on screen?"
           }
         }
       ]

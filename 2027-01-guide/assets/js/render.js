@@ -366,6 +366,21 @@
       card.appendChild(createVideoBlock(sec.videos, sec.videoNote));
     }
 
+    /* Optional Product Feature Block (right after reference video, before bullets) */
+    if (sec.featureBlock) {
+      var fb = el("div", "feature-block");
+      fb.appendChild(el("h4", "", escapeHtml(t(sec.featureBlock.heading))));
+      var fbUl = el("ul", "guide-list");
+      sec.featureBlock.bullets.forEach(function (b) {
+        fbUl.appendChild(el("li", "", formatInline(b)));
+      });
+      fb.appendChild(fbUl);
+      if (sec.featureBlock.note) {
+        fb.appendChild(el("blockquote", "feature-block-note", formatInline(sec.featureBlock.note)));
+      }
+      card.appendChild(fb);
+    }
+
     /* Optional lead paragraph */
     if (sec.lead) {
       card.appendChild(el("p", "card-lead", formatInline(sec.lead)));
