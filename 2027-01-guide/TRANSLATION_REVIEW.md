@@ -1,0 +1,170 @@
+# Translation Review — 2027-01 Influencer Guideline Site
+
+Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` string on the site is listed side by side below for proofreading.
+
+> **Placeholders still to fill in:** `[CONTACT_EMAIL]`, `[AFFILIATE_SIGNUP_LINK]`
+
+## 1. Site Metadata & Landing Page (7 strings)
+
+| # | Field | Korean (Source) | English (Translation) |
+|---|---|---|---|
+| 1 | `siteName` | YAMI 인플루언서 촬영 가이드 | YAMI Influencer Filming Guide |
+| 2 | `campaignBadge` | 2027.01 캠페인 가이드 | 2027.01 Campaign Guide |
+| 3 | `landingTitle` | YAMI 크리에이터 촬영 가이드 | YAMI Creator Filming Guide |
+| 4 | `landingSubtitle` | 촬영 전에 배정받은 카테고리를 선택해 필수 가이드와 레퍼런스 영상을 확인해 주세요. | Select your assigned category before filming to review the required guidelines and reference videos. |
+| 5 | `landingCategoriesHeading` | 카테고리 선택 | Select a category |
+| 6 | `landingTip` | 모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다. | Every category page includes **Part 1 (Category guide)** and **Part 2 (Common guide)**. |
+| 7 | `footer` | 문의: [CONTACT_EMAIL] | Contact: [CONTACT_EMAIL] |
+
+## 2. UI Labels & Controls (29 strings)
+
+| # | Field | Korean (Source) | English (Translation) |
+|---|---|---|---|
+| 1 | `backToHome` | 전체 카테고리 | All categories |
+| 2 | `part1Tab` | Part 1 · 카테고리 | Part 1 · Category |
+| 3 | `part2Tab` | Part 2 · 공통 가이드 | Part 2 · Common guide |
+| 4 | `part1Label` | PART 1 | PART 1 |
+| 5 | `part1TitlePrefix` | 카테고리 가이드 | Category guide |
+| 6 | `part2Label` | PART 2 | PART 2 |
+| 7 | `part2Title` | 공통 가이드 | Common guide |
+| 8 | `jumpMenuButton` | 섹션 이동 | Jump to |
+| 9 | `jumpMenuTitle` | 바로 이동하기 | Jump to section |
+| 10 | `referenceVideo` | 레퍼런스 영상 | Reference video |
+| 11 | `videoClipLabel` | 레퍼런스 | Reference |
+| 12 | `keyPoint` | 핵심 포인트 | Key point |
+| 13 | `comingSoonBadge` | 준비 중 | Coming soon |
+| 14 | `availableBadge` | 가이드 보기 | View guide |
+| 15 | `comingSoonCardTitle` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 16 | `comingSoonCardBody` | 이 카테고리의 세부 가이드는 곧 업데이트될 예정입니다. 아래 **Part 2 공통 가이드**는 모든 카테고리에 동일하게 적용되니 먼저 확인해 주세요. | Detailed guidelines for this category are coming soon. Please review the **Part 2 Common guide** below first—it applies to every category. |
+| 17 | `goToPart2Cta` | Part 2 공통 가이드 보기 | Go to Part 2 Common guide |
+| 18 | `checklistTitle` | 업로드 전 체크리스트 | Pre-upload checklist |
+| 19 | `checklistSubtitle` | 촬영과 편집을 마친 뒤 업로드 전에 빠진 항목이 없는지 체크해 주세요. | Before uploading, check off every item to make sure nothing is missing. |
+| 20 | `checklistPart1Group` | Part 1 · 카테고리 핵심 포인트 | Part 1 · Category key points |
+| 21 | `checklistPart2Group` | Part 2 · 공통 가이드 핵심 포인트 | Part 2 · Common guide key points |
+| 22 | `checklistProgressSuffix` | 완료 | checked |
+| 23 | `checklistReset` | 초기화 | Reset |
+| 24 | `badgeRequired` | [필수] | [Required] |
+| 25 | `badgeOptional` | [선택] | [Optional] |
+| 26 | `badgePromo` | [프로모션] | [Promo] |
+| 27 | `langToggleAria` | 언어 전환 (한국어 / 영어) | Switch language (Korean / English) |
+| 28 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
+| 29 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
+
+## 3. Categories & Part 1 — 홈 & 주방가전 (Home & Kitchen Appliances) (59 strings)
+
+| # | Field | Korean (Source) | English (Translation) |
+|---|---|---|---|
+| 1 | `title` | 홈 & 주방가전 | Home & Kitchen Appliances |
+| 2 | `summary` | 헤트라스 · 주방가전 · 밀폐진공용기 & 식기 | Hetras · Kitchen appliances · Vacuum-seal airtight containers & dishware |
+| 3 | `intro` | 홈 & 주방가전 카테고리는 3개의 세부 카테고리로 나뉩니다. 배정받은 제품에 해당하는 가이드를 확인해 주세요. | The Home & Kitchen Appliances category is divided into 3 subcategories. Please check the guide that matches your assigned product. |
+| 4 | `title` | 1-1. 헤트라스 (Hetras) | 1-1. Hetras |
+| 5 | `item` | 구매한 패키지를 **언박싱해서 예쁘게 보여준 뒤**, 각 제품을 **실제 사용하는 공간**(차 안, 욕실, 거실, 침실 등)에 하나씩 배치해 주세요. | After **unboxing and neatly showcasing the package you bought**, place each product one by one in the **actual space where it's used** (car, bathroom, living room, bedroom, etc.). |
+| 6 | `item` | 향은 영상으로 전달되지 않아요. 그래서 '향'을 말로 설명하기보다 **프리미엄 패키지 자체가 공간을 꾸며주는 인테리어 소품**이 된다는 점을 보여주세요. | Scents can't come through on video. Instead of just describing the fragrance in words, show how the **premium packaging itself doubles as a stylish decor piece** that elevates the space. |
+| 7 | `item` | 예시: 헤트라스 스프레이를 구매했다면 **커튼에 직접 뿌리는 장면**을 보여주세요. 사용하는 동작, 공간, 패키지 디자인이 한 화면에 함께 담기도록 촬영해 주세요. | Example: If you bought a Hetras spray, film yourself **spraying it directly onto your curtains**. Frame the shot so the action, the space, and the packaging design all appear together. |
+| 8 | `keyPoint` | 용도에 맞는 공간 × 패키지 디자인. 향은 '보이는 장면'으로 전달합니다. | The right space for each use × packaging design. Convey the scent through what viewers can see. |
+| 9 | `title` | 1-2. 주방가전 (예: 닥터하우스 멀티쿠커) | 1-2. Kitchen Appliances (e.g., Dr. House Multi-Cooker) |
+| 10 | `videoNote` | 3개 레퍼런스 | 3 references |
+| 11 | `label` | 레퍼런스 1 | Reference 1 |
+| 12 | `label` | 레퍼런스 2 | Reference 2 |
+| 13 | `label` | 레퍼런스 3 | Reference 3 |
+| 14 | `item` | 제품의 **다양한 기능**을 보여주어 시청자가 *"이거 하나 있으면 생활이 훨씬 편해지겠다"*고 느끼게 해주세요. | Highlight the product's **versatile features** so viewers think, *"Having this one appliance would make my life so much easier."* |
+| 15 | `item` | **요리는 기능을 보여주기 위한 수단**이에요. 요리 과정만 길게 보여주지 말고, 요리를 하면서 핵심 기능이 화면에 드러나게 해주세요. | **Cooking is just the vehicle to showcase the features.** Don't linger on long recipe steps—make sure the key features stand out on screen as you cook. |
+| 16 | `item` | **닥터하우스 멀티쿠커:** 팬 2종을 **모두** 등장시키고, 각 팬으로 요리하며 각각의 특징과 강점을 보여주세요. | **Dr. House Multi-Cooker:** Feature **both** pans, cooking with each one to show its unique strengths and best uses. |
+| 17 | `item` | 꼭 보여줘야 할 기능과 촬영 예시: | Must-show features and filming examples: |
+| 18 | `item` | 기능 | Feature |
+| 19 | `item` | 이렇게 보여주세요 (예시) | How to show it (examples) |
+| 20 | `item` | 온도 조절 | Temperature control |
+| 21 | `item` | 다이얼/버튼 클로즈업, 요리 단계에 맞춰 온도를 바꾸는 장면 | Close-up of the dial/buttons, adjusting the heat to match each cooking step |
+| 22 | `item` | 열 보존 기능 | Heat retention |
+| 23 | `item` | 전원을 끈 뒤에도 따뜻하게 유지되는 모습 (김, 보글보글 끓는 장면) | Food staying hot even after turning off the power (steam rising, simmering) |
+| 24 | `item` | 분리형 케이블 | Detachable power cord |
+| 25 | `item` | 케이블을 분리해 식탁으로 바로 옮겨 서빙하는 장면 | Unplugging the cord and carrying the cooker straight to the dining table to serve |
+| 26 | `item` | 팬 2종 | 2 types of pans |
+| 27 | `item` | 팬별로 어울리는 요리를 하나씩 만들며 차이점 보여주기 | Making one dish suited to each pan to show how they differ |
+| 28 | `keyPoint` | 요리 영상이 아니라 '기능 시연' 영상입니다. | This isn't a cooking video—it's a feature demo video. |
+| 29 | `title` | 1-3. 밀폐진공용기 & 식기 | 1-3. Vacuum-Seal Airtight Containers & Dishware |
+| 30 | `item` | 단순히 음식을 담는 장면이 아니라, **일반 용기·식기와 비교했을 때 어떤 불편함을 해결해 주는지** 보여주세요. | Don't just show food going into a container—show **what everyday frustrations it solves compared to regular containers and dishware**. |
+| 31 | `item` | **말로만 설명하지 말고, 눈에 보이게 시연해 주세요.** 레퍼런스 영상을 참고해 각 기능이 실제로 눈에 띄도록 촬영해 주세요. | **Don't just explain it—demonstrate it visually.** Check the reference video and film each feature so it clearly stands out on screen. |
+| 32 | `item` | 기능 | Feature |
+| 33 | `item` | 이렇게 보여주세요 | How to show it |
+| 34 | `item` | 밀봉·진공 기술 | Vacuum-seal technology |
+| 35 | `item` | **김 봉지를 넣고** 공기가 빠지며 봉지가 쪼그라드는 장면 → 공기를 완벽하게 빼서 신선 식품을 더 오래 보관 | **Place a seaweed snack pack inside** and show it shrinking as the air gets pumped out → removes air completely to keep fresh food fresher longer |
+| 36 | `item` | 신선함 유지 | Freshness retention |
+| 37 | `item` | (가능하면) 같은 재료를 **이 용기 vs 일반 용기**에 넣고 며칠 뒤 상태를 비교하는 Before & After | (If possible) A before-and-after comparing the same ingredient stored in **this container vs. a regular container** after a few days |
+| 38 | `item` | 밀폐력 | Leakproof seal |
+| 39 | `item` | **물을 넣고 흔들어도** 새지 않는 장면 | **Filling it with water and shaking it** to show zero leaks |
+| 40 | `item` | 전면 유리 (뚜껑 포함) | Full glass body (including lid) |
+| 41 | `item` | 밖에서도 내용물이 잘 보이는 장면 | A clear view of what's inside from the outside |
+| 42 | `item` | 전자레인지 사용 가능 | Microwave safe |
+| 43 | `item` | 용기째 그대로 전자레인지에 돌리는 장면 | Putting the container straight into the microwave |
+| 44 | `item` | 식기세척기 사용 가능 | Dishwasher safe |
+| 45 | `item` | 용기와 식기를 식기세척기에 넣는 장면 | Loading the containers and dishware into the dishwasher |
+| 46 | `item` | 다양한 사이즈 | Multiple sizes |
+| 47 | `item` | 사이즈별로 나란히 놓거나 겹쳐 쌓은 장면 | Lining up the different sizes side by side or stacking them neatly |
+| 48 | `item` | 심플한 구조 = 쉬운 세척 | Simple design = easy to wash |
+| 49 | `item` | 분리하고 세척하는 간단한 과정 | A quick clip of taking the parts apart and washing them effortlessly |
+| 50 | `keyPoint` | "기능 → 시연 → 일반 제품과의 차이"를 한 번에 보여주세요. | Show "feature → live demo → how it beats regular products" all at once. |
+| 51 | `text` | [헤트라스] 언박싱 후 실제 사용 공간에 배치하고, 패키지 디자인이 인테리어 소품처럼 보이게 촬영했나요? | [Hetras] After unboxing, did you place each item in its real-life space so the packaging shines as decor? |
+| 52 | `text` | [주방가전] 단순 요리 영상이 아니라 핵심 기능(온도 조절, 열 보존, 분리형 케이블, 팬 2종 등)이 눈에 띄게 시연되었나요? | [Kitchen Appliances] Are the core features (temperature control, heat retention, detachable cord, both pans, etc.) clearly demonstrated rather than just cooking steps? |
+| 53 | `text` | [밀폐진공용기 & 식기] 말로만 설명하지 않고 기능 → 시연 → 일반 제품과의 차이를 눈에 보이게 보여줬나요? | [Vacuum-Seal Airtight Containers & Dishware] Did you visually show "feature → live demo → how it beats regular products" instead of only talking about it? |
+| 54 | `title` | 맘 & 베이비 | Mom & Baby |
+| 55 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 56 | `title` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
+| 57 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 58 | `title` | 브랜딩 | Branding |
+| 59 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+
+## 4. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (49 strings)
+
+| # | Field | Korean (Source) | English (Translation) |
+|---|---|---|---|
+| 1 | `intro` | 이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *"이 제품은 YAMI에서 사야겠다"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤는 선택, ⑥은 프로모션 캠페인에 배정된 경우에만 해당됩니다. | The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *"I need to buy this on YAMI."* Below, ①–④ are required, ⑤ is optional, and ⑥ applies only if you are assigned to a promotional campaign. |
+| 2 | `title` | ① YAMI 언박싱 | ① YAMI Unboxing |
+| 3 | `videoNote` | 3개 레퍼런스의 언박싱 부분만 편집 | Edited unboxing segments from 3 references |
+| 4 | `item` | 구매한 제품을 **YAMI 박스에서 꺼내며** 보여주세요. | Show the products you bought **as you take them out of the YAMI box**. |
+| 5 | `item` | 영상 구성: **아주 짧은 훅(Hook)으로 시작 → 영상 시작 10초 이내에 YAMI 언박싱**. | Video structure: **Start with a super short hook → begin the YAMI unboxing within the first 10 seconds**. |
+| 6 | `item` | 레퍼런스를 참고해 YAMI 박스를 시각적으로 더 매력적으로 보여주세요. | Check the reference video for ways to make the YAMI box look visually appealing on camera. |
+| 7 | `time` | 0–3초 | 0–3s |
+| 8 | `label` | 0–3초 훅 | 0–3s Hook |
+| 9 | `time` | ~10초 | ~10s |
+| 10 | `label` | ~10초 YAMI 언박싱 시작 | ~10s YAMI unboxing starts |
+| 11 | `time` | 본론 | Main |
+| 12 | `label` | 제품 & 플랫폼 소개 | Product & platform intro |
+| 13 | `time` | 엔딩 | Ending |
+| 14 | `label` | 엔딩: 쿠폰 코드 | Ending: Coupon code |
+| 15 | `title` | ② 영상을 끝까지 보게 하는 장치 | ② Keeping Viewers Watching to the End |
+| 16 | `videoNote` | 2개 레퍼런스 | 2 references |
+| 17 | `item` | 영상 초반에 **"영상 끝까지 보면 $10 쿠폰 코드 있어요"**를 멘트나 자막으로 알려주고, **마지막에 쿠폰 코드를 공개**해 주세요. | Near the beginning of your video, say or show on screen **"Watch till the end for a $10 coupon code!"** and **reveal the coupon code at the end**. |
+| 18 | `item` | 이유: **총 시청 시간**이 영상 성과에 직접 영향을 줍니다. | Why: **Total watch time** directly impacts how well your video performs. |
+| 19 | `title` | ③ 왜 YAMI에서 사야 하나요? | ③ Why Buy on YAMI? |
+| 20 | `videoNote` | 2개 레퍼런스 | 2 references |
+| 21 | `lead` | 미국에는 쇼핑 플랫폼이 정말 많아요. 그중 **왜 YAMI에서 사야 하는지**를 영상 속에 자연스럽게 녹여주세요. | There are so many shopping platforms in the U.S. Naturally weave into your video **why shoppers should choose YAMI**. |
+| 22 | `item` | **가격 경쟁력:** 소개하는 제품이 Amazon 등 다른 플랫폼보다 저렴하다면 꼭 강조해 주세요. (촬영 시점에 실제 가격을 확인한 뒤 언급해 주세요.) | **Competitive pricing:** If the featured product is cheaper than on Amazon or other platforms, be sure to highlight it. (Please verify the actual price at the time of filming before mentioning it.) |
+| 23 | `item` | **빠른 배송:** 미국 전 지역 배송. 특히 **LA·NJ 인근 일부 지역은 오전 10:30 이전 주문 시 1일 배송(One-day delivery)**을 받을 수 있어요. | **Fast shipping:** Nationwide U.S. delivery—and **select areas near LA and NJ get one-day delivery on orders placed before 10:30 AM**. |
+| 24 | `item` | **다양한 셀렉션:** 배정받은 카테고리에서 YAMI만의 폭넓은 상품 구성을 보여주세요. (예: 맘 & 베이비 카테고리에는 미국에서 구하기 어려운 **한국·일본 제품**이 경쟁력 있는 가격으로 많이 있어요.) | **Wide product selection:** Showcase YAMI's broad assortment in your assigned category. (For example, the Mom & Baby category carries a huge range of hard-to-find **Korean and Japanese products** in the U.S. at competitive prices.) |
+| 25 | `heading` | 제품 vs 플랫폼의 균형 | Balancing Product vs. Platform |
+| 26 | `item` | 시청자가 제품을 사고 싶어지도록 **제품의 핵심 기능**은 꼭 보여주세요. | Definitely showcase the **product's key features** so viewers want to buy it. |
+| 27 | `item` | 하지만 **제품만 강조하지 마세요. 메인 하이라이트는 YAMI 플랫폼입니다.** | However, **don't focus only on the product—the main highlight is the YAMI platform.** |
+| 28 | `item` | 예시: 레퍼런스 영상 속 크리에이터는 아기를 위한 **깨끗한 성분**이라는 제품 특징을 보여주는 데서 그치지 않고, **YAMI에서 쇼핑하는 것을 좋아하는 이유**(경쟁력 있는 가격, 미국에서 구하기 어려운 한국 육아용품의 다양한 셀렉션)도 함께 이야기해요. | Example: The creator in the reference video doesn't stop at highlighting the product's **clean ingredients** for babies—they also share **why they love shopping on YAMI** (competitive prices and a wide product selection of Korean baby items that are hard to find in the U.S.). |
+| 29 | `title` | ④ YAMI 앱 쇼핑 경험 | ④ YAMI App Shopping Experience |
+| 30 | `videoNote` | 여러 레퍼런스 합본 | Compilation of multiple references |
+| 31 | `item` | 웹보다 **앱의 UI/UX가 훨씬 편리**해서, 다양한 상품을 더 쉽게 둘러볼 수 있어요. 첫 구매를 **YAMI 앱**으로 하도록 자연스럽게 안내해 주세요. | The **app's UI/UX is much smoother** than the website, making it far easier to browse all kinds of items. Naturally guide viewers to make their first purchase on the **YAMI app**. |
+| 32 | `item` | 앱 화면은 **영상 초반(언박싱과 함께)** 또는 **영상 마지막**에 넣어주세요. | Include the app screen clip **early in the video (alongside the unboxing)** or **at the end**. |
+| 33 | `item` | **검색 키워드를 화면에 보여주세요.** 소개한 제품을 찾을 때 실제로 사용한 검색어를 보여주거나, 추천하고 싶은 카테고리를 선택해 주요 제품을 보여주세요. (정확한 키워드를 알려주면 시청자가 제품을 훨씬 쉽게 찾을 수 있어요.) | **Show the search keywords on screen.** Display the exact search term you used to find the featured product, or open a category you want to recommend and scroll through top picks. (Giving exact keywords makes it much easier for viewers to find the item.) |
+| 34 | `item` | **$10 신규 쿠폰 등록 방법을 앱 화면으로 보여주세요.** 신규 고객은 쿠폰 입력 방법을 잘 몰라요. 레퍼런스처럼 쿠폰 코드를 입력하는 과정을 화면 녹화로 보여주시면 쿠폰 사용률이 크게 올라갑니다. | **Show how to redeem the $10 new-user coupon in the app.** First-time shoppers often don't know where to enter a code. A quick screen recording of typing in the coupon code—just like in the reference—significantly boosts redemption. |
+| 35 | `title` | ⑤ 댓글 이벤트를 하시는 경우 | ⑤ Running a Comment Event |
+| 36 | `item` | 참여(Engagement)를 높이고 싶다면, **댓글을 남기면 구매 링크를 DM으로 보내주는** 방식(Comment-to-DM 자동화)을 활용해 보세요. | If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link. |
+| 37 | `item` | **YAMI 제휴(Affiliate) 프로그램:** 본인 링크를 첨부하면 추가 수익을 받을 수 있어요. 예: **비식품 카테고리**에서 **신규 고객**이 구매하면 구매 건마다 **10% 추가 리워드**. | **YAMI Affiliate Program:** Share your personal link to earn extra commission. For example, earn an **extra 10% reward** on every **non-food** purchase made by a **new customer**. |
+| 38 | `item` | 제휴 프로그램 등록: [AFFILIATE_SIGNUP_LINK] | Affiliate program sign-up: [AFFILIATE_SIGNUP_LINK] |
+| 39 | `title` | ⑥ 프로모션 캠페인에 배정된 경우 (예: 설날, 블랙프라이데이) | ⑥ If Assigned to a Promotional Campaign (e.g., Lunar New Year, Black Friday) |
+| 40 | `videoNote` | 3개 레퍼런스를 편집 없이 합본 | 3 full references compiled without cuts |
+| 41 | `item` | 프로모션의 **정확한 기간**을 명확하게 알려주세요. | Clearly state the **exact dates** of the promotion. |
+| 42 | `item` | 해당 기간의 **경쟁력 있는 가격**으로 구매한 제품과 쇼핑 경험을 보여주세요. | Showcase the products you bought at **competitive promotional prices** and share your shopping experience. |
+| 43 | `item` | 프로모션 + 소개 제품 + YAMI의 강점(가격, 배송, 셀렉션)을 함께 엮어서 **"지금 YAMI에서 사야 하는 이유"**를 만들어 주세요. | Tie together the promotion + featured product + YAMI's strengths (pricing, shipping, product selection) to create a clear **"why buy on YAMI right now"** moment. |
+| 44 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
+| 45 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
+| 46 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
+| 47 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
+| 48 | `text` | [선택] 댓글 이벤트를 진행하는 경우 Comment-to-DM 및 제휴 링크 설정을 확인했나요? | [Optional] If running a comment event, did you verify your Comment-to-DM setup and affiliate link? |
+| 49 | `text` | [프로모션] 프로모션 캠페인에 배정된 경우 정확한 기간과 지금 YAMI에서 사야 하는 이유를 명확히 담았나요? | [Promo] If assigned to a promotional campaign, did you clearly include the exact dates and why to buy on YAMI right now? |
+

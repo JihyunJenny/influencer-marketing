@@ -1,0 +1,759 @@
+/* ==========================================================================
+   YAMI Influencer Campaign Guideline — Renderer & Interactive Behavior
+   Pure vanilla JS, works on GitHub Pages and file:// without fetch().
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  var STORAGE_LANG_KEY = "yami_2027_01_guide_lang";
+  var STORAGE_CHECK_PREFIX = "yami_2027_01_guide_checks_";
+
+  var data = window.GUIDE_CONTENT;
+  if (!data) return;
+
+  var appEl = document.getElementById("app");
+  var pageId = (appEl && appEl.getAttribute("data-page")) || "landing";
+
+  var state = {
+    lang: "ko",
+    activePart: "part-1",
+    jumpOpen: false,
+    checks: {}
+  };
+
+  /* Cache video elements by src so language toggling does not interrupt playback */
+  var videoCache = {};
+
+  /* ---------- Safe storage helpers ---------- */
+  function safeGet(key) {
+    try {
+      return window.localStorage.getItem(key);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function safeSet(key, val) {
+    try {
+      window.localStorage.setItem(key, val);
+    } catch (e) {
+      /* ignore storage errors (private mode / restricted file://) */
+    }
+  }
+
+  /* ---------- Language resolution ---------- */
+  function getUrlLang() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var l = params.get("lang");
+      if (l === "ko" || l === "en") return l;
+    } catch (e) {
+      var m = /[?&]lang=(ko|en)(?:&|$)/.exec(window.location.search || "");
+      if (m) return m[1];
+    }
+    return null;
+  }
+
+  function resolveInitialLang() {
+    var fromUrl = getUrlLang();
+    if (fromUrl) {
+      safeSet(STORAGE_LANG_KEY, fromUrl);
+      return fromUrl;
+    }
+    var fromStorage = safeGet(STORAGE_LANG_KEY);
+    if (fromStorage === "ko" || fromStorage === "en") {
+      return fromStorage;
+    }
+    return "ko";
+  }
+
+  function updateUrlLang(lang) {
+    try {
+      var url = new URL(window.location.href);
+      if (lang === "en") {
+        url.searchParams.set("lang", "en");
+      } else {
+        url.searchParams.delete("lang");
+      }
+      window.history.replaceState(null, "", url.toString());
+    } catch (e) {
+      /* ignore on restricted file:// environments */
+    }
+  }
+
+  function buildPageHref(baseHref) {
+    if (state.lang === "en") {
+      return baseHref + "?lang=en";
+    }
+    return baseHref;
+  }
+
+  /* ---------- Checklist persistence ---------- */
+  function loadChecks() {
+    var raw = safeGet(STORAGE_CHECK_PREFIX + pageId);
+    if (!raw) return {};
+    try {
+      var parsed = JSON.parse(raw);
+      return parsed && typeof parsed === "object" ? parsed : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveChecks() {
+    try {
+      safeSet(STORAGE_CHECK_PREFIX + pageId, JSON.stringify(state.checks));
+    } catch (e) {
+      /* ignore */
+    }
+  }
+
+  /* ---------- Text localization & safe inline formatting ---------- */
+  function t(pair) {
+    if (!pair) return "";
+    if (typeof pair === "string") return pair;
+    return pair[state.lang] !== undefined ? pair[state.lang] : (pair.ko || "");
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function formatInline(pair) {
+    var raw = escapeHtml(t(pair));
+    /* Bold: **text** */
+    raw = raw.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    /* Italic: *text* */
+    raw = raw.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    /* Visible placeholder highlighting: [UPPER_CASE_TOKEN] */
+    raw = raw.replace(
+      /\[([A-Z0-9_]{3,})\]/g,
+      '<span class="placeholder-token">[$1]</span>'
+    );
+    return raw;
+  }
+
+  /* ---------- Reusable DOM helpers ---------- */
+  function el(tag, className, html) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (html !== undefined) node.innerHTML = html;
+    return node;
+  }
+
+  function getOrCreateVideo(src) {
+    if (videoCache[src]) {
+      return videoCache[src];
+    }
+    var video = document.createElement("video");
+    video.setAttribute("controls", "");
+    video.setAttribute("playsinline", "");
+    video.setAttribute("preload", "metadata");
+    video.src = src;
+    videoCache[src] = video;
+    return video;
+  }
+
+  function createLangToggle() {
+    var wrap = el("div", "lang-toggle");
+    wrap.setAttribute("role", "group");
+    wrap.setAttribute("aria-label", t(data.ui.langToggleAria));
+
+    var koBtn = el("button", "lang-btn" + (state.lang === "ko" ? " is-active" : ""), "KR");
+    koBtn.type = "button";
+    koBtn.setAttribute("aria-pressed", state.lang === "ko" ? "true" : "false");
+    koBtn.addEventListener("click", function () {
+      setLanguage("ko");
+    });
+
+    var enBtn = el("button", "lang-btn" + (state.lang === "en" ? " is-active" : ""), "EN");
+    enBtn.type = "button";
+    enBtn.setAttribute("aria-pressed", state.lang === "en" ? "true" : "false");
+    enBtn.addEventListener("click", function () {
+      setLanguage("en");
+    });
+
+    wrap.appendChild(koBtn);
+    wrap.appendChild(enBtn);
+    return wrap;
+  }
+
+  function createFooter() {
+    var footer = el("footer", "site-footer");
+    footer.innerHTML = formatInline(data.meta.footer);
+    return footer;
+  }
+
+  function getCategory(id) {
+    for (var i = 0; i < data.categories.length; i++) {
+      if (data.categories[i].id === id) return data.categories[i];
+    }
+    return null;
+  }
+
+  /* ---------- Render Landing Page ---------- */
+  function renderLanding() {
+    document.title = t(data.meta.siteName);
+    var frag = document.createDocumentFragment();
+
+    /* Sticky Top Bar */
+    var header = el("header", "topbar");
+    var inner = el("div", "topbar-inner");
+    var row = el("div", "topbar-row");
+    var left = el("div", "topbar-left");
+    left.appendChild(el("span", "brand-mark", "YAMI"));
+    left.appendChild(el("h1", "topbar-title", escapeHtml(t(data.meta.siteName))));
+    row.appendChild(left);
+    row.appendChild(createLangToggle());
+    inner.appendChild(row);
+    header.appendChild(inner);
+    frag.appendChild(header);
+
+    /* Main */
+    var main = el("main", "container");
+
+    var hero = el("section", "landing-hero");
+    hero.appendChild(el("span", "campaign-pill", escapeHtml(t(data.meta.campaignBadge))));
+    hero.appendChild(el("h1", "", escapeHtml(t(data.meta.landingTitle))));
+    hero.appendChild(el("p", "", escapeHtml(t(data.meta.landingSubtitle))));
+    hero.appendChild(el("div", "landing-tip", formatInline(data.meta.landingTip)));
+    main.appendChild(hero);
+
+    main.appendChild(el("h2", "section-heading-sm", escapeHtml(t(data.meta.landingCategoriesHeading))));
+
+    var grid = el("div", "category-grid");
+    data.categories.forEach(function (cat) {
+      var isReady = cat.status === "ready";
+      var card = el("a", "category-card" + (isReady ? "" : " is-coming-soon"));
+      card.href = buildPageHref(cat.href);
+
+      var top = el("div", "category-card-top");
+      var textWrap = el("div", "");
+      textWrap.appendChild(el("h2", "", escapeHtml(t(cat.title))));
+      textWrap.appendChild(el("p", "", escapeHtml(t(cat.summary))));
+      top.appendChild(textWrap);
+
+      var badge = el(
+        "span",
+        "status-badge " + (isReady ? "is-ready" : "is-soon"),
+        escapeHtml(t(isReady ? data.ui.availableBadge : data.ui.comingSoonBadge))
+      );
+      top.appendChild(badge);
+      card.appendChild(top);
+
+      var foot = el("div", "category-card-foot");
+      foot.appendChild(el("span", "", escapeHtml(t(isReady ? data.ui.availableBadge : data.ui.goToPart2Cta))));
+      foot.appendChild(el("span", "", "&rarr;"));
+      card.appendChild(foot);
+
+      grid.appendChild(card);
+    });
+    main.appendChild(grid);
+    frag.appendChild(main);
+    frag.appendChild(createFooter());
+
+    appEl.innerHTML = "";
+    appEl.appendChild(frag);
+  }
+
+  /* ---------- Render Section Card (shared by Part 1 & Part 2) ---------- */
+  function renderSectionCard(sec) {
+    var card = el("article", "guide-card");
+    card.id = sec.id;
+
+    /* Title + optional badge */
+    var head = el("div", "card-header");
+    head.appendChild(el("h3", "card-title", escapeHtml(t(sec.title))));
+
+    if (sec.badge === "required") {
+      head.appendChild(el("span", "req-badge is-required", escapeHtml(t(data.ui.badgeRequired))));
+    } else if (sec.badge === "optional") {
+      head.appendChild(el("span", "req-badge is-optional", escapeHtml(t(data.ui.badgeOptional))));
+    } else if (sec.badge === "promo") {
+      head.appendChild(el("span", "req-badge is-promo", escapeHtml(t(data.ui.badgePromo))));
+    }
+    card.appendChild(head);
+
+    /* Reference Videos */
+    if (sec.videos && sec.videos.length > 0) {
+      var vBlock = el("div", "video-block");
+      var vHead = el("div", "video-block-head");
+      var vLabel = el("span", "video-block-label");
+      vLabel.appendChild(el("span", "video-dot"));
+      vLabel.appendChild(document.createTextNode(t(data.ui.referenceVideo)));
+      vHead.appendChild(vLabel);
+
+      if (sec.videoNote) {
+        vHead.appendChild(el("span", "video-note", escapeHtml(t(sec.videoNote))));
+      }
+      vBlock.appendChild(vHead);
+
+      var vGrid = el("div", "video-grid" + (sec.videos.length > 1 ? " is-multi" : ""));
+      sec.videos.forEach(function (vid, idx) {
+        var item = el("div", "video-item");
+        if (vid.label) {
+          item.appendChild(el("div", "video-item-label", escapeHtml(t(vid.label))));
+        } else if (sec.videos.length > 1) {
+          item.appendChild(
+            el("div", "video-item-label", escapeHtml(t(data.ui.videoClipLabel) + " " + (idx + 1)))
+          );
+        }
+        var videoEl = getOrCreateVideo(vid.src);
+        videoEl.textContent = t(data.ui.videoUnsupported);
+        item.appendChild(videoEl);
+        vGrid.appendChild(item);
+      });
+      vBlock.appendChild(vGrid);
+      card.appendChild(vBlock);
+    }
+
+    /* Optional lead paragraph */
+    if (sec.lead) {
+      card.appendChild(el("p", "card-lead", formatInline(sec.lead)));
+    }
+
+    /* Bullets */
+    if (sec.bullets && sec.bullets.length > 0) {
+      var ul = el("ul", "guide-list");
+      sec.bullets.forEach(function (b) {
+        ul.appendChild(el("li", "", formatInline(b)));
+      });
+      card.appendChild(ul);
+    }
+
+    /* Optional Sub-block (e.g., Product vs Platform balance) */
+    if (sec.subblock) {
+      var sub = el("div", "card-subblock");
+      sub.appendChild(el("h4", "", escapeHtml(t(sec.subblock.heading))));
+      var subUl = el("ul", "guide-list");
+      sec.subblock.bullets.forEach(function (b) {
+        subUl.appendChild(el("li", "", formatInline(b)));
+      });
+      sub.appendChild(subUl);
+      card.appendChild(sub);
+    }
+
+    /* Optional Feature Table */
+    if (sec.table) {
+      var wrap = el("div", "table-wrap");
+      var table = el("table", "guide-table");
+      var thead = el("thead");
+      var headTr = el("tr");
+      sec.table.headers.forEach(function (h) {
+        headTr.appendChild(el("th", "", escapeHtml(t(h))));
+      });
+      thead.appendChild(headTr);
+      table.appendChild(thead);
+
+      var tbody = el("tbody");
+      sec.table.rows.forEach(function (row) {
+        var tr = el("tr");
+        row.forEach(function (cell) {
+          tr.appendChild(el("td", "", formatInline(cell)));
+        });
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+      wrap.appendChild(table);
+      card.appendChild(wrap);
+    }
+
+    /* Optional Timeline Graphic (Part 2 - ①) */
+    if (sec.timeline && sec.timeline.length > 0) {
+      var tBox = el("div", "timeline-box");
+      tBox.appendChild(el("div", "timeline-caption", escapeHtml(t(data.ui.timelineLabel))));
+      var tSteps = el("div", "timeline-steps");
+      sec.timeline.forEach(function (st) {
+        var stepEl = el("div", "timeline-step");
+        stepEl.appendChild(el("span", "timeline-num", escapeHtml(st.step)));
+        stepEl.appendChild(el("span", "timeline-text", escapeHtml(t(st.label))));
+        tSteps.appendChild(stepEl);
+      });
+      tBox.appendChild(tSteps);
+      card.appendChild(tBox);
+    }
+
+    /* Optional Key Point Callout Box */
+    if (sec.keyPoint) {
+      var kp = el("div", "key-point-box");
+      kp.appendChild(el("div", "key-point-label", escapeHtml(t(data.ui.keyPoint))));
+      kp.appendChild(el("p", "key-point-text", formatInline(sec.keyPoint)));
+      card.appendChild(kp);
+    }
+
+    return card;
+  }
+
+  /* ---------- Render Pre-Upload Checklist ---------- */
+  function renderChecklist(category) {
+    var sec = el("section", "checklist-section");
+    sec.id = "checklist";
+
+    var card = el("div", "checklist-card");
+
+    var allItems = (category.checklist || []).concat(data.common.checklist || []);
+    var total = allItems.length;
+
+    function countChecked() {
+      var n = 0;
+      for (var i = 0; i < allItems.length; i++) {
+        if (state.checks[allItems[i].id]) n++;
+      }
+      return n;
+    }
+
+    var head = el("div", "checklist-head");
+    head.appendChild(el("h2", "", escapeHtml(t(data.ui.checklistTitle))));
+
+    var controls = el("div", "checklist-controls");
+    var progressBadge = el("span", "checklist-progress");
+    function updateProgress() {
+      progressBadge.textContent =
+        countChecked() + " / " + total + " " + t(data.ui.checklistProgressSuffix);
+    }
+    updateProgress();
+    controls.appendChild(progressBadge);
+
+    var resetBtn = el("button", "checklist-reset", escapeHtml(t(data.ui.checklistReset)));
+    resetBtn.type = "button";
+    resetBtn.addEventListener("click", function () {
+      state.checks = {};
+      saveChecks();
+      render();
+    });
+    controls.appendChild(resetBtn);
+    head.appendChild(controls);
+    card.appendChild(head);
+
+    card.appendChild(el("p", "checklist-sub", escapeHtml(t(data.ui.checklistSubtitle))));
+
+    function renderGroup(groupTitlePair, items) {
+      if (!items || items.length === 0) return;
+      var grp = el("div", "checklist-group");
+      grp.appendChild(el("h3", "checklist-group-title", escapeHtml(t(groupTitlePair))));
+      var ul = el("ul", "checklist-items");
+
+      items.forEach(function (item) {
+        var checked = !!state.checks[item.id];
+        var li = el("li", "checklist-item" + (checked ? " is-checked" : ""));
+        var label = document.createElement("label");
+
+        var cb = document.createElement("input");
+        cb.type = "checkbox";
+        cb.checked = checked;
+        cb.addEventListener("change", function () {
+          state.checks[item.id] = cb.checked;
+          li.classList.toggle("is-checked", cb.checked);
+          saveChecks();
+          updateProgress();
+        });
+
+        var span = el("span", "checklist-text", formatInline(item.text));
+        label.appendChild(cb);
+        label.appendChild(span);
+        li.appendChild(label);
+        ul.appendChild(li);
+      });
+
+      grp.appendChild(ul);
+      card.appendChild(grp);
+    }
+
+    renderGroup(data.ui.checklistPart1Group, category.checklist);
+    renderGroup(data.ui.checklistPart2Group, data.common.checklist);
+
+    sec.appendChild(card);
+    return sec;
+  }
+
+  /* ---------- Render Category Page ---------- */
+  function renderCategoryPage(category) {
+    document.title = t(category.title) + " · " + t(data.meta.siteName);
+    var frag = document.createDocumentFragment();
+
+    /* Sticky Top Bar */
+    var header = el("header", "topbar");
+    var inner = el("div", "topbar-inner");
+
+    /* Top Row: Back + Category Name + KR|EN toggle */
+    var row = el("div", "topbar-row");
+    var left = el("div", "topbar-left");
+
+    var back = el("a", "back-link", "&larr;");
+    back.href = buildPageHref("index.html");
+    back.setAttribute("aria-label", t(data.ui.backToHome));
+    back.setAttribute("title", t(data.ui.backToHome));
+    left.appendChild(back);
+
+    left.appendChild(el("span", "brand-mark", "YAMI"));
+    left.appendChild(el("h1", "topbar-title", escapeHtml(t(category.title))));
+
+    row.appendChild(left);
+    row.appendChild(createLangToggle());
+    inner.appendChild(row);
+
+    /* Second Row: Part 1 / Part 2 Tab Switch + Jump-to-section Menu */
+    var nav = el("div", "topbar-nav");
+
+    var tabs = el("div", "part-tabs");
+    tabs.setAttribute("role", "tablist");
+
+    var tab1 = el(
+      "button",
+      "part-tab" + (state.activePart === "part-1" ? " is-active" : ""),
+      escapeHtml(t(data.ui.part1Tab))
+    );
+    tab1.type = "button";
+    tab1.setAttribute("role", "tab");
+    tab1.setAttribute("data-target-part", "part-1");
+    tab1.setAttribute("aria-selected", state.activePart === "part-1" ? "true" : "false");
+    tab1.addEventListener("click", function () {
+      scrollToId("part-1");
+      setActivePart("part-1");
+    });
+
+    var tab2 = el(
+      "button",
+      "part-tab" + (state.activePart === "part-2" ? " is-active" : ""),
+      escapeHtml(t(data.ui.part2Tab))
+    );
+    tab2.type = "button";
+    tab2.setAttribute("role", "tab");
+    tab2.setAttribute("data-target-part", "part-2");
+    tab2.setAttribute("aria-selected", state.activePart === "part-2" ? "true" : "false");
+    tab2.addEventListener("click", function () {
+      scrollToId("part-2");
+      setActivePart("part-2");
+    });
+
+    tabs.appendChild(tab1);
+    tabs.appendChild(tab2);
+    nav.appendChild(tabs);
+
+    /* Jump-to-section dropdown menu */
+    var jumpWrap = el("div", "jump-menu-wrap");
+    var jumpBtn = el("button", "jump-btn", escapeHtml(t(data.ui.jumpMenuButton)) + " &#9662;");
+    jumpBtn.type = "button";
+    jumpBtn.setAttribute("aria-expanded", "false");
+    jumpBtn.setAttribute("aria-haspopup", "true");
+
+    var popover = el("nav", "jump-popover");
+    popover.setAttribute("aria-label", t(data.ui.jumpMenuTitle));
+    popover.hidden = true;
+
+    function addJumpGroup(labelText, entries) {
+      if (!entries || entries.length === 0) return;
+      popover.appendChild(el("div", "jump-group-label", escapeHtml(labelText)));
+      entries.forEach(function (entry) {
+        var btn = el("button", "jump-item", escapeHtml(entry.label));
+        btn.type = "button";
+        btn.addEventListener("click", function () {
+          closeJumpMenu();
+          scrollToId(entry.id);
+          if (entry.part) setActivePart(entry.part);
+        });
+        popover.appendChild(btn);
+      });
+    }
+
+    var part1Entries = [];
+    if (category.sections && category.sections.length > 0) {
+      category.sections.forEach(function (s) {
+        part1Entries.push({ id: s.id, label: t(s.title), part: "part-1" });
+      });
+    } else {
+      part1Entries.push({
+        id: "part-1",
+        label: t(data.ui.comingSoonCardTitle),
+        part: "part-1"
+      });
+    }
+    addJumpGroup(t(data.ui.part1Tab), part1Entries);
+
+    var part2Entries = data.common.sections.map(function (s) {
+      return { id: s.id, label: t(s.title), part: "part-2" };
+    });
+    addJumpGroup(t(data.ui.part2Tab), part2Entries);
+
+    addJumpGroup(t(data.ui.checklistTitle), [
+      { id: "checklist", label: t(data.ui.checklistTitle), part: "part-2" }
+    ]);
+
+    function closeJumpMenu() {
+      state.jumpOpen = false;
+      popover.hidden = true;
+      jumpBtn.setAttribute("aria-expanded", "false");
+    }
+
+    jumpBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      state.jumpOpen = !state.jumpOpen;
+      popover.hidden = !state.jumpOpen;
+      jumpBtn.setAttribute("aria-expanded", state.jumpOpen ? "true" : "false");
+    });
+
+    jumpWrap.appendChild(jumpBtn);
+    jumpWrap.appendChild(popover);
+    nav.appendChild(jumpWrap);
+
+    inner.appendChild(nav);
+    header.appendChild(inner);
+    frag.appendChild(header);
+
+    /* Main Content */
+    var main = el("main", "container");
+
+    /* PART 1 */
+    var part1 = el("section", "guide-part");
+    part1.id = "part-1";
+
+    var p1Head = el("div", "part-header");
+    p1Head.appendChild(el("span", "part-eyebrow", escapeHtml(t(data.ui.part1Label))));
+    p1Head.appendChild(
+      el(
+        "h2",
+        "part-title",
+        escapeHtml(t(category.title) + " — " + t(data.ui.part1TitlePrefix))
+      )
+    );
+    if (category.intro) {
+      p1Head.appendChild(el("p", "part-intro", formatInline(category.intro)));
+    }
+    part1.appendChild(p1Head);
+
+    if (category.status === "ready" && category.sections && category.sections.length > 0) {
+      category.sections.forEach(function (sec) {
+        part1.appendChild(renderSectionCard(sec));
+      });
+    } else {
+      var soonCard = el("div", "coming-soon-card");
+      soonCard.appendChild(
+        el("span", "status-badge is-soon", escapeHtml(t(data.ui.comingSoonBadge)))
+      );
+      soonCard.appendChild(el("h3", "", escapeHtml(t(data.ui.comingSoonCardTitle))));
+      soonCard.appendChild(el("p", "", formatInline(data.ui.comingSoonCardBody)));
+      var cta = el("button", "primary-link-btn", escapeHtml(t(data.ui.goToPart2Cta)) + " &darr;");
+      cta.type = "button";
+      cta.addEventListener("click", function () {
+        scrollToId("part-2");
+        setActivePart("part-2");
+      });
+      soonCard.appendChild(cta);
+      part1.appendChild(soonCard);
+    }
+    main.appendChild(part1);
+
+    /* PART 2 (Rendered from single shared source: data.common) */
+    var part2 = el("section", "guide-part");
+    part2.id = "part-2";
+
+    var p2Head = el("div", "part-header");
+    p2Head.appendChild(el("span", "part-eyebrow is-part2", escapeHtml(t(data.ui.part2Label))));
+    p2Head.appendChild(el("h2", "part-title", escapeHtml(t(data.ui.part2Title))));
+    p2Head.appendChild(el("p", "part-intro", formatInline(data.common.intro)));
+    part2.appendChild(p2Head);
+
+    data.common.sections.forEach(function (sec) {
+      part2.appendChild(renderSectionCard(sec));
+    });
+    main.appendChild(part2);
+
+    /* Pre-Upload Checklist */
+    main.appendChild(renderChecklist(category));
+
+    frag.appendChild(main);
+    frag.appendChild(createFooter());
+
+    appEl.innerHTML = "";
+    appEl.appendChild(frag);
+  }
+
+  /* ---------- Scroll & Active Tab Sync ---------- */
+  function scrollToId(id) {
+    var target = document.getElementById(id);
+    if (!target) return;
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function setActivePart(partId) {
+    state.activePart = partId;
+    var buttons = document.querySelectorAll(".part-tab");
+    for (var i = 0; i < buttons.length; i++) {
+      var isMatch = buttons[i].getAttribute("data-target-part") === partId;
+      buttons[i].classList.toggle("is-active", isMatch);
+      buttons[i].setAttribute("aria-selected", isMatch ? "true" : "false");
+    }
+  }
+
+  function onScrollSync() {
+    if (pageId === "landing") return;
+    var p2 = document.getElementById("part-2");
+    if (!p2) return;
+    var rect = p2.getBoundingClientRect();
+    var nextPart = rect.top <= 160 ? "part-2" : "part-1";
+    if (nextPart !== state.activePart) {
+      setActivePart(nextPart);
+    }
+  }
+
+  /* ---------- Main Render & Language Switch ---------- */
+  function setLanguage(lang) {
+    if (lang !== "ko" && lang !== "en") return;
+    if (state.lang === lang) return;
+    state.lang = lang;
+    document.documentElement.lang = lang;
+    safeSet(STORAGE_LANG_KEY, lang);
+    updateUrlLang(lang);
+    render();
+  }
+
+  function render() {
+    document.documentElement.lang = state.lang;
+    if (pageId === "landing") {
+      renderLanding();
+      return;
+    }
+    var category = getCategory(pageId);
+    if (category) {
+      renderCategoryPage(category);
+    } else {
+      renderLanding();
+    }
+  }
+
+  /* Close jump popover on outside click or Escape */
+  document.addEventListener("click", function (e) {
+    if (!state.jumpOpen) return;
+    var wrap = document.querySelector(".jump-menu-wrap");
+    if (wrap && !wrap.contains(e.target)) {
+      var pop = wrap.querySelector(".jump-popover");
+      var btn = wrap.querySelector(".jump-btn");
+      if (pop) pop.hidden = true;
+      if (btn) btn.setAttribute("aria-expanded", "false");
+      state.jumpOpen = false;
+    }
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && state.jumpOpen) {
+      var pop = document.querySelector(".jump-popover");
+      var btn = document.querySelector(".jump-btn");
+      if (pop) pop.hidden = true;
+      if (btn) btn.setAttribute("aria-expanded", "false");
+      state.jumpOpen = false;
+    }
+  });
+
+  window.addEventListener("scroll", onScrollSync, { passive: true });
+
+  /* Boot */
+  state.lang = resolveInitialLang();
+  state.checks = loadChecks();
+  render();
+})();
