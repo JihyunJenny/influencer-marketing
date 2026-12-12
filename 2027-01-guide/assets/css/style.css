@@ -541,6 +541,64 @@ button {
   margin-bottom: 12px;
 }
 
+.coming-soon-card.is-compact {
+  text-align: left;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+
+.coming-soon-card.is-compact .card-header {
+  margin-bottom: 6px;
+}
+
+.coming-soon-card.is-compact p {
+  margin: 0;
+  max-width: none;
+}
+
+.video-alert-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 4px solid #f59e0b;
+  font-size: 13.5px;
+  color: #78350f;
+  line-height: 1.55;
+}
+
+.dont-callout-box {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-left: 4px solid #dc2626;
+  font-size: 14.5px;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.dont-callout-box p {
+  margin: 0;
+}
+
+.dont-callout-box p + p {
+  margin-top: 6px;
+}
+
+.section-subhead {
+  margin: 18px 0 10px;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.section-subhead:first-of-type {
+  margin-top: 4px;
+}
+
 .coming-soon-card h3 {
   margin: 0 0 8px;
   font-size: 18px;

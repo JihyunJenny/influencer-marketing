@@ -311,7 +311,7 @@
   }
 
   /* ---------- Shared Video Block Renderer ---------- */
-  function createVideoBlock(videos, videoNote) {
+  function createVideoBlock(videos, videoNote, videoLayout, videoAlert) {
     var vBlock = el("div", "video-block");
     var vHead = el("div", "video-block-head");
     var vLabel = el("span", "video-block-label");
@@ -324,7 +324,8 @@
     }
     vBlock.appendChild(vHead);
 
-    var vGrid = el("div", "video-grid" + (videos.length > 1 ? " is-multi" : ""));
+    var useMultiGrid = videos.length > 1 && videoLayout !== "stack";
+    var vGrid = el("div", "video-grid" + (useMultiGrid ? " is-multi" : ""));
     videos.forEach(function (vid, idx) {
       var item = el("div", "video-item");
       if (vid.label) {
@@ -340,11 +341,28 @@
       vGrid.appendChild(item);
     });
     vBlock.appendChild(vGrid);
+
+    if (videoAlert) {
+      vBlock.appendChild(el("div", "video-alert-box", formatInline(videoAlert)));
+    }
     return vBlock;
   }
 
   /* ---------- Render Section Card (shared by Part 1 & Part 2) ---------- */
   function renderSectionCard(sec) {
+    if (sec.comingSoon) {
+      var miniSoon = el("article", "coming-soon-card is-compact");
+      miniSoon.id = sec.id;
+      var sHead = el("div", "card-header");
+      sHead.appendChild(el("h3", "card-title", escapeHtml(t(sec.title))));
+      sHead.appendChild(el("span", "status-badge is-soon", escapeHtml(t(data.ui.comingSoonBadge))));
+      miniSoon.appendChild(sHead);
+      if (sec.body) {
+        miniSoon.appendChild(el("p", "", formatInline(sec.body)));
+      }
+      return miniSoon;
+    }
+
     var card = el("article", "guide-card");
     card.id = sec.id;
 
@@ -363,7 +381,7 @@
 
     /* Reference Videos */
     if (sec.videos && sec.videos.length > 0) {
-      card.appendChild(createVideoBlock(sec.videos, sec.videoNote));
+      card.appendChild(createVideoBlock(sec.videos, sec.videoNote, sec.videoLayout, sec.videoAlert));
     }
 
     /* Optional Product Feature Block (right after reference video, before bullets) */
@@ -381,9 +399,42 @@
       card.appendChild(fb);
     }
 
+    /* Optional Table Section placed before bullets (e.g., Video Flow table) */
+    if (sec.flowTable) {
+      if (sec.flowTable.heading) {
+        card.appendChild(el("h4", "section-subhead", escapeHtml(t(sec.flowTable.heading))));
+      }
+      var fWrap = el("div", "table-wrap");
+      var fTable = el("table", "guide-table");
+      var fThead = el("thead");
+      var fHeadTr = el("tr");
+      sec.flowTable.headers.forEach(function (h) {
+        fHeadTr.appendChild(el("th", "", escapeHtml(t(h))));
+      });
+      fThead.appendChild(fHeadTr);
+      fTable.appendChild(fThead);
+
+      var fTbody = el("tbody");
+      sec.flowTable.rows.forEach(function (row) {
+        var tr = el("tr");
+        row.forEach(function (cell) {
+          tr.appendChild(el("td", "", formatInline(cell)));
+        });
+        fTbody.appendChild(tr);
+      });
+      fTable.appendChild(fTbody);
+      fWrap.appendChild(fTable);
+      card.appendChild(fWrap);
+    }
+
     /* Optional lead paragraph */
     if (sec.lead) {
       card.appendChild(el("p", "card-lead", formatInline(sec.lead)));
+    }
+
+    /* Optional bullets heading */
+    if (sec.bulletsHeading) {
+      card.appendChild(el("h4", "section-subhead", escapeHtml(t(sec.bulletsHeading))));
     }
 
     /* Bullets */
@@ -393,6 +444,15 @@
         ul.appendChild(el("li", "", formatInline(b)));
       });
       card.appendChild(ul);
+    }
+
+    /* Optional Don't / Warning Callout Box */
+    if (sec.warningBox && sec.warningBox.lines && sec.warningBox.lines.length > 0) {
+      var wb = el("div", "dont-callout-box");
+      sec.warningBox.lines.forEach(function (line) {
+        wb.appendChild(el("p", "", formatInline(line)));
+      });
+      card.appendChild(wb);
     }
 
     /* Optional Sub-block (e.g., Product vs Platform balance) */
