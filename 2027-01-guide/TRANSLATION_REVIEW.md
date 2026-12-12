@@ -54,7 +54,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 31 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
 | 32 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
-## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (117 strings)
+## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (143 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -146,35 +146,61 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 86 | `text` | 권장 월령과 사용법에 맞게 내 아기와 함께 실제로 사용하는 장면(반응·편리함)을 담았나요? | Did you film real-life use with your baby (reactions and convenience) following the recommended age range (months) and instructions? |
 | 87 | `text` | 이유식·간식의 성분표 클로즈업, 실제 베네핏, 그리고 YAMI에서 사야 하는 이유(한국·일본 육아용품 셀렉션 & 가격)를 함께 연결했나요? | Did you include a close-up of the ingredient label, real-life benefits, and why to buy on YAMI (Korean & Japanese baby product selection and pricing)? |
 | 88 | `title` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
-| 89 | `summary` | 뷰티 (준비 중) · 퍼스널케어: 헤어·두피 케어 | Beauty (Coming soon) · Personal Care: Hair & Scalp Care |
+| 89 | `summary` | 뷰티 · 퍼스널케어: 헤어·두피 케어 | Beauty · Personal Care: Hair & Scalp Care |
 | 90 | `title` | 뷰티 | Beauty |
-| 91 | `body` | 뷰티 카테고리 가이드는 준비 중입니다. | The Beauty category guide is coming soon. |
-| 92 | `title` | 퍼스널케어: 헤어·두피 케어 (예: EPAIS) | Personal Care: Hair & Scalp Care (e.g., EPAIS) |
-| 93 | `label` | 레퍼런스 영상 1 | Reference video 1 |
-| 94 | `label` | 레퍼런스 영상 2 | Reference video 2 |
-| 95 | `videoAlert` | ⚠️ **두 레퍼런스 영상 모두 이 구성을 잘 표현하고 있어요. 촬영 전 반드시 두 영상을 처음부터 끝까지 전체 다 참고해 주세요!** | ⚠️ **Both reference videos demonstrate this flow really well. Before filming, be sure to watch both videos all the way through from start to finish!** |
-| 96 | `heading` | 영상 구성 흐름 | Video Flow |
-| 97 | `item` | 순서 | Step |
-| 98 | `item` | 이렇게 보여주세요 | How to show it |
-| 99 | `item` | ① 두피 고민 | ① Scalp concerns |
-| 100 | `item` | 나의 **두피 고민을 시각적으로** 보여주세요. | Show your **scalp concerns visually** on camera. |
-| 101 | `item` | ② Before & After | ② Before & After |
-| 102 | `item` | 관리 방법을 공유하기 전에, **좋아진 두피 상태를 사용 전·후(Before & After)** 형식으로 먼저 보여주세요. | Before sharing your routine, show the **improved scalp condition first in a before & after** format. |
-| 103 | `item` | ③ 관리 방법 + 베네핏 | ③ Routine + benefits |
-| 104 | `item` | 실제 관리 방법을 공유하면서 제품의 베네핏을 강조해 주세요. (아래 핵심 장면 참고) | Highlight the product's benefits while sharing your actual routine. (See the key scenes below) |
-| 105 | `bulletsHeading` | 꼭 담아야 할 핵심 장면 (EPAIS 예시) | Must-Include Key Scenes (EPAIS Example) |
-| 106 | `item` | **앰플 제형:** 돌려서 오픈한 뒤 누르면 **앰플이 엄청나게 나오는 장면**을 시각적으로 강조해 주세요. 그런데도 **떡지지 않아요.** | **Ampoule texture:** Twist open, press down, and visually highlight **how generously the ampoule dispenses**—yet it **won't leave hair greasy or flat.** |
-| 107 | `item` | **두피 특화 엑소좀:** **모공보다 3008배 작은 두피 특화 엑소좀**이 들어있다는 점을 강조해 주세요. | **Scalp-specific exosome:** Highlight that it contains **scalp-specific exosomes 3,008x smaller than pores**. |
-| 108 | `item` | **실제 사용 장면:** 실제로 **머리를 감고 바르는 장면**을 연출해 주세요. | **Real-life use:** Film yourself actually **washing your hair and applying the product**. |
-| 109 | `item` | **뿌리볼륨:** **젖은 머리에 바른 뒤 말리면 뿌리볼륨이 산다**는 점을 보여주세요. | **Root volume:** Show how **applying it to wet hair and drying it boosts your root volume**. |
-| 110 | `item` | **리프팅 효과는 덤:** **빗질을 하면서 두피 자극**까지 할 수 있어 리프팅 효과는 덤이에요. | **Bonus lifting effect:** **Brushing while stimulating the scalp** gives you a lifting effect as a bonus. |
-| 111 | `item` | 🚫 **절대로 제품만 보여주고 설명하지 말아주세요.** | 🚫 **Never just show the product and talk about it.** |
-| 112 | `item` | 실제로 사용하는 장면을 연출하고, **사용 전과 후의 차이를 시각적으로** 보여주세요. 그 과정 속에서 제품의 특장점을 자연스럽게 언급해 주시면 됩니다. | Film yourself actually using it and **visually show the before & after difference**. Naturally mention the product's key benefits as you go through that process. |
-| 113 | `keyPoint` | 두피 고민 → Before & After → 실제 사용(감고 → 바르고 → 말리고 → 빗질)하며 특장점 전달. | Scalp concerns → before & after → deliver key benefits while actually using it (wash → apply → dry → brush). |
-| 114 | `text` | 사용 전·후(Before & After) 두피 변화를 화면으로 보여줬나요? | Did you show the before & after scalp change on screen? |
-| 115 | `text` | 제품을 실제로 사용하는 장면(감고 → 바르고 → 말리고 → 빗질)을 담았나요? | Did you film yourself actually using it (wash → apply → dry → brush)? |
-| 116 | `title` | 브랜딩 | Branding |
-| 117 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 91 | `lead` | 뷰티는 경쟁이 치열한 카테고리예요. 제품을 '소개'하는 것만으로는 부족해요. **직접 발라서 보여주는 눈에 보이는 차이**, 그리고 **왜 이 제품을 YAMI에서 사야 하는지**가 핵심입니다. | Beauty is a fiercely competitive category. Simply introducing a product isn't enough—what matters most is **showing a visible difference by applying it yourself** and **explaining why shoppers should buy it on YAMI**. |
+| 92 | `bulletsHeading` | 뷰티 촬영 기본 원칙 | Beauty Filming Ground Rules |
+| 93 | `item` | **한 영상에 너무 많은 제품을 담지 마세요.** 메인 제품 **2~3개**만 골라 그 제품에 집중해 주세요. | **Don't pack too many products into one video.** Pick just **2–3 main products** and stay focused on them. |
+| 94 | `item` | 제품을 **직접 얼굴에 바르는 장면**을 꼭 보여주세요. | Always include clips of yourself **applying the products directly onto your face**. |
+| 95 | `item` | 사용 후 피부가 어떻게 좋아졌는지 **사용 전·후(Before & After)**로 시각적으로 보여주세요. | Visually show how your skin improved afterward with a clear **before & after**. |
+| 96 | `item` | 제품마다 **베네핏, 즉 왜 이 제품을 선택했는지**를 함께 이야기해 주세요. | For each product, share its **benefits—and why you chose it**. |
+| 97 | `item` | **메이크업 제품**이라면 직접 착용하고, 기존에 쓰던 제품이나 미국 제품과 비교해 **얼마나 편리한지, 시간이 지나도 얼마나 유지되는지** 보여주세요. | For **makeup products**, wear them yourself and show **how much more convenient they are and how well their staying power holds up over time** compared to your usual products or U.S. alternatives. |
+| 98 | `heading` | 레퍼런스 영상별 참고 포인트 | Reference Videos & Key Takeaways |
+| 99 | `title` | 레퍼런스 1: 선크림 (미국 vs 일본 선크림 비교) | Reference 1: Sunscreen (U.S. vs. Japanese Sunscreen Comparison) |
+| 100 | `item` | 미국 선크림과 일본 선크림을 비교하며, 일본 제품이 **발림성, 텍스처** 등에서 얼마나 좋은지 시각적으로 보여줘요. | Compares a U.S. sunscreen with a Japanese sunscreen, visually showing how much better the Japanese formula is in **how it spreads / application and texture**. |
+| 101 | `item` | **굉장히 얇게 발리지만, 실제로 바른 부분은 검게 보호되고 있는 사진**(예: UV 카메라)을 보여줘요. | Shows **a shot proving that even though it applies super thin, the applied area is solidly protected in dark coverage** (e.g., a UV camera). |
+| 102 | `item` | **바르지 않은 얼굴 vs 바른 얼굴**을 비교해 제품이 실제로 효과가 있다는 것을 보여줘요. | Compares **bare skin vs. sunscreen-applied skin** to prove the product actually works. |
+| 103 | `title` | 레퍼런스 2: 민감성 피부 (동아제약) | Reference 2: Sensitive Skin (Dong-A Pharmaceutical) |
+| 104 | `item` | 여드름 등 **민감성 피부 고민이 있는 쇼퍼**를 타깃으로, 동아제약 제품 사용 후 **사용 전·후 변화**를 시각적으로 보여줘요. | Targets **shoppers with sensitive skin concerns** such as acne, visually showing the **before & after results** from using Dong-A Pharmaceutical products. |
+| 105 | `item` | **한국 약국 화장품은 미국에서, 아마존에서도 구하기 어렵다**는 점을 강조해 **YAMI에서 사야 할 이유**를 만들어요. | Emphasizes that **Korean pharmacy skincare is hard to find in the U.S.—even on Amazon**, creating a compelling **reason to buy on YAMI**. |
+| 106 | `item` | **YAMI는 정품만 취급하기 때문에 가품 걱정이 없다**는 점도 강조해요. | Also highlights that **YAMI only carries authentic products, so there's zero worry about counterfeit products**. |
+| 107 | `title` | 레퍼런스 3: 메인 제품 2개에 집중 | Reference 3: Focusing on Just 2 Main Products |
+| 108 | `item` | 제품을 **2개만** 골라 집중해요. | Narrows the spotlight to **just 2 products**. |
+| 109 | `item` | 제품을 **직접 얼굴에 바르고**, 사용 후 피부가 어떻게 좋아졌는지 **사용 전·후**로 보여주며, 제품별 베네핏(왜 이 제품을 선택했는지)을 함께 전달해요. | Shows **applying each product directly to the face**, proves how the skin improved with a **before & after**, and shares each product's benefits (why they chose it). |
+| 110 | `title` | 레퍼런스 4: 메이크업 | Reference 4: Makeup |
+| 111 | `item` | 메이크업 제품을 **직접 착용**하고, 기존에 쓰던 제품이나 미국 제품과 비교해 **얼마나 편리한지** 전달해요. | Shows **wearing the makeup product directly** and highlights **how much more convenient it is** compared to their usual go-to or U.S. products. |
+| 112 | `item` | **편리한 디자인**을 강조하고, **8시간 후에도 처음 그대로 유지된 모습**을 보여줘요. | Highlights the **convenient design** and shows **staying power that still looks freshly applied 8 hours later**. |
+| 113 | `item` | 제품의 **핵심 베네핏**과 함께 '이 정도로 다르다'는 점을 보여줘서, 시청자가 **쓰던 제품에서 갈아타고 싶게** 만들어요. | Pairs the product's **core benefits** with a clear "here's how different it is" moment so viewers **want to switch from what they currently use**. |
+| 114 | `keyPoint` | 메인 제품 2~3개 → 직접 발라서 Before & After → 제품별 선택 이유 → 'YAMI에서 사야 하는 이유'(구하기 어려운 제품, 정품 보장, 가격). | 2–3 main products → apply directly for before & after → why you chose each product → "why buy on YAMI" (hard-to-find products, authentic products guaranteed, great pricing). |
+| 115 | `title` | 퍼스널케어: 헤어·두피 케어 (예: EPAIS) | Personal Care: Hair & Scalp Care (e.g., EPAIS) |
+| 116 | `label` | 레퍼런스 영상 1 | Reference video 1 |
+| 117 | `label` | 레퍼런스 영상 2 | Reference video 2 |
+| 118 | `videoAlert` | ⚠️ **두 레퍼런스 영상 모두 이 구성을 잘 표현하고 있어요. 촬영 전 반드시 두 영상을 처음부터 끝까지 전체 다 참고해 주세요!** | ⚠️ **Both reference videos demonstrate this flow really well. Before filming, be sure to watch both videos all the way through from start to finish!** |
+| 119 | `heading` | 영상 구성 흐름 | Video Flow |
+| 120 | `item` | 순서 | Step |
+| 121 | `item` | 이렇게 보여주세요 | How to show it |
+| 122 | `item` | ① 두피 고민 | ① Scalp concerns |
+| 123 | `item` | 나의 **두피 고민을 시각적으로** 보여주세요. | Show your **scalp concerns visually** on camera. |
+| 124 | `item` | ② Before & After | ② Before & After |
+| 125 | `item` | 관리 방법을 공유하기 전에, **좋아진 두피 상태를 사용 전·후(Before & After)** 형식으로 먼저 보여주세요. | Before sharing your routine, show the **improved scalp condition first in a before & after** format. |
+| 126 | `item` | ③ 관리 방법 + 베네핏 | ③ Routine + benefits |
+| 127 | `item` | 실제 관리 방법을 공유하면서 제품의 베네핏을 강조해 주세요. (아래 핵심 장면 참고) | Highlight the product's benefits while sharing your actual routine. (See the key scenes below) |
+| 128 | `bulletsHeading` | 꼭 담아야 할 핵심 장면 (EPAIS 예시) | Must-Include Key Scenes (EPAIS Example) |
+| 129 | `item` | **앰플 제형:** 돌려서 오픈한 뒤 누르면 **앰플이 엄청나게 나오는 장면**을 시각적으로 강조해 주세요. 그런데도 **떡지지 않아요.** | **Ampoule texture:** Twist open, press down, and visually highlight **how generously the ampoule dispenses**—yet it **won't leave hair greasy or flat.** |
+| 130 | `item` | **두피 특화 엑소좀:** **모공보다 3008배 작은 두피 특화 엑소좀**이 들어있다는 점을 강조해 주세요. | **Scalp-specific exosome:** Highlight that it contains **scalp-specific exosomes 3,008x smaller than pores**. |
+| 131 | `item` | **실제 사용 장면:** 실제로 **머리를 감고 바르는 장면**을 연출해 주세요. | **Real-life use:** Film yourself actually **washing your hair and applying the product**. |
+| 132 | `item` | **뿌리볼륨:** **젖은 머리에 바른 뒤 말리면 뿌리볼륨이 산다**는 점을 보여주세요. | **Root volume:** Show how **applying it to wet hair and drying it boosts your root volume**. |
+| 133 | `item` | **리프팅 효과는 덤:** **빗질을 하면서 두피 자극**까지 할 수 있어 리프팅 효과는 덤이에요. | **Bonus lifting effect:** **Brushing while stimulating the scalp** gives you a lifting effect as a bonus. |
+| 134 | `item` | 🚫 **절대로 제품만 보여주고 설명하지 말아주세요.** | 🚫 **Never just show the product and talk about it.** |
+| 135 | `item` | 실제로 사용하는 장면을 연출하고, **사용 전과 후의 차이를 시각적으로** 보여주세요. 그 과정 속에서 제품의 특장점을 자연스럽게 언급해 주시면 됩니다. | Film yourself actually using it and **visually show the before & after difference**. Naturally mention the product's key benefits as you go through that process. |
+| 136 | `keyPoint` | 두피 고민 → Before & After → 실제 사용(감고 → 바르고 → 말리고 → 빗질)하며 특장점 전달. | Scalp concerns → before & after → deliver key benefits while actually using it (wash → apply → dry → brush). |
+| 137 | `text` | 메인 제품을 2~3개로 좁혔나요? | Did you narrow it down to 2–3 main products? |
+| 138 | `text` | 직접 얼굴에 바르고 사용 전·후 차이를 화면으로 보여줬나요? | Did you apply them on your face and show the before & after on screen? |
+| 139 | `text` | (메이크업) 직접 착용하고 시간이 지난 뒤의 지속력을 보여줬나요? | (Makeup) Did you wear it and show how it holds up hours later? |
+| 140 | `text` | 사용 전·후(Before & After) 두피 변화를 화면으로 보여줬나요? | Did you show the before & after scalp change on screen? |
+| 141 | `text` | 제품을 실제로 사용하는 장면(감고 → 바르고 → 말리고 → 빗질)을 담았나요? | Did you film yourself actually using it (wash → apply → dry → brush)? |
+| 142 | `title` | 브랜딩 | Branding |
+| 143 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
 
 ## 4. Promotional Campaigns (campaign.html — 프로모션 캠페인) (17 strings)
 

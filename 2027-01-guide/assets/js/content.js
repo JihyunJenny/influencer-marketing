@@ -620,20 +620,141 @@ window.GUIDE_CONTENT = {
         en: "Beauty & Personal Care"
       },
       summary: {
-        ko: "뷰티 (준비 중) · 퍼스널케어: 헤어·두피 케어",
-        en: "Beauty (Coming soon) · Personal Care: Hair & Scalp Care"
+        ko: "뷰티 · 퍼스널케어: 헤어·두피 케어",
+        en: "Beauty · Personal Care: Hair & Scalp Care"
       },
       sections: [
         {
           id: "bpc-beauty",
-          comingSoon: true,
           title: {
             ko: "뷰티",
             en: "Beauty"
           },
-          body: {
-            ko: "뷰티 카테고리 가이드는 준비 중입니다.",
-            en: "The Beauty category guide is coming soon."
+          lead: {
+            ko: "뷰티는 경쟁이 치열한 카테고리예요. 제품을 '소개'하는 것만으로는 부족해요. **직접 발라서 보여주는 눈에 보이는 차이**, 그리고 **왜 이 제품을 YAMI에서 사야 하는지**가 핵심입니다.",
+            en: "Beauty is a fiercely competitive category. Simply introducing a product isn't enough—what matters most is **showing a visible difference by applying it yourself** and **explaining why shoppers should buy it on YAMI**."
+          },
+          bulletsHeading: {
+            ko: "뷰티 촬영 기본 원칙",
+            en: "Beauty Filming Ground Rules"
+          },
+          bullets: [
+            {
+              ko: "**한 영상에 너무 많은 제품을 담지 마세요.** 메인 제품 **2~3개**만 골라 그 제품에 집중해 주세요.",
+              en: "**Don't pack too many products into one video.** Pick just **2–3 main products** and stay focused on them."
+            },
+            {
+              ko: "제품을 **직접 얼굴에 바르는 장면**을 꼭 보여주세요.",
+              en: "Always include clips of yourself **applying the products directly onto your face**."
+            },
+            {
+              ko: "사용 후 피부가 어떻게 좋아졌는지 **사용 전·후(Before & After)**로 시각적으로 보여주세요.",
+              en: "Visually show how your skin improved afterward with a clear **before & after**."
+            },
+            {
+              ko: "제품마다 **베네핏, 즉 왜 이 제품을 선택했는지**를 함께 이야기해 주세요.",
+              en: "For each product, share its **benefits—and why you chose it**."
+            },
+            {
+              ko: "**메이크업 제품**이라면 직접 착용하고, 기존에 쓰던 제품이나 미국 제품과 비교해 **얼마나 편리한지, 시간이 지나도 얼마나 유지되는지** 보여주세요.",
+              en: "For **makeup products**, wear them yourself and show **how much more convenient they are and how well their staying power holds up over time** compared to your usual products or U.S. alternatives."
+            }
+          ],
+          refCards: {
+            heading: {
+              ko: "레퍼런스 영상별 참고 포인트",
+              en: "Reference Videos & Key Takeaways"
+            },
+            items: [
+              {
+                id: "bpc-beauty-ref-1",
+                title: {
+                  ko: "레퍼런스 1: 선크림 (미국 vs 일본 선크림 비교)",
+                  en: "Reference 1: Sunscreen (U.S. vs. Japanese Sunscreen Comparison)"
+                },
+                videoSrc: "assets/videos/beauty-personal-care/beauty-ref-1.mp4",
+                bullets: [
+                  {
+                    ko: "미국 선크림과 일본 선크림을 비교하며, 일본 제품이 **발림성, 텍스처** 등에서 얼마나 좋은지 시각적으로 보여줘요.",
+                    en: "Compares a U.S. sunscreen with a Japanese sunscreen, visually showing how much better the Japanese formula is in **how it spreads / application and texture**."
+                  },
+                  {
+                    ko: "**굉장히 얇게 발리지만, 실제로 바른 부분은 검게 보호되고 있는 사진**(예: UV 카메라)을 보여줘요.",
+                    en: "Shows **a shot proving that even though it applies super thin, the applied area is solidly protected in dark coverage** (e.g., a UV camera)."
+                  },
+                  {
+                    ko: "**바르지 않은 얼굴 vs 바른 얼굴**을 비교해 제품이 실제로 효과가 있다는 것을 보여줘요.",
+                    en: "Compares **bare skin vs. sunscreen-applied skin** to prove the product actually works."
+                  }
+                ]
+              },
+              {
+                id: "bpc-beauty-ref-2",
+                title: {
+                  ko: "레퍼런스 2: 민감성 피부 (동아제약)",
+                  en: "Reference 2: Sensitive Skin (Dong-A Pharmaceutical)"
+                },
+                videoSrc: "assets/videos/beauty-personal-care/beauty-ref-2.mp4",
+                bullets: [
+                  {
+                    ko: "여드름 등 **민감성 피부 고민이 있는 쇼퍼**를 타깃으로, 동아제약 제품 사용 후 **사용 전·후 변화**를 시각적으로 보여줘요.",
+                    en: "Targets **shoppers with sensitive skin concerns** such as acne, visually showing the **before & after results** from using Dong-A Pharmaceutical products."
+                  },
+                  {
+                    ko: "**한국 약국 화장품은 미국에서, 아마존에서도 구하기 어렵다**는 점을 강조해 **YAMI에서 사야 할 이유**를 만들어요.",
+                    en: "Emphasizes that **Korean pharmacy skincare is hard to find in the U.S.—even on Amazon**, creating a compelling **reason to buy on YAMI**."
+                  },
+                  {
+                    ko: "**YAMI는 정품만 취급하기 때문에 가품 걱정이 없다**는 점도 강조해요.",
+                    en: "Also highlights that **YAMI only carries authentic products, so there's zero worry about counterfeit products**."
+                  }
+                ]
+              },
+              {
+                id: "bpc-beauty-ref-3",
+                title: {
+                  ko: "레퍼런스 3: 메인 제품 2개에 집중",
+                  en: "Reference 3: Focusing on Just 2 Main Products"
+                },
+                videoSrc: "assets/videos/beauty-personal-care/beauty-ref-3.mp4",
+                bullets: [
+                  {
+                    ko: "제품을 **2개만** 골라 집중해요.",
+                    en: "Narrows the spotlight to **just 2 products**."
+                  },
+                  {
+                    ko: "제품을 **직접 얼굴에 바르고**, 사용 후 피부가 어떻게 좋아졌는지 **사용 전·후**로 보여주며, 제품별 베네핏(왜 이 제품을 선택했는지)을 함께 전달해요.",
+                    en: "Shows **applying each product directly to the face**, proves how the skin improved with a **before & after**, and shares each product's benefits (why they chose it)."
+                  }
+                ]
+              },
+              {
+                id: "bpc-beauty-ref-4",
+                title: {
+                  ko: "레퍼런스 4: 메이크업",
+                  en: "Reference 4: Makeup"
+                },
+                videoSrc: "assets/videos/beauty-personal-care/beauty-ref-4.mp4",
+                bullets: [
+                  {
+                    ko: "메이크업 제품을 **직접 착용**하고, 기존에 쓰던 제품이나 미국 제품과 비교해 **얼마나 편리한지** 전달해요.",
+                    en: "Shows **wearing the makeup product directly** and highlights **how much more convenient it is** compared to their usual go-to or U.S. products."
+                  },
+                  {
+                    ko: "**편리한 디자인**을 강조하고, **8시간 후에도 처음 그대로 유지된 모습**을 보여줘요.",
+                    en: "Highlights the **convenient design** and shows **staying power that still looks freshly applied 8 hours later**."
+                  },
+                  {
+                    ko: "제품의 **핵심 베네핏**과 함께 '이 정도로 다르다'는 점을 보여줘서, 시청자가 **쓰던 제품에서 갈아타고 싶게** 만들어요.",
+                    en: "Pairs the product's **core benefits** with a clear \"here's how different it is\" moment so viewers **want to switch from what they currently use**."
+                  }
+                ]
+              }
+            ]
+          },
+          keyPoint: {
+            ko: "메인 제품 2~3개 → 직접 발라서 Before & After → 제품별 선택 이유 → 'YAMI에서 사야 하는 이유'(구하기 어려운 제품, 정품 보장, 가격).",
+            en: "2–3 main products → apply directly for before & after → why you chose each product → \"why buy on YAMI\" (hard-to-find products, authentic products guaranteed, great pricing)."
           }
         },
         {
@@ -735,6 +856,27 @@ window.GUIDE_CONTENT = {
         }
       ],
       checklist: [
+        {
+          id: "bpc-chk-b1",
+          text: {
+            ko: "메인 제품을 2~3개로 좁혔나요?",
+            en: "Did you narrow it down to 2–3 main products?"
+          }
+        },
+        {
+          id: "bpc-chk-b2",
+          text: {
+            ko: "직접 얼굴에 바르고 사용 전·후 차이를 화면으로 보여줬나요?",
+            en: "Did you apply them on your face and show the before & after on screen?"
+          }
+        },
+        {
+          id: "bpc-chk-b3",
+          text: {
+            ko: "(메이크업) 직접 착용하고 시간이 지난 뒤의 지속력을 보여줬나요?",
+            en: "(Makeup) Did you wear it and show how it holds up hours later?"
+          }
+        },
         {
           id: "bpc-chk-1",
           text: {

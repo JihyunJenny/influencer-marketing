@@ -446,6 +446,40 @@
       card.appendChild(ul);
     }
 
+    /* Optional Reference Video Sub-Cards (each video in its own card with notes) */
+    if (sec.refCards && sec.refCards.items && sec.refCards.items.length > 0) {
+      if (sec.refCards.heading) {
+        card.appendChild(el("h4", "section-subhead", escapeHtml(t(sec.refCards.heading))));
+      }
+      var listWrap = el("div", "ref-cards-list");
+      sec.refCards.items.forEach(function (rc) {
+        var rCard = el("div", "ref-subcard");
+        if (rc.id) rCard.id = rc.id;
+        rCard.appendChild(el("h5", "ref-subcard-title", escapeHtml(t(rc.title))));
+
+        var rBody = el("div", "ref-subcard-body");
+        if (rc.videoSrc) {
+          var mediaWrap = el("div", "ref-subcard-media");
+          var vEl = getOrCreateVideo(rc.videoSrc);
+          vEl.textContent = t(data.ui.videoUnsupported);
+          mediaWrap.appendChild(vEl);
+          rBody.appendChild(mediaWrap);
+        }
+
+        if (rc.bullets && rc.bullets.length > 0) {
+          var rUl = el("ul", "guide-list");
+          rc.bullets.forEach(function (b) {
+            rUl.appendChild(el("li", "", formatInline(b)));
+          });
+          rBody.appendChild(rUl);
+        }
+
+        rCard.appendChild(rBody);
+        listWrap.appendChild(rCard);
+      });
+      card.appendChild(listWrap);
+    }
+
     /* Optional Don't / Warning Callout Box */
     if (sec.warningBox && sec.warningBox.lines && sec.warningBox.lines.length > 0) {
       var wb = el("div", "dont-callout-box");
