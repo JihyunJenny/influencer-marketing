@@ -27,6 +27,10 @@ window.GUIDE_CONTENT = {
       ko: "카테고리 선택",
       en: "Select a category"
     },
+    landingCampaignHeading: {
+      ko: "프로모션 캠페인",
+      en: "Promotional Campaigns"
+    },
     landingTip: {
       ko: "모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다.",
       en: "Every category page includes **Part 1 (Category guide)** and **Part 2 (Common guide)**."
@@ -45,6 +49,18 @@ window.GUIDE_CONTENT = {
     part1Tab: {
       ko: "Part 1 · 카테고리",
       en: "Part 1 · Category"
+    },
+    part1CampaignTab: {
+      ko: "Part 1 · 캠페인",
+      en: "Part 1 · Campaign"
+    },
+    campaignCardBadge: {
+      ko: "캠페인",
+      en: "Campaign"
+    },
+    checklistCampaignGroup: {
+      ko: "Part 1 · 프로모션 캠페인 핵심 포인트",
+      en: "Part 1 · Promotional campaign key points"
     },
     part2Tab: {
       ko: "Part 2 · 공통 가이드",
@@ -589,12 +605,123 @@ window.GUIDE_CONTENT = {
   ],
 
   /* ========================================================================
-     PART 2 — COMMON GUIDE (Defined ONCE, rendered into every category page)
+     PROMOTIONAL CAMPAIGNS (campaign.html — own page, Part 1 + shared Part 2)
+     ======================================================================== */
+  campaign: {
+    id: "campaign",
+    href: "campaign.html",
+    isCampaign: true,
+    status: "ready",
+    title: {
+      ko: "프로모션 캠페인",
+      en: "Promotional Campaigns"
+    },
+    part1Heading: {
+      ko: "프로모션 캠페인 (예: 설날, 블랙프라이데이)",
+      en: "Promotional Campaigns (e.g., Lunar New Year (Seollal), Black Friday)"
+    },
+    summary: {
+      ko: "설날, 블랙프라이데이 등 캠페인에 배정된 경우",
+      en: "If you're assigned to a campaign like Lunar New Year or Black Friday"
+    },
+    intro: {
+      ko: "설날, 블랙프라이데이처럼 특정 프로모션 캠페인에 배정되셨다면, 영상의 목표는 **\"지금 YAMI에서 사야 하는 이유\"**를 만들어 캠페인 페이지로 트래픽을 보내는 것이에요. 배정받은 캠페인의 기간과 혜택은 개별 브리프에서 꼭 확인해 주세요.",
+      en: "If you're assigned to a specific promotional campaign like Lunar New Year (Seollal) or Black Friday, the goal of your video is to create a clear **\"why buy on YAMI right now\"** moment that drives traffic to the campaign page. Be sure to check your individual brief for your assigned campaign's dates and offers."
+    },
+    videoNote: {
+      ko: "3개 레퍼런스를 편집 없이 합본",
+      en: "3 full references compiled without cuts"
+    },
+    videos: [
+      {
+        src: "assets/videos/campaign/promo-campaign.mp4"
+      }
+    ],
+    sections: [
+      {
+        id: "camp-dates",
+        title: {
+          ko: "1. 프로모션 기간을 정확하게",
+          en: "1. State the Promotion Period Clearly"
+        },
+        bullets: [
+          {
+            ko: "프로모션의 **정확한 기간**(시작일~종료일)을 멘트와 자막으로 명확하게 알려주세요.",
+            en: "Clearly state the **exact promotion period** (start date to end date) both verbally and in on-screen captions."
+          },
+          {
+            ko: "\"지금 사야 하는 이유\"가 분명해지도록, 기간 한정이라는 점을 강조해 주세요.",
+            en: "Emphasize that it's a limited-time offer so the \"reason to buy right now\" is unmistakable."
+          }
+        ]
+      },
+      {
+        id: "camp-pricing",
+        title: {
+          ko: "2. 그 시점의 가격으로 쇼핑한 경험",
+          en: "2. Your Shopping Experience at Promotional Prices"
+        },
+        bullets: [
+          {
+            ko: "프로모션 기간의 **경쟁력 있는 가격**으로 구매한 제품과 실제 쇼핑 경험을 보여주세요.",
+            en: "Show the products you bought at **competitive prices** during the promotion period along with your real shopping experience."
+          },
+          {
+            ko: "앱에서 할인된 가격이 보이는 화면을 함께 보여주면 더 효과적이에요. (공통 가이드 ④)",
+            en: "It's even more effective if you include an app screen clip showing the discounted prices. (Common guide ④)"
+          }
+        ]
+      },
+      {
+        id: "camp-connect",
+        title: {
+          ko: "3. 프로모션 + 제품 + YAMI의 강점 연결",
+          en: "3. Connect the Promotion + Product + YAMI's Strengths"
+        },
+        bullets: [
+          {
+            ko: "프로모션 혜택, 소개하는 제품의 매력, YAMI의 강점(가격 경쟁력, 빠른 배송, 다양한 셀렉션)을 함께 엮어 주세요. (공통 가이드 ③)",
+            en: "Tie together the promotional offer, what makes the product appealing, and YAMI's strengths (competitive pricing, fast shipping, and wide product selection). (Common guide ③)"
+          }
+        ]
+      }
+    ],
+    keyPoint: {
+      ko: "정확한 기간 → 그 시점의 가격으로 구매한 경험 → \"지금 YAMI에서 사야 하는 이유\".",
+      en: "Exact promotion period → shopping experience at those prices → \"why buy on YAMI right now.\""
+    },
+    checklist: [
+      {
+        id: "camp-chk-1",
+        text: {
+          ko: "프로모션의 정확한 기간(시작일~종료일)과 기간 한정 혜택을 멘트와 자막으로 명확히 안내했나요?",
+          en: "Did you clearly state the exact promotion period (start–end dates) and limited-time offer both verbally and in captions?"
+        }
+      },
+      {
+        id: "camp-chk-2",
+        text: {
+          ko: "프로모션 기간의 경쟁력 있는 가격(가능하면 앱 할인 가격 화면 포함)과 실제 쇼핑 경험을 보여줬나요?",
+          en: "Did you show the competitive prices during the promotion period (ideally with an app screen clip of the discounted price) and your shopping experience?"
+        }
+      },
+      {
+        id: "camp-chk-3",
+        text: {
+          ko: "프로모션 혜택 + 제품 매력 + YAMI의 강점(가격, 배송, 셀렉션)을 연결해 \"지금 YAMI에서 사야 하는 이유\"를 만들었나요?",
+          en: "Did you connect the promotion + product appeal + YAMI's strengths (pricing, shipping, product selection) to create a \"why buy on YAMI right now\" moment?"
+        }
+      }
+    ]
+  },
+
+  /* ========================================================================
+     PART 2 — COMMON GUIDE (Defined ONCE, rendered into every page: ①–⑤)
      ======================================================================== */
   common: {
     intro: {
-      ko: "이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *\"이 제품은 YAMI에서 사야겠다\"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤는 선택, ⑥은 프로모션 캠페인에 배정된 경우에만 해당됩니다.",
-      en: "The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *\"I need to buy this on YAMI.\"* Below, ①–④ are required, ⑤ is optional, and ⑥ applies only if you are assigned to a promotional campaign."
+      ko: "이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *\"이 제품은 YAMI에서 사야겠다\"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤는 선택입니다. **설날, 블랙프라이데이 등 프로모션 캠페인에 배정되셨다면 [프로모션 캠페인 가이드](campaign.html)도 꼭 확인해 주세요.**",
+      en: "The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *\"I need to buy this on YAMI.\"* Below, ①–④ are required and ⑤ is optional. **If you're assigned to a promotional campaign like Lunar New Year (Seollal) or Black Friday, be sure to check the [Promotional Campaigns Guide](campaign.html) as well.**"
     },
     sections: [
       {
@@ -793,37 +920,6 @@ window.GUIDE_CONTENT = {
             en: "Affiliate program sign-up: [AFFILIATE_SIGNUP_LINK]"
           }
         ]
-      },
-      {
-        id: "common-promo-campaign",
-        badge: "promo",
-        title: {
-          ko: "⑥ 프로모션 캠페인에 배정된 경우 (예: 설날, 블랙프라이데이)",
-          en: "⑥ If Assigned to a Promotional Campaign (e.g., Lunar New Year, Black Friday)"
-        },
-        videoNote: {
-          ko: "3개 레퍼런스를 편집 없이 합본",
-          en: "3 full references compiled without cuts"
-        },
-        videos: [
-          {
-            src: "assets/videos/common/promo-campaign.mp4"
-          }
-        ],
-        bullets: [
-          {
-            ko: "프로모션의 **정확한 기간**을 명확하게 알려주세요.",
-            en: "Clearly state the **exact dates** of the promotion."
-          },
-          {
-            ko: "해당 기간의 **경쟁력 있는 가격**으로 구매한 제품과 쇼핑 경험을 보여주세요.",
-            en: "Showcase the products you bought at **competitive promotional prices** and share your shopping experience."
-          },
-          {
-            ko: "프로모션 + 소개 제품 + YAMI의 강점(가격, 배송, 셀렉션)을 함께 엮어서 **\"지금 YAMI에서 사야 하는 이유\"**를 만들어 주세요.",
-            en: "Tie together the promotion + featured product + YAMI's strengths (pricing, shipping, product selection) to create a clear **\"why buy on YAMI right now\"** moment."
-          }
-        ]
       }
     ],
     checklist: [
@@ -860,13 +956,6 @@ window.GUIDE_CONTENT = {
         text: {
           ko: "[선택] 댓글 이벤트를 진행하는 경우 Comment-to-DM 및 제휴 링크 설정을 확인했나요?",
           en: "[Optional] If running a comment event, did you verify your Comment-to-DM setup and affiliate link?"
-        }
-      },
-      {
-        id: "common-chk-6",
-        text: {
-          ko: "[프로모션] 프로모션 캠페인에 배정된 경우 정확한 기간과 지금 YAMI에서 사야 하는 이유를 명확히 담았나요?",
-          en: "[Promo] If assigned to a promotional campaign, did you clearly include the exact dates and why to buy on YAMI right now?"
         }
       }
     ]

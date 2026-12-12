@@ -208,6 +208,7 @@
   }
 
   function getCategory(id) {
+    if (id === "campaign" && data.campaign) return data.campaign;
     for (var i = 0; i < data.categories.length; i++) {
       if (data.categories[i].id === id) return data.categories[i];
     }
@@ -272,6 +273,36 @@
       grid.appendChild(card);
     });
     main.appendChild(grid);
+
+    /* 5th Card: Promotional Campaigns — visually set apart below the 4 categories */
+    if (data.campaign) {
+      var campDivider = el("div", "campaign-section-divider");
+      campDivider.appendChild(
+        el("h2", "section-heading-sm", escapeHtml(t(data.meta.landingCampaignHeading)))
+      );
+      main.appendChild(campDivider);
+
+      var campCard = el("a", "category-card campaign-feature-card");
+      campCard.href = buildPageHref(data.campaign.href);
+
+      var cTop = el("div", "category-card-top");
+      var cText = el("div", "");
+      cText.appendChild(el("h2", "", escapeHtml(t(data.campaign.title))));
+      cText.appendChild(el("p", "", escapeHtml(t(data.campaign.summary))));
+      cTop.appendChild(cText);
+      cTop.appendChild(
+        el("span", "status-badge is-campaign", escapeHtml(t(data.ui.campaignCardBadge)))
+      );
+      campCard.appendChild(cTop);
+
+      var cFoot = el("div", "category-card-foot");
+      cFoot.appendChild(el("span", "", escapeHtml(t(data.ui.availableBadge))));
+      cFoot.appendChild(el("span", "", "&rarr;"));
+      campCard.appendChild(cFoot);
+
+      main.appendChild(campCard);
+    }
+
     frag.appendChild(main);
     frag.appendChild(createFooter());
 
@@ -487,7 +518,10 @@
       card.appendChild(grp);
     }
 
-    renderGroup(data.ui.checklistPart1Group, category.checklist);
+    var part1GroupTitle = category.isCampaign
+      ? data.ui.checklistCampaignGroup
+      : data.ui.checklistPart1Group;
+    renderGroup(part1GroupTitle, category.checklist);
     renderGroup(data.ui.checklistPart2Group, data.common.checklist);
 
     sec.appendChild(card);
@@ -526,10 +560,11 @@
     var tabs = el("div", "part-tabs");
     tabs.setAttribute("role", "tablist");
 
+    var part1TabPair = category.isCampaign ? data.ui.part1CampaignTab : data.ui.part1Tab;
     var tab1 = el(
       "button",
       "part-tab" + (state.activePart === "part-1" ? " is-active" : ""),
-      escapeHtml(t(data.ui.part1Tab))
+      escapeHtml(t(part1TabPair))
     );
     tab1.type = "button";
     tab1.setAttribute("role", "tab");
@@ -596,7 +631,7 @@
         part: "part-1"
       });
     }
-    addJumpGroup(t(data.ui.part1Tab), part1Entries);
+    addJumpGroup(t(part1TabPair), part1Entries);
 
     var part2Entries = data.common.sections.map(function (s) {
       return { id: s.id, label: t(s.title), part: "part-2" };
@@ -637,13 +672,10 @@
 
     var p1Head = el("div", "part-header");
     p1Head.appendChild(el("span", "part-eyebrow", escapeHtml(t(data.ui.part1Label))));
-    p1Head.appendChild(
-      el(
-        "h2",
-        "part-title",
-        escapeHtml(t(category.title) + " — " + t(data.ui.part1TitlePrefix))
-      )
-    );
+    var p1HeadingText = category.part1Heading
+      ? t(category.part1Heading)
+      : t(category.title) + " — " + t(data.ui.part1TitlePrefix);
+    p1Head.appendChild(el("h2", "part-title", escapeHtml(p1HeadingText)));
     if (category.intro) {
       p1Head.appendChild(el("p", "part-intro", formatInline(category.intro)));
     }

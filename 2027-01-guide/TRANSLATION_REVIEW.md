@@ -4,7 +4,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 
 > **Placeholder still to fill in:** `[AFFILIATE_SIGNUP_LINK]`
 
-## 1. Site Metadata & Landing Page (7 strings)
+## 1. Site Metadata & Landing Page (8 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -13,42 +13,46 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 3 | `landingTitle` | YAMI 크리에이터 촬영 가이드 | YAMI Creator Filming Guide |
 | 4 | `landingSubtitle` | 촬영 전에 배정받은 카테고리를 선택해 필수 가이드와 레퍼런스 영상을 확인해 주세요. | Select your assigned category before filming to review the required guidelines and reference videos. |
 | 5 | `landingCategoriesHeading` | 카테고리 선택 | Select a category |
-| 6 | `landingTip` | 모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다. | Every category page includes **Part 1 (Category guide)** and **Part 2 (Common guide)**. |
-| 7 | `footer` | 문의: jenny.seo@yamibuy.com | Contact: jenny.seo@yamibuy.com |
+| 6 | `landingCampaignHeading` | 프로모션 캠페인 | Promotional Campaigns |
+| 7 | `landingTip` | 모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다. | Every category page includes **Part 1 (Category guide)** and **Part 2 (Common guide)**. |
+| 8 | `footer` | 문의: jenny.seo@yamibuy.com | Contact: jenny.seo@yamibuy.com |
 
-## 2. UI Labels & Controls (29 strings)
+## 2. UI Labels & Controls (32 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
 | 1 | `backToHome` | 전체 카테고리 | All categories |
 | 2 | `part1Tab` | Part 1 · 카테고리 | Part 1 · Category |
-| 3 | `part2Tab` | Part 2 · 공통 가이드 | Part 2 · Common guide |
-| 4 | `part1Label` | PART 1 | PART 1 |
-| 5 | `part1TitlePrefix` | 카테고리 가이드 | Category guide |
-| 6 | `part2Label` | PART 2 | PART 2 |
-| 7 | `part2Title` | 공통 가이드 | Common guide |
-| 8 | `jumpMenuButton` | 섹션 이동 | Jump to |
-| 9 | `jumpMenuTitle` | 바로 이동하기 | Jump to section |
-| 10 | `referenceVideo` | 레퍼런스 영상 | Reference video |
-| 11 | `videoClipLabel` | 레퍼런스 | Reference |
-| 12 | `keyPoint` | 핵심 포인트 | Key point |
-| 13 | `comingSoonBadge` | 준비 중 | Coming soon |
-| 14 | `availableBadge` | 가이드 보기 | View guide |
-| 15 | `comingSoonCardTitle` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
-| 16 | `comingSoonCardBody` | 이 카테고리의 세부 가이드는 곧 업데이트될 예정입니다. 아래 **Part 2 공통 가이드**는 모든 카테고리에 동일하게 적용되니 먼저 확인해 주세요. | Detailed guidelines for this category are coming soon. Please review the **Part 2 Common guide** below first—it applies to every category. |
-| 17 | `goToPart2Cta` | Part 2 공통 가이드 보기 | Go to Part 2 Common guide |
-| 18 | `checklistTitle` | 업로드 전 체크리스트 | Pre-upload checklist |
-| 19 | `checklistSubtitle` | 촬영과 편집을 마친 뒤 업로드 전에 빠진 항목이 없는지 체크해 주세요. | Before uploading, check off every item to make sure nothing is missing. |
-| 20 | `checklistPart1Group` | Part 1 · 카테고리 핵심 포인트 | Part 1 · Category key points |
-| 21 | `checklistPart2Group` | Part 2 · 공통 가이드 핵심 포인트 | Part 2 · Common guide key points |
-| 22 | `checklistProgressSuffix` | 완료 | checked |
-| 23 | `checklistReset` | 초기화 | Reset |
-| 24 | `badgeRequired` | [필수] | [Required] |
-| 25 | `badgeOptional` | [선택] | [Optional] |
-| 26 | `badgePromo` | [프로모션] | [Promo] |
-| 27 | `langToggleAria` | 언어 전환 (한국어 / 영어) | Switch language (Korean / English) |
-| 28 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
-| 29 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
+| 3 | `part1CampaignTab` | Part 1 · 캠페인 | Part 1 · Campaign |
+| 4 | `campaignCardBadge` | 캠페인 | Campaign |
+| 5 | `checklistCampaignGroup` | Part 1 · 프로모션 캠페인 핵심 포인트 | Part 1 · Promotional campaign key points |
+| 6 | `part2Tab` | Part 2 · 공통 가이드 | Part 2 · Common guide |
+| 7 | `part1Label` | PART 1 | PART 1 |
+| 8 | `part1TitlePrefix` | 카테고리 가이드 | Category guide |
+| 9 | `part2Label` | PART 2 | PART 2 |
+| 10 | `part2Title` | 공통 가이드 | Common guide |
+| 11 | `jumpMenuButton` | 섹션 이동 | Jump to |
+| 12 | `jumpMenuTitle` | 바로 이동하기 | Jump to section |
+| 13 | `referenceVideo` | 레퍼런스 영상 | Reference video |
+| 14 | `videoClipLabel` | 레퍼런스 | Reference |
+| 15 | `keyPoint` | 핵심 포인트 | Key point |
+| 16 | `comingSoonBadge` | 준비 중 | Coming soon |
+| 17 | `availableBadge` | 가이드 보기 | View guide |
+| 18 | `comingSoonCardTitle` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 19 | `comingSoonCardBody` | 이 카테고리의 세부 가이드는 곧 업데이트될 예정입니다. 아래 **Part 2 공통 가이드**는 모든 카테고리에 동일하게 적용되니 먼저 확인해 주세요. | Detailed guidelines for this category are coming soon. Please review the **Part 2 Common guide** below first—it applies to every category. |
+| 20 | `goToPart2Cta` | Part 2 공통 가이드 보기 | Go to Part 2 Common guide |
+| 21 | `checklistTitle` | 업로드 전 체크리스트 | Pre-upload checklist |
+| 22 | `checklistSubtitle` | 촬영과 편집을 마친 뒤 업로드 전에 빠진 항목이 없는지 체크해 주세요. | Before uploading, check off every item to make sure nothing is missing. |
+| 23 | `checklistPart1Group` | Part 1 · 카테고리 핵심 포인트 | Part 1 · Category key points |
+| 24 | `checklistPart2Group` | Part 2 · 공통 가이드 핵심 포인트 | Part 2 · Common guide key points |
+| 25 | `checklistProgressSuffix` | 완료 | checked |
+| 26 | `checklistReset` | 초기화 | Reset |
+| 27 | `badgeRequired` | [필수] | [Required] |
+| 28 | `badgeOptional` | [선택] | [Optional] |
+| 29 | `badgePromo` | [프로모션] | [Promo] |
+| 30 | `langToggleAria` | 언어 전환 (한국어 / 영어) | Switch language (Korean / English) |
+| 31 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
+| 32 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
 ## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (83 strings)
 
@@ -138,11 +142,33 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 82 | `title` | 브랜딩 | Branding |
 | 83 | `summary` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
 
-## 5. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (49 strings)
+## 4. Promotional Campaigns (campaign.html — 프로모션 캠페인) (17 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
-| 1 | `intro` | 이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *"이 제품은 YAMI에서 사야겠다"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤는 선택, ⑥은 프로모션 캠페인에 배정된 경우에만 해당됩니다. | The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *"I need to buy this on YAMI."* Below, ①–④ are required, ⑤ is optional, and ⑥ applies only if you are assigned to a promotional campaign. |
+| 1 | `title` | 프로모션 캠페인 | Promotional Campaigns |
+| 2 | `part1Heading` | 프로모션 캠페인 (예: 설날, 블랙프라이데이) | Promotional Campaigns (e.g., Lunar New Year (Seollal), Black Friday) |
+| 3 | `summary` | 설날, 블랙프라이데이 등 캠페인에 배정된 경우 | If you're assigned to a campaign like Lunar New Year or Black Friday |
+| 4 | `intro` | 설날, 블랙프라이데이처럼 특정 프로모션 캠페인에 배정되셨다면, 영상의 목표는 **"지금 YAMI에서 사야 하는 이유"**를 만들어 캠페인 페이지로 트래픽을 보내는 것이에요. 배정받은 캠페인의 기간과 혜택은 개별 브리프에서 꼭 확인해 주세요. | If you're assigned to a specific promotional campaign like Lunar New Year (Seollal) or Black Friday, the goal of your video is to create a clear **"why buy on YAMI right now"** moment that drives traffic to the campaign page. Be sure to check your individual brief for your assigned campaign's dates and offers. |
+| 5 | `videoNote` | 3개 레퍼런스를 편집 없이 합본 | 3 full references compiled without cuts |
+| 6 | `title` | 1. 프로모션 기간을 정확하게 | 1. State the Promotion Period Clearly |
+| 7 | `item` | 프로모션의 **정확한 기간**(시작일~종료일)을 멘트와 자막으로 명확하게 알려주세요. | Clearly state the **exact promotion period** (start date to end date) both verbally and in on-screen captions. |
+| 8 | `item` | "지금 사야 하는 이유"가 분명해지도록, 기간 한정이라는 점을 강조해 주세요. | Emphasize that it's a limited-time offer so the "reason to buy right now" is unmistakable. |
+| 9 | `title` | 2. 그 시점의 가격으로 쇼핑한 경험 | 2. Your Shopping Experience at Promotional Prices |
+| 10 | `item` | 프로모션 기간의 **경쟁력 있는 가격**으로 구매한 제품과 실제 쇼핑 경험을 보여주세요. | Show the products you bought at **competitive prices** during the promotion period along with your real shopping experience. |
+| 11 | `item` | 앱에서 할인된 가격이 보이는 화면을 함께 보여주면 더 효과적이에요. (공통 가이드 ④) | It's even more effective if you include an app screen clip showing the discounted prices. (Common guide ④) |
+| 12 | `title` | 3. 프로모션 + 제품 + YAMI의 강점 연결 | 3. Connect the Promotion + Product + YAMI's Strengths |
+| 13 | `item` | 프로모션 혜택, 소개하는 제품의 매력, YAMI의 강점(가격 경쟁력, 빠른 배송, 다양한 셀렉션)을 함께 엮어 주세요. (공통 가이드 ③) | Tie together the promotional offer, what makes the product appealing, and YAMI's strengths (competitive pricing, fast shipping, and wide product selection). (Common guide ③) |
+| 14 | `keyPoint` | 정확한 기간 → 그 시점의 가격으로 구매한 경험 → "지금 YAMI에서 사야 하는 이유". | Exact promotion period → shopping experience at those prices → "why buy on YAMI right now." |
+| 15 | `text` | 프로모션의 정확한 기간(시작일~종료일)과 기간 한정 혜택을 멘트와 자막으로 명확히 안내했나요? | Did you clearly state the exact promotion period (start–end dates) and limited-time offer both verbally and in captions? |
+| 16 | `text` | 프로모션 기간의 경쟁력 있는 가격(가능하면 앱 할인 가격 화면 포함)과 실제 쇼핑 경험을 보여줬나요? | Did you show the competitive prices during the promotion period (ideally with an app screen clip of the discounted price) and your shopping experience? |
+| 17 | `text` | 프로모션 혜택 + 제품 매력 + YAMI의 강점(가격, 배송, 셀렉션)을 연결해 "지금 YAMI에서 사야 하는 이유"를 만들었나요? | Did you connect the promotion + product appeal + YAMI's strengths (pricing, shipping, product selection) to create a "why buy on YAMI right now" moment? |
+
+## 5. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (43 strings)
+
+| # | Field | Korean (Source) | English (Translation) |
+|---|---|---|---|
+| 1 | `intro` | 이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *"이 제품은 YAMI에서 사야겠다"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤는 선택입니다. **설날, 블랙프라이데이 등 프로모션 캠페인에 배정되셨다면 [프로모션 캠페인 가이드](campaign.html)도 꼭 확인해 주세요.** | The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *"I need to buy this on YAMI."* Below, ①–④ are required and ⑤ is optional. **If you're assigned to a promotional campaign like Lunar New Year (Seollal) or Black Friday, be sure to check the [Promotional Campaigns Guide](campaign.html) as well.** |
 | 2 | `title` | ① YAMI 언박싱 | ① YAMI Unboxing |
 | 3 | `videoNote` | 3개 레퍼런스의 언박싱 부분만 편집 | Edited unboxing segments from 3 references |
 | 4 | `item` | 구매한 제품을 **YAMI 박스에서 꺼내며** 보여주세요. | Show the products you bought **as you take them out of the YAMI box**. |
@@ -180,15 +206,9 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 36 | `item` | 참여(Engagement)를 높이고 싶다면, **댓글을 남기면 구매 링크를 DM으로 보내주는** 방식(Comment-to-DM 자동화)을 활용해 보세요. | If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link. |
 | 37 | `item` | **YAMI 제휴(Affiliate) 프로그램:** 본인 링크를 첨부하면 추가 수익을 받을 수 있어요. 예: **비식품 카테고리**에서 **신규 고객**이 구매하면 구매 건마다 **10% 추가 리워드**. | **YAMI Affiliate Program:** Share your personal link to earn extra commission. For example, earn an **extra 10% reward** on every **non-food** purchase made by a **new customer**. |
 | 38 | `item` | 제휴 프로그램 등록: [AFFILIATE_SIGNUP_LINK] | Affiliate program sign-up: [AFFILIATE_SIGNUP_LINK] |
-| 39 | `title` | ⑥ 프로모션 캠페인에 배정된 경우 (예: 설날, 블랙프라이데이) | ⑥ If Assigned to a Promotional Campaign (e.g., Lunar New Year, Black Friday) |
-| 40 | `videoNote` | 3개 레퍼런스를 편집 없이 합본 | 3 full references compiled without cuts |
-| 41 | `item` | 프로모션의 **정확한 기간**을 명확하게 알려주세요. | Clearly state the **exact dates** of the promotion. |
-| 42 | `item` | 해당 기간의 **경쟁력 있는 가격**으로 구매한 제품과 쇼핑 경험을 보여주세요. | Showcase the products you bought at **competitive promotional prices** and share your shopping experience. |
-| 43 | `item` | 프로모션 + 소개 제품 + YAMI의 강점(가격, 배송, 셀렉션)을 함께 엮어서 **"지금 YAMI에서 사야 하는 이유"**를 만들어 주세요. | Tie together the promotion + featured product + YAMI's strengths (pricing, shipping, product selection) to create a clear **"why buy on YAMI right now"** moment. |
-| 44 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
-| 45 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
-| 46 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
-| 47 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
-| 48 | `text` | [선택] 댓글 이벤트를 진행하는 경우 Comment-to-DM 및 제휴 링크 설정을 확인했나요? | [Optional] If running a comment event, did you verify your Comment-to-DM setup and affiliate link? |
-| 49 | `text` | [프로모션] 프로모션 캠페인에 배정된 경우 정확한 기간과 지금 YAMI에서 사야 하는 이유를 명확히 담았나요? | [Promo] If assigned to a promotional campaign, did you clearly include the exact dates and why to buy on YAMI right now? |
+| 39 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
+| 40 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
+| 41 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
+| 42 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
+| 43 | `text` | [선택] 댓글 이벤트를 진행하는 경우 Comment-to-DM 및 제휴 링크 설정을 확인했나요? | [Optional] If running a comment event, did you verify your Comment-to-DM setup and affiliate link? |
 
