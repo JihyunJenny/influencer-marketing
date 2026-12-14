@@ -1138,7 +1138,7 @@ button {
   gap: 8px;
 }
 
-/* Highlighted Placeholders ([SIGNUP_DEADLINE]) */
+/* Highlighted Placeholder Tokens */
 .placeholder-token {
   display: inline-block;
   padding: 1px 7px;

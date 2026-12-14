@@ -1299,8 +1299,8 @@ window.GUIDE_CONTENT = {
       en: "If you're already creating videos with YAMI, you can earn **extra income** from the exact same content. Join the YAMI Creator Program to get **your own personal links** and earn **up to 10% commission** on every sale made through them. **Free to join, with no required upload quota.**"
     },
     deadlineNote: {
-      ko: "📅 1월 캠페인 시작 전, **[SIGNUP_DEADLINE]까지 가입을 완료**해 주세요.",
-      en: "📅 Please **complete your sign-up by [SIGNUP_DEADLINE]** before the January campaigns begin."
+      ko: "📅 **2027년 1월 31일까지** 가입을 완료해 주세요.",
+      en: "📅 Please complete your sign-up **by January 31, 2027**."
     },
     sections: [
       {

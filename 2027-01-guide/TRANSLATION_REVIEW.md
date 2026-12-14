@@ -2,7 +2,7 @@
 
 Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` string on the site is listed side by side below for proofreading.
 
-> **Placeholder still to fill in:** `[SIGNUP_DEADLINE]`
+> **Open placeholders:** None — all placeholders have been filled.
 
 ## 1. Site Metadata & Landing Page (8 strings)
 
@@ -281,7 +281,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 5 | `pageTitle` | 💰 YAMI 크리에이터 프로그램 가입 안내 | 💰 YAMI Creator Program Sign-Up Guide |
 | 6 | `navHint` | 가입 방법 · 커미션율 · FAQ | How to join · Commission rates · FAQ |
 | 7 | `intro` | 지금 YAMI와 함께 영상을 만들고 계신다면, 같은 콘텐츠로 **추가 수익**을 만들 수 있어요. YAMI 크리에이터 프로그램에 가입하면 **나만의 링크**가 생기고, 그 링크로 구매가 일어날 때마다 **최대 10% 커미션**을 받을 수 있어요. **가입비 무료, 의무 업로드 횟수 없음.** | If you're already creating videos with YAMI, you can earn **extra income** from the exact same content. Join the YAMI Creator Program to get **your own personal links** and earn **up to 10% commission** on every sale made through them. **Free to join, with no required upload quota.** |
-| 8 | `deadlineNote` | 📅 1월 캠페인 시작 전, **[SIGNUP_DEADLINE]까지 가입을 완료**해 주세요. | 📅 Please **complete your sign-up by [SIGNUP_DEADLINE]** before the January campaigns begin. |
+| 8 | `deadlineNote` | 📅 **2027년 1월 31일까지** 가입을 완료해 주세요. | 📅 Please complete your sign-up **by January 31, 2027**. |
 | 9 | `title` | 1. 나에게 맞는 프로그램 고르기 | 1. Choose the Right Program for You |
 | 10 | `lead` | 두 프로그램 중 **하나만** 가입할 수 있어요. (동시 가입 불가) | You can join **only one** of the two programs. (Enrolling in both is not allowed.) |
 | 11 | `item` |  |  |
