@@ -147,6 +147,8 @@
       /(^|[\s:(])([a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,})/g,
       '$1<a class="inline-link" href="mailto:$2">$2</a>'
     );
+    /* Inline code: `text` */
+    raw = raw.replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>');
     /* Bold: **text** */
     raw = raw.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
     /* Italic: *text* */
@@ -245,6 +247,27 @@
     hero.appendChild(el("p", "", escapeHtml(t(data.meta.landingSubtitle))));
     hero.appendChild(el("div", "landing-tip", formatInline(data.meta.landingTip)));
     main.appendChild(hero);
+
+    /* Creator Program Banner Card (above category cards) */
+    if (data.affiliate) {
+      var affCard = el("a", "affiliate-banner-card");
+      affCard.href = buildPageHref(data.affiliate.href);
+
+      var aTop = el("div", "affiliate-banner-top");
+      var aText = el("div", "");
+      aText.appendChild(el("h2", "", escapeHtml(t(data.affiliate.cardTitle))));
+      aText.appendChild(el("p", "", escapeHtml(t(data.affiliate.cardSubtitle))));
+      aTop.appendChild(aText);
+      aTop.appendChild(el("span", "badge-new", escapeHtml(t(data.ui.badgeNew))));
+      affCard.appendChild(aTop);
+
+      var aFoot = el("div", "affiliate-banner-foot");
+      aFoot.appendChild(el("span", "", escapeHtml(t(data.ui.affiliateCardCta))));
+      aFoot.appendChild(el("span", "", "&rarr;"));
+      affCard.appendChild(aFoot);
+
+      main.appendChild(affCard);
+    }
 
     main.appendChild(el("h2", "section-heading-sm", escapeHtml(t(data.meta.landingCategoriesHeading))));
 
@@ -645,6 +668,218 @@
     return sec;
   }
 
+  /* ---------- Reusable HTML Table Builder ---------- */
+  function createTableElement(tableData) {
+    var wrap = el("div", "table-wrap");
+    var isThreeCol = tableData.headers && tableData.headers.length >= 3;
+    var table = el("table", "guide-table" + (isThreeCol ? " is-three-col" : ""));
+    var thead = el("thead");
+    var headTr = el("tr");
+    tableData.headers.forEach(function (h) {
+      headTr.appendChild(el("th", "", escapeHtml(t(h))));
+    });
+    thead.appendChild(headTr);
+    table.appendChild(thead);
+
+    var tbody = el("tbody");
+    tableData.rows.forEach(function (row) {
+      var tr = el("tr");
+      row.forEach(function (cell) {
+        if (cell && typeof cell === "object" && cell.buttonUrl) {
+          var td = document.createElement("td");
+          var btnLink = el(
+            "a",
+            "table-cta-link" + (cell.variant === "secondary" ? " is-secondary" : ""),
+            escapeHtml(t(cell.label))
+          );
+          btnLink.href = cell.buttonUrl;
+          btnLink.target = "_blank";
+          btnLink.rel = "noopener noreferrer";
+          td.appendChild(btnLink);
+          tr.appendChild(td);
+        } else {
+          tr.appendChild(el("td", "", formatInline(cell)));
+        }
+      });
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    wrap.appendChild(table);
+    return wrap;
+  }
+
+  /* ---------- Render Standalone Affiliate / Creator Program Page ---------- */
+  function renderAffiliatePage(aff) {
+    document.title = t(aff.pageTitle) + " · " + t(data.meta.siteName);
+    var frag = document.createDocumentFragment();
+
+    /* Sticky Top Bar (no Part 1 / Part 2 tabs; jump menu for its sections) */
+    var header = el("header", "topbar");
+    var inner = el("div", "topbar-inner");
+
+    var row = el("div", "topbar-row");
+    var left = el("div", "topbar-left");
+
+    var back = el("a", "back-link", "&larr;");
+    back.href = buildPageHref("index.html");
+    back.setAttribute("aria-label", t(data.ui.backToHome));
+    back.setAttribute("title", t(data.ui.backToHome));
+    left.appendChild(back);
+
+    left.appendChild(el("span", "brand-mark", "YAMI"));
+    left.appendChild(el("h1", "topbar-title", escapeHtml(t(aff.topbarTitle))));
+
+    row.appendChild(left);
+    row.appendChild(createLangToggle());
+    inner.appendChild(row);
+
+    /* Second Row: Section jump menu */
+    var nav = el("div", "topbar-nav is-single-action");
+    nav.appendChild(el("span", "topbar-nav-hint", escapeHtml(t(aff.navHint))));
+
+    var jumpWrap = el("div", "jump-menu-wrap");
+    var jumpBtn = el("button", "jump-btn", escapeHtml(t(data.ui.jumpMenuButton)) + " &#9662;");
+    jumpBtn.type = "button";
+    jumpBtn.setAttribute("aria-expanded", "false");
+    jumpBtn.setAttribute("aria-haspopup", "true");
+
+    var popover = el("nav", "jump-popover");
+    popover.setAttribute("aria-label", t(data.ui.jumpMenuTitle));
+    popover.hidden = true;
+
+    popover.appendChild(el("div", "jump-group-label", escapeHtml(t(data.ui.jumpMenuTitle))));
+    aff.sections.forEach(function (sec) {
+      var btn = el("button", "jump-item", escapeHtml(t(sec.title)));
+      btn.type = "button";
+      btn.addEventListener("click", function () {
+        state.jumpOpen = false;
+        popover.hidden = true;
+        jumpBtn.setAttribute("aria-expanded", "false");
+        scrollToId(sec.id);
+      });
+      popover.appendChild(btn);
+    });
+
+    jumpBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      state.jumpOpen = !state.jumpOpen;
+      popover.hidden = !state.jumpOpen;
+      jumpBtn.setAttribute("aria-expanded", state.jumpOpen ? "true" : "false");
+    });
+
+    jumpWrap.appendChild(jumpBtn);
+    jumpWrap.appendChild(popover);
+    nav.appendChild(jumpWrap);
+    inner.appendChild(nav);
+    header.appendChild(inner);
+    frag.appendChild(header);
+
+    /* Main Content */
+    var main = el("main", "container");
+
+    var pHead = el("div", "part-header");
+    pHead.appendChild(el("span", "part-eyebrow", escapeHtml(t(aff.eyebrow))));
+    pHead.appendChild(el("h2", "part-title", escapeHtml(t(aff.pageTitle))));
+    pHead.appendChild(el("p", "part-intro", formatInline(aff.intro)));
+    if (aff.deadlineNote) {
+      pHead.appendChild(el("div", "deadline-callout", formatInline(aff.deadlineNote)));
+    }
+    main.appendChild(pHead);
+
+    aff.sections.forEach(function (sec) {
+      var card = el("article", "guide-card");
+      card.id = sec.id;
+
+      var head = el("div", "card-header");
+      head.appendChild(el("h3", "card-title", escapeHtml(t(sec.title))));
+      card.appendChild(head);
+
+      if (sec.lead) {
+        card.appendChild(el("p", "card-lead", formatInline(sec.lead)));
+      }
+
+      /* Tables (single or multiple) */
+      if (sec.tables && sec.tables.length > 0) {
+        sec.tables.forEach(function (tbl) {
+          if (tbl.heading) {
+            card.appendChild(el("h4", "section-subhead", escapeHtml(t(tbl.heading))));
+          }
+          card.appendChild(createTableElement(tbl));
+        });
+      }
+
+      /* Prominent Tap-Friendly CTA Buttons */
+      if (sec.ctaButtons && sec.ctaButtons.length > 0) {
+        var btnGroup = el("div", "cta-button-group");
+        sec.ctaButtons.forEach(function (b) {
+          var a = el(
+            "a",
+            "cta-btn " + (b.variant === "primary" ? "is-primary" : "is-secondary"),
+            escapeHtml(t(b.label)) + " &rarr;"
+          );
+          a.href = b.url;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          btnGroup.appendChild(a);
+        });
+        card.appendChild(btnGroup);
+      }
+
+      if (sec.noteAfter) {
+        card.appendChild(el("p", "card-note-after", formatInline(sec.noteAfter)));
+      }
+
+      /* Ordered Steps (e.g., 5-step sign-up) */
+      if (sec.steps && sec.steps.length > 0) {
+        var ol = el("ol", "guide-steps");
+        sec.steps.forEach(function (st, idx) {
+          var li = el("li", "guide-step-item");
+          li.appendChild(el("span", "guide-step-num", String(idx + 1)));
+          li.appendChild(el("div", "guide-step-body", formatInline(st)));
+          ol.appendChild(li);
+        });
+        card.appendChild(ol);
+      }
+
+      /* Bullets (or Icon list) */
+      if (sec.bullets && sec.bullets.length > 0) {
+        var ulClass = "guide-list" + (sec.iconList ? " is-icon-list" : "") + (sec.tables ? " card-bullets-after" : "");
+        var ul = el("ul", ulClass);
+        sec.bullets.forEach(function (b) {
+          ul.appendChild(el("li", "", formatInline(b)));
+        });
+        card.appendChild(ul);
+      }
+
+      /* FAQ Items */
+      if (sec.faq && sec.faq.length > 0) {
+        var fList = el("div", "faq-list");
+        sec.faq.forEach(function (item) {
+          var fBox = el("div", "faq-item");
+          fBox.appendChild(el("p", "faq-q", formatInline(item.q)));
+          fBox.appendChild(el("p", "faq-a", formatInline(item.a)));
+          fList.appendChild(fBox);
+        });
+        card.appendChild(fList);
+      }
+
+      main.appendChild(card);
+    });
+
+    if (aff.keyPoint) {
+      var kp = el("div", "key-point-box part-key-point");
+      kp.appendChild(el("div", "key-point-label", escapeHtml(t(data.ui.keyPoint))));
+      kp.appendChild(el("p", "key-point-text", formatInline(aff.keyPoint)));
+      main.appendChild(kp);
+    }
+
+    frag.appendChild(main);
+    frag.appendChild(createFooter());
+
+    appEl.innerHTML = "";
+    appEl.appendChild(frag);
+  }
+
   /* ---------- Render Category Page ---------- */
   function renderCategoryPage(category) {
     document.title = t(category.title) + " · " + t(data.meta.siteName);
@@ -912,6 +1147,10 @@
     document.documentElement.lang = state.lang;
     if (pageId === "landing") {
       renderLanding();
+      return;
+    }
+    if (pageId === "affiliate" && data.affiliate) {
+      renderAffiliatePage(data.affiliate);
       return;
     }
     var category = getCategory(pageId);

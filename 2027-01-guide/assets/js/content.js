@@ -58,6 +58,14 @@ window.GUIDE_CONTENT = {
       ko: "캠페인",
       en: "Campaign"
     },
+    badgeNew: {
+      ko: "NEW",
+      en: "NEW"
+    },
+    affiliateCardCta: {
+      ko: "가입 안내 보기",
+      en: "View sign-up guide"
+    },
     checklistCampaignGroup: {
       ko: "Part 1 · 프로모션 캠페인 핵심 포인트",
       en: "Part 1 · Promotional campaign key points"
@@ -1257,6 +1265,447 @@ window.GUIDE_CONTENT = {
   },
 
   /* ========================================================================
+     CREATOR PROGRAM / AFFILIATE SIGN-UP GUIDE (affiliate.html)
+     ======================================================================== */
+  affiliate: {
+    id: "affiliate",
+    href: "affiliate.html",
+    cardTitle: {
+      ko: "💰 YAMI 크리에이터 프로그램 가입하기",
+      en: "💰 Join the YAMI Creator Program"
+    },
+    cardSubtitle: {
+      ko: "내 링크로 판매될 때마다 최대 10% 커미션",
+      en: "Earn up to 10% commission on every sale through your link"
+    },
+    eyebrow: {
+      ko: "CREATOR PROGRAM",
+      en: "CREATOR PROGRAM"
+    },
+    topbarTitle: {
+      ko: "YAMI 크리에이터 프로그램 가입 안내",
+      en: "YAMI Creator Program Sign-Up Guide"
+    },
+    pageTitle: {
+      ko: "💰 YAMI 크리에이터 프로그램 가입 안내",
+      en: "💰 YAMI Creator Program Sign-Up Guide"
+    },
+    navHint: {
+      ko: "가입 방법 · 커미션율 · FAQ",
+      en: "How to join · Commission rates · FAQ"
+    },
+    intro: {
+      ko: "지금 YAMI와 함께 영상을 만들고 계신다면, 같은 콘텐츠로 **추가 수익**을 만들 수 있어요. YAMI 크리에이터 프로그램에 가입하면 **나만의 링크**가 생기고, 그 링크로 구매가 일어날 때마다 **최대 10% 커미션**을 받을 수 있어요. **가입비 무료, 의무 업로드 횟수 없음.**",
+      en: "If you're already creating videos with YAMI, you can earn **extra income** from the exact same content. Join the YAMI Creator Program to get **your own personal links** and earn **up to 10% commission** on every sale made through them. **Free to join, with no required upload quota.**"
+    },
+    deadlineNote: {
+      ko: "📅 1월 캠페인 시작 전, **[SIGNUP_DEADLINE]까지 가입을 완료**해 주세요.",
+      en: "📅 Please **complete your sign-up by [SIGNUP_DEADLINE]** before the January campaigns begin."
+    },
+    sections: [
+      {
+        id: "aff-choose",
+        title: {
+          ko: "1. 나에게 맞는 프로그램 고르기",
+          en: "1. Choose the Right Program for You"
+        },
+        lead: {
+          ko: "두 프로그램 중 **하나만** 가입할 수 있어요. (동시 가입 불가)",
+          en: "You can join **only one** of the two programs. (Enrolling in both is not allowed.)"
+        },
+        tables: [
+          {
+            headers: [
+              { ko: "", en: "" },
+              { ko: "Influencer Program ⭐ 추천", en: "Influencer Program ⭐ Recommended" },
+              { ko: "Affiliate Program", en: "Affiliate Program" }
+            ],
+            rows: [
+              [
+                { ko: "대상", en: "Eligibility" },
+                {
+                  ko: "팔로워 **5,000명 이상** 계정이 1개 이상 있는 크리에이터",
+                  en: "Creators with at least 1 account with **5,000+ followers**"
+                },
+                {
+                  ko: "팔로워 수 제한 없음",
+                  en: "No follower requirement"
+                }
+              ],
+              [
+                { ko: "최대 커미션", en: "Max commission" },
+                { ko: "**10%**", en: "**10%**" },
+                { ko: "5%", en: "5%" }
+              ],
+              [
+                { ko: "가입", en: "Enrollment" },
+                { ko: "신청 후 YAMI 심사·승인", en: "Apply, then YAMI review & approval" },
+                { ko: "신청", en: "Apply" }
+              ],
+              [
+                { ko: "신청 링크", en: "Sign-up link" },
+                {
+                  buttonUrl: "https://customer.yami.com/us/en/creator/influencer",
+                  variant: "primary",
+                  label: {
+                    ko: "Influencer Program 신청하기",
+                    en: "Apply for Influencer Program"
+                  }
+                },
+                {
+                  buttonUrl: "https://customer.yami.com/us/en/creator/",
+                  variant: "secondary",
+                  label: {
+                    ko: "Affiliate Program 신청하기",
+                    en: "Apply for Affiliate Program"
+                  }
+                }
+              ]
+            ]
+          }
+        ],
+        ctaButtons: [
+          {
+            url: "https://customer.yami.com/us/en/creator/influencer",
+            variant: "primary",
+            label: {
+              ko: "⭐ Influencer Program 신청하기",
+              en: "⭐ Apply for Influencer Program"
+            }
+          },
+          {
+            url: "https://customer.yami.com/us/en/creator/",
+            variant: "secondary",
+            label: {
+              ko: "Affiliate Program 신청하기",
+              en: "Apply for Affiliate Program"
+            }
+          }
+        ],
+        noteAfter: {
+          ko: "팔로워 5,000명 이상이라면 커미션이 더 높은 **Influencer Program**을 추천해요.",
+          en: "If you have 5,000+ followers, we recommend the **Influencer Program** for higher commission rates."
+        }
+      },
+      {
+        id: "aff-eligibility",
+        title: {
+          ko: "2. 가입 조건",
+          en: "2. Eligibility Requirements"
+        },
+        bullets: [
+          {
+            ko: "**YAMI 계정**이 있어야 해요. (없다면 YAMI 앱에서 먼저 가입해 주세요.)",
+            en: "You must have a **YAMI account**. (If you don't have one yet, please sign up in the YAMI app first.)"
+          },
+          {
+            ko: "**만 18세 이상, 미국 거주자**만 가입할 수 있어요.",
+            en: "Open only to **U.S. residents aged 18 or older**."
+          },
+          {
+            ko: "Instagram, TikTok, X, YouTube, Pinterest 중 **1개 이상의 활성 계정**이 필요해요.",
+            en: "You need **at least 1 active account** on Instagram, TikTok, X, YouTube, or Pinterest."
+          },
+          {
+            ko: "신청할 때 **정확한 정보**(SNS 계정 포함)를 입력해 주세요.",
+            en: "Please enter **accurate information** (including your social media accounts) when applying."
+          },
+          {
+            ko: "조건을 충족해도 팔로워 수, 콘텐츠 퀄리티, 오디언스, 브랜드 핏 등을 검토해 승인 여부가 결정돼요.",
+            en: "Even if you meet the requirements, approval is decided after reviewing follower count, content quality, audience, and brand fit."
+          }
+        ]
+      },
+      {
+        id: "aff-steps",
+        title: {
+          ko: "3. 가입 방법 (5단계)",
+          en: "3. How to Join (5 Steps)"
+        },
+        steps: [
+          {
+            ko: "**YAMI 계정 준비:** YAMI 앱에서 계정을 만들거나 로그인해요.",
+            en: "**Prepare your YAMI account:** Create an account or log in on the YAMI app."
+          },
+          {
+            ko: "**프로그램 신청:** 위 버튼을 눌러 신청서를 작성해요. (SNS 계정 정보 입력)",
+            en: "**Submit your application:** Tap the button above and fill out the application form (including your social media details)."
+          },
+          {
+            ko: "**승인 대기:** YAMI가 검토한 뒤 승인 결과를 알려드려요.",
+            en: "**Wait for approval:** YAMI will review your application and notify you of the result."
+          },
+          {
+            ko: "**세금·지급 정보 등록:** 승인 후 결제 대행사 **Tipalti**에서 세금 정보와 지급 정보(PayPal 또는 ACH 계좌)를 등록하고 인증을 완료해요. **이 단계를 완료해야 커미션을 받을 수 있어요.**",
+            en: "**Submit tax & payout details:** Once approved, register and verify your tax information and payout method (PayPal or ACH bank account) through our payment provider **Tipalti**. **You must complete this step to receive commissions.**"
+          },
+          {
+            ko: "**링크 만들고 공유:** **Creator Portal**에서 소개할 제품을 찾아 **나만의 링크**를 만들고, 영상 설명란·프로필 링크·댓글 DM 등에 넣어주세요. 성과와 커미션도 Creator Portal에서 확인할 수 있어요.",
+            en: "**Create and share links:** Find the products you want to feature in the **Creator Portal**, generate **your personal links**, and add them to video descriptions, bio links, or comment DMs. You can also track performance and commissions right in the Creator Portal."
+          }
+        ]
+      },
+      {
+        id: "aff-rates",
+        title: {
+          ko: "4. 커미션율 (Influencer Program)",
+          en: "4. Commission Rates (Influencer Program)"
+        },
+        tables: [
+          {
+            headers: [
+              { ko: "카테고리", en: "Category" },
+              { ko: "신규 고객", en: "New customer" },
+              { ko: "기존 고객", en: "Returning customer" }
+            ],
+            rows: [
+              [
+                { ko: "Beauty & Personal Care", en: "Beauty & Personal Care" },
+                { ko: "**10%**", en: "**10%**" },
+                { ko: "4%", en: "4%" }
+              ],
+              [
+                { ko: "Home, Health & Babies", en: "Home, Health & Babies" },
+                { ko: "**7%**", en: "**7%**" },
+                { ko: "3%", en: "3%" }
+              ],
+              [
+                { ko: "Electronics", en: "Electronics" },
+                { ko: "**5%**", en: "**5%**" },
+                { ko: "2%", en: "2%" }
+              ],
+              [
+                { ko: "Grocery, Snacks & Beverages", en: "Grocery, Snacks & Beverages" },
+                { ko: "**5%**", en: "**5%**" },
+                { ko: "2%", en: "2%" }
+              ]
+            ]
+          },
+          {
+            heading: {
+              ko: "Affiliate Program 커미션율",
+              en: "Affiliate Program Commission Rates"
+            },
+            headers: [
+              { ko: "카테고리", en: "Category" },
+              { ko: "신규 고객", en: "New customer" },
+              { ko: "기존 고객", en: "Returning customer" }
+            ],
+            rows: [
+              [
+                { ko: "Beauty & Personal Care", en: "Beauty & Personal Care" },
+                { ko: "5%", en: "5%" },
+                { ko: "2%", en: "2%" }
+              ],
+              [
+                { ko: "Home, Health, Babies & Clothing", en: "Home, Health, Babies & Clothing" },
+                { ko: "3.5%", en: "3.5%" },
+                { ko: "2%", en: "2%" }
+              ],
+              [
+                { ko: "Electronics", en: "Electronics" },
+                { ko: "3%", en: "3%" },
+                { ko: "1.5%", en: "1.5%" }
+              ],
+              [
+                { ko: "Grocery, Snacks & Beverages", en: "Grocery, Snacks & Beverages" },
+                { ko: "3%", en: "3%" },
+                { ko: "1.5%", en: "1.5%" }
+              ]
+            ]
+          }
+        ],
+        bullets: [
+          {
+            ko: "**신규 고객**: YAMI에서 처음으로 주문을 완료하는 고객이에요. (계정만 있고 구매한 적 없는 고객도 첫 주문은 신규 고객으로 인정돼요.)",
+            en: "**New customer**: Someone completing their very first order on YAMI. (Even if they already had an account without ever purchasing, their first order counts as a new customer.)"
+          },
+          {
+            ko: "**기존 고객**: 이전에 YAMI에서 주문을 완료한 적이 있는 고객이에요.",
+            en: "**Returning customer**: Someone who has previously completed an order on YAMI."
+          },
+          {
+            ko: "일부 제품이나 프로모션 기간에는 **더 높은 커미션율**이 적용될 수 있어요. (Creator Portal에서 확인)",
+            en: "Certain products or promotional periods may offer **higher commission rates**. (Check in the Creator Portal.)"
+          },
+          {
+            ko: "💡 **예시:** 내 링크로 들어온 신규 고객이 Beauty & Personal Care 제품을 **$100** 구매하면 → 커미션 **$10**.",
+            en: "💡 **Example:** If a new customer clicks your link and spends **$100** on Beauty & Personal Care products → you earn **$10** in commission."
+          }
+        ]
+      },
+      {
+        id: "aff-calculation",
+        title: {
+          ko: "5. 커미션이 계산되는 방식",
+          en: "5. How Commissions Are Calculated"
+        },
+        bullets: [
+          {
+            ko: "**어트리뷰션 기간:** 고객이 내 링크를 클릭한 뒤 **신규 고객은 7일, 기존 고객은 2일** 안에 구매하면 내 커미션으로 인정돼요.",
+            en: "**Attribution window:** Purchases made within **7 days for new customers and 2 days for returning customers** after clicking your link count toward your commission."
+          },
+          {
+            ko: "고객이 그 사이 **다른 크리에이터의 링크를 클릭하면**, 그 이후 구매는 마지막으로 클릭한 크리에이터에게 인정돼요.",
+            en: "If the shopper **clicks another creator's link** in the meantime, any purchase after that is credited to the last creator whose link they clicked."
+          },
+          {
+            ko: "**YAMI 직매입 제품과 Fulfilled by YAMI 제품**만 커미션 대상이에요.",
+            en: "Only **Yami-owned products and Fulfilled by YAMI products** are eligible for commission."
+          },
+          {
+            ko: "커미션은 **할인 적용 후 상품 금액** 기준이에요. (배송비, 세금 제외)",
+            en: "Commissions are calculated on the **net product price after discounts** (excluding shipping and tax)."
+          },
+          // TODO: confirm with Leah that influencer $10 coupons are commission-eligible. If not, change this sentence.
+          {
+            ko: "**인플루언서 전용 $10 신규 고객 쿠폰**과 함께 사용해도 커미션이 지급돼요. 단, 그 외 **프로모션 쿠폰이나 레퍼럴 쿠폰**을 사용한 주문은 커미션 대상이 아니에요. (무료배송 쿠폰은 괜찮아요.)",
+            en: "Orders using your **influencer-exclusive $10 new-customer coupon** still earn commission. However, orders using other **promotional or referral coupons** are not commission-eligible. (Free-shipping coupons are fine.)"
+          },
+          {
+            ko: "취소·반품·환불된 금액은 커미션에서 제외돼요.",
+            en: "Canceled, returned, or refunded amounts are excluded from commissions."
+          }
+        ]
+      },
+      {
+        id: "aff-payout",
+        title: {
+          ko: "6. 커미션 지급",
+          en: "6. Commission Payouts"
+        },
+        bullets: [
+          {
+            ko: "**확정까지:** 고객에게 주문이 **배송 완료된 후 7~10 영업일** 동안은 '대기(Pending)' 상태예요. 이 기간에 반품·환불이 없으면 '확정(Confirmed)'으로 바뀌어요.",
+            en: "**Confirmation timeline:** Commissions stay in \"Pending\" status for **7–10 business days after the order is delivered**. If there are no returns or refunds during that window, they move to \"Confirmed.\""
+          },
+          {
+            ko: "**지급일:** 매월 **15일**, 전월에 확정된 커미션이 지급돼요. (따로 신청할 필요 없이 자동 지급)",
+            en: "**Payout date:** Commissions confirmed in the previous month are paid out automatically on the **15th of each month** (no manual withdrawal request needed)."
+          },
+          {
+            ko: "**최소 지급액:** 확정 커미션이 **$30 이상**일 때 지급돼요. $30 미만이면 다음 달로 자동 이월돼요.",
+            en: "**Minimum payout:** Payouts are issued once confirmed commissions reach **$30 or more**. Balances under $30 automatically roll over to the next month."
+          },
+          {
+            ko: "**지급 방법:** PayPal 또는 ACH (USD)",
+            en: "**Payout methods:** PayPal or ACH (USD)"
+          },
+          {
+            ko: "**필수:** Tipalti에서 세금·지급 정보 등록과 인증을 완료해야 지급돼요.",
+            en: "**Required:** You must complete tax information and payout setup & verification in Tipalti to receive payouts."
+          },
+          {
+            ko: "💡 **예시:** 1월 5일 주문 → 1월 8일 배송 완료 → 1월 중하순 확정 → **2월 15일 지급**",
+            en: "💡 **Example:** Order placed Jan 5 → Delivered Jan 8 → Confirmed mid-to-late Jan → **Paid out Feb 15**"
+          }
+        ]
+      },
+      {
+        id: "aff-rules",
+        title: {
+          ko: "7. 꼭 지켜주세요 ⚠️ (위반 시 즉시 탈퇴 및 미지급 커미션 몰수 가능)",
+          en: "7. Important Rules ⚠️ (Violations may result in immediate removal and forfeiture of unpaid commissions)"
+        },
+        iconList: true,
+        bullets: [
+          {
+            ko: "🚫 **셀프 구매 금지:** 내 링크로 내가 구매하면 안 돼요. **언박싱용 제품을 살 때도 내 링크를 사용하지 마세요.**",
+            en: "🚫 **No self-purchases:** Never buy through your own link—**including when purchasing products for your unboxing videos.**"
+          },
+          {
+            ko: "🚫 **쿠폰·딜·캐시백 사이트 금지:** 할인 정보 사이트에 내 링크를 올리면 안 돼요.",
+            en: "🚫 **No coupon, deal, or cashback sites:** Do not post your links on discount aggregator sites."
+          },
+          {
+            ko: "🚫 **검색광고 금지:** Google Ads 등 검색광고에 내 링크를 쓰거나 \"YAMI\" 관련 키워드에 입찰하면 안 돼요.",
+            en: "🚫 **No search ads:** Do not use your links in search ads (like Google Ads) or bid on \"YAMI\"-related keywords."
+          },
+          {
+            ko: "🚫 **공식 계정 사칭 금지:** YAMI 공식 계정이나 공식 광고처럼 보이게 운영하면 안 돼요. (계정명, 로고, 이메일 포함)",
+            en: "🚫 **No impersonating official accounts:** Do not present your account or content as an official YAMI account or ad (including handles, logos, or emails)."
+          },
+          {
+            ko: "🚫 **YAMI 공식 채널에 링크 게시 금지:** YAMI 공식 SNS나 웹사이트의 댓글·리뷰에 내 링크를 올리면 안 돼요.",
+            en: "🚫 **No posting links on official YAMI channels:** Do not post your links in comments or reviews on YAMI's official social media or website."
+          },
+          {
+            ko: "🚫 **봇·부정 트래픽 금지:** 자동화 클릭, 쿠키 스터핑 등 부정한 방법은 안 돼요.",
+            en: "🚫 **No bots or fraudulent traffic:** Automated clicks, cookie stuffing, or any deceptive tactics are strictly prohibited."
+          },
+          {
+            ko: "✅ **협찬 표기 필수:** 게시물에 `#ad`, `#광고`, `#YAMI협찬` 등을 넣거나 플랫폼의 '유료 파트너십' 기능으로 협찬 관계를 밝혀 주세요.",
+            en: "✅ **Sponsorship disclosure required:** Disclose the partnership using `#ad`, `#광고`, `#YAMI협찬`, or the platform's Paid Partnership label."
+          },
+          {
+            ko: "✅ **정확한 정보만:** 가격, 할인, 프로모션, 제품 효능은 사실에 맞게 소개해 주세요.",
+            en: "✅ **Accurate claims only:** Keep all pricing, discounts, promotions, and product claims truthful and accurate."
+          },
+          {
+            ko: "✅ **내 게시물 부스팅 가능:** 내 SNS 게시물을 유료로 홍보하는 건 괜찮아요. 단, YAMI 브랜드 키워드·오디언스 타깃팅이나 YAMI 공식 광고처럼 보이는 것은 안 돼요.",
+            en: "✅ **Boosting your own posts is allowed:** Paid boosting of your own social posts is fine, as long as you don't target YAMI brand keywords/audiences or make it look like an official YAMI ad."
+          }
+        ]
+      },
+      {
+        id: "aff-faq",
+        title: {
+          ko: "8. 자주 묻는 질문 (FAQ)",
+          en: "8. Frequently Asked Questions (FAQ)"
+        },
+        faq: [
+          {
+            q: { ko: "Q. 가입비가 있나요?", en: "Q. Is there a sign-up fee?" },
+            a: {
+              ko: "A. 아니요, 무료예요. 업로드 의무 횟수나 정해진 일정도 없어요.",
+              en: "A. No, it's completely free—and there is no required upload count or fixed posting schedule."
+            }
+          },
+          {
+            q: { ko: "Q. 다른 브랜드 어필리에이트도 함께 할 수 있나요?", en: "Q. Can I participate in other brands' affiliate programs too?" },
+            a: {
+              ko: "A. 네, 다른 회사 프로그램과 함께 참여할 수 있어요.",
+              en: "A. Yes, you are welcome to participate in other companies' programs alongside YAMI."
+            }
+          },
+          {
+            q: { ko: "Q. 한국에 거주하는데 가입할 수 있나요?", en: "Q. I live in Korea—can I join?" },
+            a: {
+              ko: "A. 아쉽지만 현재는 **미국 거주자**만 가입할 수 있어요.",
+              en: "A. Unfortunately, the program is currently open to **U.S. residents** only."
+            }
+          },
+          {
+            q: { ko: "Q. 내 콘텐츠를 YAMI가 사용하나요?", en: "Q. Can YAMI use my content?" },
+            a: {
+              ko: "A. YAMI 관련 콘텐츠는 YAMI 공식 채널(웹사이트, 앱, SNS, 이메일)에 소개될 수 있어요. 콘텐츠의 소유권은 크리에이터에게 있고, **유료 광고에 사용할 때는 별도로 연락드려 동의를 받아요.**",
+              en: "A. YAMI-related content may be featured on official YAMI channels (website, app, social media, email). You keep ownership of your content, and **we will always reach out separately for your permission before using it in paid ads.**"
+            }
+          },
+          {
+            q: { ko: "Q. 탈퇴할 수 있나요?", en: "Q. Can I leave the program later?" },
+            a: {
+              ko: "A. 언제든 탈퇴할 수 있어요. 확정된 커미션은 정상적으로 지급돼요. (단, 최종 잔액이 $30 미만이면 지급되지 않아요.)",
+              en: "A. Yes, you can leave anytime. Any confirmed commissions will still be paid out as usual (note: final balances under $30 cannot be paid out)."
+            }
+          },
+          {
+            q: { ko: "Q. 문의는 어디로 하나요?", en: "Q. Who should I contact with questions?" },
+            a: {
+              ko: "A. jenny.seo@yamibuy.com 으로 연락 주세요.",
+              en: "A. Please reach out to jenny.seo@yamibuy.com."
+            }
+          }
+        ]
+      }
+    ],
+    keyPoint: {
+      ko: "팔로워 5,000명 이상이면 Influencer Program 신청 → 승인 후 Tipalti 정보 등록 → Creator Portal에서 링크 생성 → 영상·프로필·DM에 링크 공유. 셀프 구매 금지, 협찬 표기 필수!",
+      en: "If you have 5,000+ followers, apply for the Influencer Program → complete Tipalti setup after approval → generate links in the Creator Portal → share in your videos, bio, and DMs. No self-purchases, and sponsorship disclosure is required!"
+    }
+  },
+
+  /* ========================================================================
      PART 2 — COMMON GUIDE (Defined ONCE, rendered into every page: ①–⑤)
      ======================================================================== */
   common: {
@@ -1471,12 +1920,12 @@ window.GUIDE_CONTENT = {
             en: "If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link."
           },
           {
-            ko: "**YAMI 제휴(Affiliate) 프로그램:** 본인 링크를 첨부하면 추가 수익을 받을 수 있어요. 예: **비식품 카테고리**에서 **신규 고객**이 구매하면 구매 건마다 **10% 추가 리워드**.",
-            en: "**YAMI Affiliate Program:** Share your personal link to earn extra commission. For example, earn an **extra 10% reward** on every **non-food** purchase made by a **new customer**."
+            ko: "이때 DM으로 보내는 링크를 **내 크리에이터 프로그램 링크**로 보내면, 그 링크로 구매가 일어날 때마다 **커미션**을 받을 수 있어요. (예: Beauty & Personal Care 신규 고객 구매 시 **10%**)",
+            en: "If you send your **Creator Program link** in that DM, you'll earn a **commission** every time someone buys through your link. (For example, **10%** when a new customer buys in Beauty & Personal Care.)"
           },
           {
-            ko: "제휴 프로그램 등록: [AFFILIATE_SIGNUP_LINK]",
-            en: "Affiliate program sign-up: [AFFILIATE_SIGNUP_LINK]"
+            ko: "가입 방법, 커미션율, 지급 방식은 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)**에서 확인해 주세요.",
+            en: "Check out the 👉 **[Creator Program Sign-Up Guide](affiliate.html)** for how to join, commission rates, and payout details."
           }
         ]
       }
