@@ -56,7 +56,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 33 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
 | 34 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
-## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (187 strings)
+## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (234 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -247,6 +247,53 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 185 | `text` | [일반 브랜딩] Q&A, 대화형, 가격 비교 등 흥미로운 포맷으로 신규 고객의 궁금증을 해소하고 YAMI를 써보고 싶게 만들었나요? | [General Branding] Did you use an engaging format (Q&A, conversational, price comparison, etc.) to answer new shoppers' doubts and inspire them to try YAMI? |
 | 186 | `text` | [앱 브랜딩] 앱 다운로드 랜딩 페이지의 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME), 할인 계산기, 그리고 첫 구매 후 두 번째 구매(재방문 고객)용 10% WELCOME26(모두 앱 전용)을 안내했나요? | [App Branding] Did you walk through the app download landing page's stackable first-purchase coupons ($10 KOREA + hidden 10% WELCOME), discount calculator, and the 10% WELCOME26 coupon for returning customers on their second purchase (all app-only)? |
 | 187 | `text` | [앱 브랜딩] 2번째 섹션 선정 상품들을 보여주고 그중 하나를 구매해 소개하되, 제품 자체보다 YAMI 앱 혜택 소개에 집중했나요? | [App Branding] Did you show the Section 2 curated picks and feature one you purchased while keeping the focus on YAMI app benefits rather than the product itself? |
+| 188 | `title` | 푸드 | Food |
+| 189 | `summary` | 간단하고 맛있는 레시피 · 동원 고추참치 · 저칼로리 | Easy, tasty recipes · Dongwon Spicy Tuna · Low-calorie |
+| 190 | `intro` | 푸드 레퍼런스 영상들의 공통점은 YAMI 식료품으로 만드는 **간단하지만 먹음직스러운 레시피**예요. 복잡한 요리보다는 **누구나 쉽게 따라 할 수 있는 레시피**로, 시청자가 *"나도 이거 사서 만들어 보고 싶다"*고 느끼게 해주세요. | What all great Food reference videos have in common is a **simple yet mouthwatering recipe** made with YAMI groceries. Skip complicated cooking—focus on **easy recipes anyone can follow** so viewers think, *"I want to buy this and make it myself."* |
+| 191 | `videoNote` | 레퍼런스 영상 1–5 | Reference videos 1–5 |
+| 192 | `label` | 레퍼런스 1 · 고추참치 (레시피 중심) | Reference 1 · Dongwon Spicy Tuna (Recipe-Focused) |
+| 193 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on an appetizing recipe and weaves in the YAMI introduction at the end |
+| 194 | `label` | 레퍼런스 2 · 킬로리 (저칼로리 면) | Reference 2 · KILLORIE (Low-Calorie Noodles) |
+| 195 | `caption` | 저칼로리·저당 면 브랜드 킬로리 활용 | Features KILLORIE low-calorie, low-sugar noodles |
+| 196 | `label` | 레퍼런스 3 · 열라면 vs 비빔면 | Reference 3 · Yeul Ramen vs. Paldo Bibim-myeon |
+| 197 | `caption` | 이열치열 vs 이냉치냉 비교·대결 구도로 재미 추가 | Adds fun with a "fighting heat with heat" vs. "fighting cold with cold" face-off |
+| 198 | `label` | 레퍼런스 4 · 물비빔국수 (레시피 중심) | Reference 4 · Mul-Bibim-Guksu (Recipe-Focused) |
+| 199 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on a crave-worthy cold spicy noodle recipe and introduces YAMI at the end |
+| 200 | `label` | 레퍼런스 5 · 고추참치 (저당·저칼로리) | Reference 5 · Dongwon Spicy Tuna (Low-Sugar) |
+| 201 | `caption` | 설탕 대신 저칼로리 알룰로스·저당 양념을 활용한 고추참치 레시피 | Spicy tuna recipe using low-calorie allulose and low-sugar seasonings instead of sugar |
+| 202 | `title` | 1. 추천 제품: 동원 고추참치 ⭐ | 1. Recommended Product: Dongwon Spicy Tuna (고추참치) ⭐ |
+| 203 | `item` | **동원 고추참치**는 현재 YAMI에서 **가장 잘 팔리는 제품 중 하나**예요. 푸드 콘텐츠를 요청받으셨다면 이 제품을 우선 추천드려요. | **Dongwon Spicy Tuna (고추참치)** is currently **one of the top-selling products on YAMI**. If you've been assigned a Food video, we recommend starting with this item first. |
+| 204 | `item` | **동원 일반참치**도 꾸준히 잘 팔리는 베스트셀러예요. | **Dongwon Original Tuna** is also a steady best seller. |
+| 205 | `item` | 예: **고추참치비빔밥**처럼 참치 하나로 뚝딱 만드는 한 끼 레시피 | Example: A quick one-bowl meal like **spicy tuna bibimbap** made effortlessly with a single can of tuna |
+| 206 | `title` | 2. 저칼로리·저당 제품 함께 활용하기 | 2. Pair With Low-Calorie & Low-Sugar Products |
+| 207 | `item` | YAMI의 타깃 시청자는 **체중 관리에 관심이 많아요.** 레시피에 **저칼로리·저당 제품**을 함께 활용해 주세요. | YAMI's target audience cares deeply about **weight management**. Try incorporating **low-calorie and low-sugar products** into your recipe. |
+| 208 | `item` | 예: 고추참치비빔밥을 만들 때 설탕 대신 **저칼로리 알룰로스**와 저칼로리 양념을 사용했어요. | Example: When making spicy tuna bibimbap, the creator used **low-calorie allulose** and low-calorie seasonings instead of sugar. |
+| 209 | `item` | **KILLORIE(킬로리)**: 저칼로리 면 브랜드로, YAMI에서 좋은 성과를 냈어요. (한국 쿠팡 저당 제품 베스트셀러, 짜왕을 만든 개발자가 만든 브랜드) | **KILLORIE**: A low-calorie noodle brand that has performed strongly on YAMI (a low-sugar best seller on Coupang in Korea, created by the developer behind Zhawang). |
+| 210 | `item` | 제품 패키지의 **칼로리·당 정보를 클로즈업**하면 저칼로리 포인트가 한눈에 전달돼요. | Getting a **close-up of the calorie and sugar info on the package** makes the low-calorie benefit immediately clear. |
+| 211 | `title` | 3. 재미 요소 넣기 | 3. Add a Fun Element |
+| 212 | `item` | 단순히 조리 과정만 보여주기보다 **재미있는 포인트**를 넣어주세요. | Go beyond just filming cooking steps—add a **fun twist or angle**. |
+| 213 | `item` | 예: 팔도비빔면 영상에서는 **비빔면 vs 열라면**을 비교하며 **이냉치냉 vs 이열치열** 대결 구도로 재미를 더했어요. | Example: The Paldo Bibim-myeon video compared **Paldo Bibim-myeon (spicy cold noodles) vs. Yeul Ramen (spicy hot ramen)** in a fun **"fighting cold with cold" (이냉치냉) vs. "fighting heat with heat" (이열치열)** face-off. |
+| 214 | `item` | 비교, 대결, 의외의 조합처럼 시청자가 끝까지 보고 싶어지는 장치를 활용해 보세요. | Try comparisons, face-offs, or unexpected combos—anything that makes viewers want to keep watching until the end. |
+| 215 | `title` | 4. 레시피 영상 구성 (예시) | 4. Recipe Video Flow (Example) |
+| 216 | `item` | 순서 | Step |
+| 217 | `item` | 이렇게 보여주세요 | How to show it |
+| 218 | `item` | ① 훅 | ① Hook |
+| 219 | `item` | 먹음직스러운 **완성샷** 또는 재미있는 비교 구도로 시작 | Open with an appetizing **finished-dish shot** or a fun comparison setup |
+| 220 | `item` | ② YAMI 언박싱 | ② YAMI unboxing |
+| 221 | `item` | 구매한 식료품을 YAMI 박스에서 꺼내기 (공통 가이드 ①) | Take the groceries you bought out of the YAMI box (Common guide ①) |
+| 222 | `item` | ③ 재료 소개 | ③ Ingredients |
+| 223 | `item` | 사용할 제품을 클로즈업 (베스트셀러, 저칼로리 포인트) | Close-up of the featured products (best seller, low-calorie callouts) |
+| 224 | `item` | ④ 간단 조리 | ④ Quick cooking |
+| 225 | `item` | 누구나 따라 할 수 있게 짧고 쉽게 | Keep it short and simple enough for anyone to follow |
+| 226 | `item` | ⑤ 먹방·리액션 | ⑤ Taste test & reaction |
+| 227 | `item` | 맛있게 먹는 모습과 솔직한 반응 | Enjoying a bite on camera with a genuine reaction |
+| 228 | `item` | ⑥ 앱 & 쿠폰 | ⑥ App & coupon |
+| 229 | `item` | 제품을 찾는 검색 키워드와 $10 쿠폰 등록 (공통 가이드 ②, ④) | Search keywords to find the products and how to apply the $10 coupon (Common guide ②, ④) |
+| 230 | `keyPoint` | 베스트셀러(동원 고추참치) × 간단한 레시피 × 저칼로리 제품 × 재미 요소. 그리고 'YAMI에서 사야 하는 이유'(가격, 빠른 배송, 한국 식료품 셀렉션)를 꼭 연결해 주세요. | Best seller (Dongwon Spicy Tuna (고추참치)) × simple recipe × low-calorie products × fun twist—and always connect it back to why to buy on YAMI (pricing, fast shipping, Korean grocery product selection). |
+| 231 | `text` | 추천 제품(동원 고추참치 등 베스트셀러)을 활용했나요? | Did you feature a recommended best seller (e.g. Dongwon Spicy Tuna)? |
+| 232 | `text` | 누구나 따라 할 수 있는 간단한 레시피인가요? | Is the recipe simple enough for anyone to follow? |
+| 233 | `text` | 저칼로리·저당 제품을 함께 활용했나요? | Did you include low-calorie or low-sugar products? |
+| 234 | `text` | 비교·대결 같은 재미 요소가 있나요? | Is there a fun element, like a comparison or face-off? |
 
 ## 4. Promotional Campaigns (campaign.html — 프로모션 캠페인) (17 strings)
 

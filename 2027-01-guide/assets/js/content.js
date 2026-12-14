@@ -1150,6 +1150,244 @@ window.GUIDE_CONTENT = {
           }
         }
       ]
+    },
+    {
+      id: "food",
+      href: "food.html",
+      status: "ready",
+      title: {
+        ko: "푸드",
+        en: "Food"
+      },
+      summary: {
+        ko: "간단하고 맛있는 레시피 · 동원 고추참치 · 저칼로리",
+        en: "Easy, tasty recipes · Dongwon Spicy Tuna · Low-calorie"
+      },
+      intro: {
+        ko: "푸드 레퍼런스 영상들의 공통점은 YAMI 식료품으로 만드는 **간단하지만 먹음직스러운 레시피**예요. 복잡한 요리보다는 **누구나 쉽게 따라 할 수 있는 레시피**로, 시청자가 *\"나도 이거 사서 만들어 보고 싶다\"*고 느끼게 해주세요.",
+        en: "What all great Food reference videos have in common is a **simple yet mouthwatering recipe** made with YAMI groceries. Skip complicated cooking—focus on **easy recipes anyone can follow** so viewers think, *\"I want to buy this and make it myself.\"*"
+      },
+      videoNote: {
+        ko: "레퍼런스 영상 1–5",
+        en: "Reference videos 1–5"
+      },
+      videos: [
+        {
+          src: "assets/videos/food/food-ref-1.mp4",
+          label: {
+            ko: "레퍼런스 1 · 고추참치 (레시피 중심)",
+            en: "Reference 1 · Dongwon Spicy Tuna (Recipe-Focused)"
+          },
+          caption: {
+            ko: "먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결",
+            en: "Focuses on an appetizing recipe and weaves in the YAMI introduction at the end"
+          }
+        },
+        {
+          src: "assets/videos/food/food-ref-2.mp4",
+          label: {
+            ko: "레퍼런스 2 · 킬로리 (저칼로리 면)",
+            en: "Reference 2 · KILLORIE (Low-Calorie Noodles)"
+          },
+          caption: {
+            ko: "저칼로리·저당 면 브랜드 킬로리 활용",
+            en: "Features KILLORIE low-calorie, low-sugar noodles"
+          }
+        },
+        {
+          src: "assets/videos/food/food-ref-3.mp4",
+          label: {
+            ko: "레퍼런스 3 · 열라면 vs 비빔면",
+            en: "Reference 3 · Yeul Ramen vs. Paldo Bibim-myeon"
+          },
+          caption: {
+            ko: "이열치열 vs 이냉치냉 비교·대결 구도로 재미 추가",
+            en: "Adds fun with a \"fighting heat with heat\" vs. \"fighting cold with cold\" face-off"
+          }
+        },
+        {
+          src: "assets/videos/food/food-ref-4.mp4",
+          label: {
+            ko: "레퍼런스 4 · 물비빔국수 (레시피 중심)",
+            en: "Reference 4 · Mul-Bibim-Guksu (Recipe-Focused)"
+          },
+          caption: {
+            ko: "먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결",
+            en: "Focuses on a crave-worthy cold spicy noodle recipe and introduces YAMI at the end"
+          }
+        },
+        {
+          src: "assets/videos/food/food-ref-5.mp4",
+          label: {
+            ko: "레퍼런스 5 · 고추참치 (저당·저칼로리)",
+            en: "Reference 5 · Dongwon Spicy Tuna (Low-Sugar)"
+          },
+          caption: {
+            ko: "설탕 대신 저칼로리 알룰로스·저당 양념을 활용한 고추참치 레시피",
+            en: "Spicy tuna recipe using low-calorie allulose and low-sugar seasonings instead of sugar"
+          }
+        }
+      ],
+      sections: [
+        {
+          id: "food-bestseller",
+          title: {
+            ko: "1. 추천 제품: 동원 고추참치 ⭐",
+            en: "1. Recommended Product: Dongwon Spicy Tuna (고추참치) ⭐"
+          },
+          bullets: [
+            {
+              ko: "**동원 고추참치**는 현재 YAMI에서 **가장 잘 팔리는 제품 중 하나**예요. 푸드 콘텐츠를 요청받으셨다면 이 제품을 우선 추천드려요.",
+              en: "**Dongwon Spicy Tuna (고추참치)** is currently **one of the top-selling products on YAMI**. If you've been assigned a Food video, we recommend starting with this item first."
+            },
+            {
+              ko: "**동원 일반참치**도 꾸준히 잘 팔리는 베스트셀러예요.",
+              en: "**Dongwon Original Tuna** is also a steady best seller."
+            },
+            {
+              ko: "예: **고추참치비빔밥**처럼 참치 하나로 뚝딱 만드는 한 끼 레시피",
+              en: "Example: A quick one-bowl meal like **spicy tuna bibimbap** made effortlessly with a single can of tuna"
+            }
+          ]
+        },
+        {
+          id: "food-lowcal",
+          title: {
+            ko: "2. 저칼로리·저당 제품 함께 활용하기",
+            en: "2. Pair With Low-Calorie & Low-Sugar Products"
+          },
+          bullets: [
+            {
+              ko: "YAMI의 타깃 시청자는 **체중 관리에 관심이 많아요.** 레시피에 **저칼로리·저당 제품**을 함께 활용해 주세요.",
+              en: "YAMI's target audience cares deeply about **weight management**. Try incorporating **low-calorie and low-sugar products** into your recipe."
+            },
+            {
+              ko: "예: 고추참치비빔밥을 만들 때 설탕 대신 **저칼로리 알룰로스**와 저칼로리 양념을 사용했어요.",
+              en: "Example: When making spicy tuna bibimbap, the creator used **low-calorie allulose** and low-calorie seasonings instead of sugar."
+            },
+            {
+              ko: "**KILLORIE(킬로리)**: 저칼로리 면 브랜드로, YAMI에서 좋은 성과를 냈어요. (한국 쿠팡 저당 제품 베스트셀러, 짜왕을 만든 개발자가 만든 브랜드)",
+              en: "**KILLORIE**: A low-calorie noodle brand that has performed strongly on YAMI (a low-sugar best seller on Coupang in Korea, created by the developer behind Zhawang)."
+            },
+            {
+              ko: "제품 패키지의 **칼로리·당 정보를 클로즈업**하면 저칼로리 포인트가 한눈에 전달돼요.",
+              en: "Getting a **close-up of the calorie and sugar info on the package** makes the low-calorie benefit immediately clear."
+            }
+          ]
+        },
+        {
+          id: "food-fun",
+          title: {
+            ko: "3. 재미 요소 넣기",
+            en: "3. Add a Fun Element"
+          },
+          bullets: [
+            {
+              ko: "단순히 조리 과정만 보여주기보다 **재미있는 포인트**를 넣어주세요.",
+              en: "Go beyond just filming cooking steps—add a **fun twist or angle**."
+            },
+            {
+              ko: "예: 팔도비빔면 영상에서는 **비빔면 vs 열라면**을 비교하며 **이냉치냉 vs 이열치열** 대결 구도로 재미를 더했어요.",
+              en: "Example: The Paldo Bibim-myeon video compared **Paldo Bibim-myeon (spicy cold noodles) vs. Yeul Ramen (spicy hot ramen)** in a fun **\"fighting cold with cold\" (이냉치냉) vs. \"fighting heat with heat\" (이열치열)** face-off."
+            },
+            {
+              ko: "비교, 대결, 의외의 조합처럼 시청자가 끝까지 보고 싶어지는 장치를 활용해 보세요.",
+              en: "Try comparisons, face-offs, or unexpected combos—anything that makes viewers want to keep watching until the end."
+            }
+          ]
+        },
+        {
+          id: "food-flow",
+          title: {
+            ko: "4. 레시피 영상 구성 (예시)",
+            en: "4. Recipe Video Flow (Example)"
+          },
+          table: {
+            headers: [
+              { ko: "순서", en: "Step" },
+              { ko: "이렇게 보여주세요", en: "How to show it" }
+            ],
+            rows: [
+              [
+                { ko: "① 훅", en: "① Hook" },
+                {
+                  ko: "먹음직스러운 **완성샷** 또는 재미있는 비교 구도로 시작",
+                  en: "Open with an appetizing **finished-dish shot** or a fun comparison setup"
+                }
+              ],
+              [
+                { ko: "② YAMI 언박싱", en: "② YAMI unboxing" },
+                {
+                  ko: "구매한 식료품을 YAMI 박스에서 꺼내기 (공통 가이드 ①)",
+                  en: "Take the groceries you bought out of the YAMI box (Common guide ①)"
+                }
+              ],
+              [
+                { ko: "③ 재료 소개", en: "③ Ingredients" },
+                {
+                  ko: "사용할 제품을 클로즈업 (베스트셀러, 저칼로리 포인트)",
+                  en: "Close-up of the featured products (best seller, low-calorie callouts)"
+                }
+              ],
+              [
+                { ko: "④ 간단 조리", en: "④ Quick cooking" },
+                {
+                  ko: "누구나 따라 할 수 있게 짧고 쉽게",
+                  en: "Keep it short and simple enough for anyone to follow"
+                }
+              ],
+              [
+                { ko: "⑤ 먹방·리액션", en: "⑤ Taste test & reaction" },
+                {
+                  ko: "맛있게 먹는 모습과 솔직한 반응",
+                  en: "Enjoying a bite on camera with a genuine reaction"
+                }
+              ],
+              [
+                { ko: "⑥ 앱 & 쿠폰", en: "⑥ App & coupon" },
+                {
+                  ko: "제품을 찾는 검색 키워드와 $10 쿠폰 등록 (공통 가이드 ②, ④)",
+                  en: "Search keywords to find the products and how to apply the $10 coupon (Common guide ②, ④)"
+                }
+              ]
+            ]
+          }
+        }
+      ],
+      keyPoint: {
+        ko: "베스트셀러(동원 고추참치) × 간단한 레시피 × 저칼로리 제품 × 재미 요소. 그리고 'YAMI에서 사야 하는 이유'(가격, 빠른 배송, 한국 식료품 셀렉션)를 꼭 연결해 주세요.",
+        en: "Best seller (Dongwon Spicy Tuna (고추참치)) × simple recipe × low-calorie products × fun twist—and always connect it back to why to buy on YAMI (pricing, fast shipping, Korean grocery product selection)."
+      },
+      checklist: [
+        {
+          id: "food-chk-1",
+          text: {
+            ko: "추천 제품(동원 고추참치 등 베스트셀러)을 활용했나요?",
+            en: "Did you feature a recommended best seller (e.g. Dongwon Spicy Tuna)?"
+          }
+        },
+        {
+          id: "food-chk-2",
+          text: {
+            ko: "누구나 따라 할 수 있는 간단한 레시피인가요?",
+            en: "Is the recipe simple enough for anyone to follow?"
+          }
+        },
+        {
+          id: "food-chk-3",
+          text: {
+            ko: "저칼로리·저당 제품을 함께 활용했나요?",
+            en: "Did you include low-calorie or low-sugar products?"
+          }
+        },
+        {
+          id: "food-chk-4",
+          text: {
+            ko: "비교·대결 같은 재미 요소가 있나요?",
+            en: "Is there a fun element, like a comparison or face-off?"
+          }
+        }
+      ]
     }
   ],
 

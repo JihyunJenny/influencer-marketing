@@ -898,6 +898,13 @@ button {
   margin-bottom: 6px;
 }
 
+.video-item-caption {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
 .video-item video {
   display: block;
   width: 100%;
@@ -1574,6 +1581,10 @@ button {
   .category-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
+  }
+
+  .category-grid .category-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 
   .guide-card {

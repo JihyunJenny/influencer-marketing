@@ -369,6 +369,9 @@
       var videoEl = getOrCreateVideo(vid.src);
       videoEl.textContent = t(data.ui.videoUnsupported);
       item.appendChild(videoEl);
+      if (vid.caption) {
+        item.appendChild(el("div", "video-item-caption", formatInline(vid.caption)));
+      }
       vGrid.appendChild(item);
     });
     vBlock.appendChild(vGrid);
