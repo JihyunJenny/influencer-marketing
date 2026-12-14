@@ -132,11 +132,14 @@
       /\[([^\]]+)\]\(([^)]+)\)/g,
       function (_, label, href) {
         var resolvedHref = href;
+        var extraAttrs = "";
         if (/^[a-z0-9\-]+\.html(?:#[a-z0-9\-]+)?$/i.test(href)) {
           var parts = href.split("#");
           resolvedHref = buildPageHref(parts[0]) + (parts[1] ? "#" + parts[1] : "");
+        } else if (/^https?:\/\//i.test(href)) {
+          extraAttrs = ' target="_blank" rel="noopener noreferrer"';
         }
-        return '<a class="inline-link" href="' + resolvedHref + '">' + label + "</a>";
+        return '<a class="inline-link" href="' + resolvedHref + '"' + extraAttrs + ">" + label + "</a>";
       }
     );
     /* Auto-link bare email addresses as mailto: */
@@ -324,8 +327,13 @@
     }
     vBlock.appendChild(vHead);
 
-    var useMultiGrid = videos.length > 1 && videoLayout !== "stack";
-    var vGrid = el("div", "video-grid" + (useMultiGrid ? " is-multi" : ""));
+    var gridClass = "video-grid";
+    if (videoLayout === "row" && videos.length === 2) {
+      gridClass += " is-row-2";
+    } else if (videos.length > 1 && videoLayout !== "stack") {
+      gridClass += " is-multi";
+    }
+    var vGrid = el("div", gridClass);
     videos.forEach(function (vid, idx) {
       var item = el("div", "video-item");
       if (vid.label) {

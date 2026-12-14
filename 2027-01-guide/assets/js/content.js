@@ -32,8 +32,8 @@ window.GUIDE_CONTENT = {
       en: "Promotional Campaigns"
     },
     landingTip: {
-      ko: "모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다.",
-      en: "Every category page includes **Part 1 (Category guide)** and **Part 2 (Common guide)**."
+      ko: "모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다. **카테고리 가이드**에는 해당 카테고리별 추가 요청 사항과 필수 레퍼런스가 담겨 있으며, **공통 가이드**에는 카테고리와 관계없이 모든 콘텐츠에 들어가야 하는 필수 요소를 안내하고 있습니다.",
+      en: "Every category page has two parts: **Part 1 (Category guide)** and **Part 2 (Common guide)**. The **Category guide** covers category-specific requests and required references, while the **Common guide** outlines the must-have elements for every video regardless of category."
     },
     footer: {
       ko: "문의: jenny.seo@yamibuy.com",
@@ -304,8 +304,8 @@ window.GUIDE_CONTENT = {
             ]
           },
           keyPoint: {
-            ko: "요리 영상이 아니라 '기능 시연' 영상입니다.",
-            en: "This isn't a cooking video—it's a feature demo video."
+            ko: "요리 영상이 아니라, 요리하는 과정에서 해당 제품의 기능들이 잘 드러나도록 보여주세요.",
+            en: "Rather than a regular cooking video, make sure the product's features stand out clearly as you cook."
           }
         },
         {
@@ -427,8 +427,8 @@ window.GUIDE_CONTENT = {
             ]
           },
           keyPoint: {
-            ko: "\"기능 → 시연 → 일반 제품과의 차이\"를 한 번에 보여주세요.",
-            en: "Show \"feature → live demo → how it beats regular products\" all at once."
+            ko: "제품의 장점을 직접 시연해 주세요. 시청자가 일반 제품과 비교해 어떤 점이 더 좋은지 한눈에 이해하고 구매 욕구를 느낄 수 있도록 담아주세요.",
+            en: "Demonstrate the product's strengths directly on screen so viewers can immediately see how it outperforms regular products and feel inspired to buy."
           }
         }
       ],
@@ -450,8 +450,8 @@ window.GUIDE_CONTENT = {
         {
           id: "hk-chk-3",
           text: {
-            ko: "[밀폐진공용기 & 식기] 말로만 설명하지 않고 기능 → 시연 → 일반 제품과의 차이를 눈에 보이게 보여줬나요?",
-            en: "[Vacuum-Seal Airtight Containers & Dishware] Did you visually show \"feature → live demo → how it beats regular products\" instead of only talking about it?"
+            ko: "[밀폐진공용기 & 식기] 말로만 설명하지 않고 제품의 장점을 직접 시연해 일반 제품보다 좋은 점이 한눈에 드러나게 보여줬나요?",
+            en: "[Vacuum-Seal Airtight Containers & Dishware] Did you visually demonstrate the product's strengths so viewers can clearly see how it beats regular products?"
           }
         },
         {
@@ -472,16 +472,16 @@ window.GUIDE_CONTENT = {
         en: "Mom & Baby"
       },
       summary: {
-        ko: "전체 제품 프리뷰 · 아기와 실제 사용 · 강조 포인트",
-        en: "Full product preview · Real-life use with your baby · Key highlights"
+        ko: "전체 제품 프리뷰 · 자녀와 실제 사용 · 강조 포인트",
+        en: "Full product preview · Real-life use with your child · Key highlights"
       },
       intro: {
-        ko: "맘 & 베이비 영상이 좋은 성과를 내는 데에는 공통된 이유가 있어요. 성과가 좋았던 영상들은 **구매한 제품을 처음에 한 번에 보여주고**, 이어서 **내 아기와 함께 실제로 사용하는 모습**을 보여줍니다. 시청자가 *\"우리 아이에게도 똑같은 제품을 사주고 싶다\"*고 느끼게 만드는 것이 목표예요.",
-        en: "Top-performing Mom & Baby videos share a clear formula. The best videos **show all the purchased products together right at the start**, then follow up with **real-life scenes using them with your own baby**. The goal is to make viewers think, *\"I want to buy this exact same product for my child too.\"*"
+        ko: "맘 & 베이비 영상이 좋은 성과를 내는 데에는 공통된 이유가 있어요. 성과가 좋았던 영상들은 **구매한 제품을 처음에 한 번에 보여주고**, 이어서 **자녀와 함께 실제로 사용하는 모습**을 보여줍니다. 시청자가 *\"우리 아이에게도 똑같은 제품을 사주고 싶다\"*고 느끼게 만드는 것이 목표예요.",
+        en: "Top-performing Mom & Baby videos share a clear formula. The best videos **show all the purchased products together right at the start**, then follow up with **real-life scenes using them with your child**. The goal is to make viewers think, *\"I want to buy this exact same product for my child too.\"*"
       },
       videoNote: {
-        ko: "여러 레퍼런스 중 아기와 함께 제품을 실제로 사용하는 장면만 모아 편집",
-        en: "Edited compilation of real-life product-use scenes with babies from multiple references"
+        ko: "여러 레퍼런스 중 자녀와 함께 제품을 실제로 사용하는 장면만 모아 편집",
+        en: "Edited compilation of real-life product-use scenes with children from multiple references"
       },
       videos: [
         {
@@ -509,21 +509,17 @@ window.GUIDE_CONTENT = {
         {
           id: "mb-real-use",
           title: {
-            ko: "2. 내 아기와 함께 실제로 사용하기",
-            en: "2. Real-Life Use With Your Baby"
+            ko: "2. 자녀와 함께 실제로 사용하기",
+            en: "2. Real-Life Use With Your Child"
           },
           bullets: [
             {
-              ko: "제품을 나열하는 데서 끝내지 말고, **아기와 함께 직접 사용하는 장면**을 보여주세요. (이유식 먹이기, 간식 주기, 목욕·스킨케어 등)",
-              en: "Don't stop at lining up the products—show **scenes actually using them with your baby** (feeding baby food, giving snacks, bath time, skincare, etc.)."
+              ko: "제품을 나열하는 데서 끝내지 말고, **자녀와 함께 직접 사용하는 장면**을 보여주세요. (이유식 먹이기, 간식 주기, 목욕·스킨케어 등)",
+              en: "Don't stop at lining up the products—show **scenes actually using them with your child** (feeding baby food, giving snacks, bath time, skincare, etc.)."
             },
             {
-              ko: "아기의 반응과 엄마·아빠가 느끼는 편리함이 자연스럽게 담기도록 촬영해 주세요.",
-              en: "Film naturally so both your baby's reactions and how convenient the product is for parents come through."
-            },
-            {
-              ko: "제품의 권장 월령과 사용법에 맞게 사용해 주세요.",
-              en: "Please use each product according to its recommended age range (months) and instructions."
+              ko: "아이의 반응과 엄마·아빠가 느끼는 편리함이 자연스럽게 담기도록 촬영해 주세요.",
+              en: "Film naturally so both your child's reactions and how convenient the product is for parents come through."
             }
           ]
         },
@@ -565,8 +561,8 @@ window.GUIDE_CONTENT = {
                   en: "Real-life benefits"
                 },
                 {
-                  ko: "아기가 잘 먹는 모습, 육아가 편해지는 순간 등 아기와 함께하는 장면 속에서 보여주기",
-                  en: "Show it right inside moments with your baby—like your baby happily eating or moments when parenting gets easier"
+                  ko: "아이가 잘 먹는 모습, 육아가 편해지는 순간 등 자녀와 함께하는 장면 속에서 보여주기",
+                  en: "Show it right inside moments with your child—like your child happily eating or moments when parenting gets easier"
                 }
               ],
               [
@@ -584,8 +580,8 @@ window.GUIDE_CONTENT = {
         }
       ],
       keyPoint: {
-        ko: "전체 제품 프리뷰(훅) → 내 아기와 실제 사용 → \"우리 아이에게도 사주고 싶다\". 제품의 장점과 함께 'YAMI에서 사야 하는 이유'를 꼭 연결해 주세요.",
-        en: "Full product preview (hook) → real-life use with your baby → \"I want to buy this for my child too.\" Always connect the product's strengths to why shoppers should buy on YAMI."
+        ko: "전체 제품 프리뷰(훅) → 자녀와 실제 사용 → \"우리 아이에게도 사주고 싶다\". 제품의 장점과 함께 'YAMI에서 사야 하는 이유'를 꼭 연결해 주세요.",
+        en: "Full product preview (hook) → real-life use with your child → \"I want to buy this for my child too.\" Always connect the product's strengths to why shoppers should buy on YAMI."
       },
       checklist: [
         {
@@ -598,8 +594,8 @@ window.GUIDE_CONTENT = {
         {
           id: "mb-chk-2",
           text: {
-            ko: "권장 월령과 사용법에 맞게 내 아기와 함께 실제로 사용하는 장면(반응·편리함)을 담았나요?",
-            en: "Did you film real-life use with your baby (reactions and convenience) following the recommended age range (months) and instructions?"
+            ko: "자녀와 함께 실제로 사용하는 장면(반응·편리함)을 자연스럽게 담았나요?",
+            en: "Did you naturally film real-life use with your child (reactions and convenience)?"
           }
         },
         {
@@ -896,17 +892,256 @@ window.GUIDE_CONTENT = {
     {
       id: "branding",
       href: "branding.html",
-      status: "coming-soon",
+      status: "ready",
       title: {
         ko: "브랜딩",
         en: "Branding"
       },
       summary: {
-        ko: "카테고리 가이드 준비 중입니다",
-        en: "Category guide coming soon"
+        ko: "일반 브랜딩 (플랫폼 소개) · 앱 브랜딩 (앱 신규 유저 유입)",
+        en: "General Branding (Platform intro) · App Branding (App user acquisition)"
       },
-      sections: [],
-      checklist: []
+      intro: {
+        ko: "브랜딩 카테고리는 2가지 유형으로 나뉩니다: **YAMI 플랫폼 자체를 소개하는 일반 브랜딩**과 **YAMI 앱을 통한 신규 고객 유입에 집중하는 앱 브랜딩**이에요. 배정받은 유형의 가이드를 확인해 주세요.",
+        en: "The Branding category is divided into 2 types: **General Branding** (introducing the YAMI platform itself) and **App Branding** (focused on acquiring new users through the YAMI app). Please check the guide that matches your assignment."
+      },
+      sections: [
+        {
+          id: "br-general",
+          title: {
+            ko: "1. 일반 브랜딩 (YAMI 플랫폼 소개)",
+            en: "1. General Branding (Introducing the YAMI Platform)"
+          },
+          lead: {
+            ko: "일반 브랜딩 영상의 핵심은 시청자가 **YAMI 플랫폼의 강점**을 자연스럽고 흥미롭게 이해하고, *\"나도 한번 써보고 싶다\"*고 느끼게 만드는 것이에요.",
+            en: "The goal of a General Branding video is to help viewers understand **YAMI's core strengths** in an engaging, relatable way so they feel inspired to try the platform themselves."
+          },
+          bulletsHeading: {
+            ko: "제품 선택 가이드",
+            en: "Product Selection Guide"
+          },
+          bullets: [
+            {
+              ko: "브랜딩 영상에서는 **소개할 제품을 자유롭게 선택**하실 수 있어요. 단, **YAMI의 강점(가격, 관세 부담 없음, 정품 보장, 빠른 배송 등)을 가장 효과적으로 보여줄 수 있는 제품**을 골라주세요.",
+              en: "For branding videos, you can **choose the featured products yourself**—just be sure to pick items that **highlight YAMI's strengths (pricing, no tariffs, authentic products, fast shipping, etc.) most effectively**."
+            },
+            {
+              ko: "특히 **가격 비교**를 활용하신다면, Amazon 등 미국 내 신뢰할 수 있는 다른 플랫폼보다 **YAMI 가격이 더 경쟁력 있는 제품**을 선택해 주세요.",
+              en: "If you plan to use a **price-comparison angle**, choose products where **YAMI offers better prices than other reliable U.S. platforms** (such as Amazon)."
+            }
+          ],
+          refCards: {
+            heading: {
+              ko: "레퍼런스 영상별 참고 포인트",
+              en: "Reference Videos & Key Takeaways"
+            },
+            items: [
+              {
+                id: "br-general-ref-1",
+                title: {
+                  ko: "레퍼런스 1: Q&A 포맷 (AI 보이스 인터뷰)",
+                  en: "Reference 1: Q&A Format (AI Voice Interview)"
+                },
+                videoSrc: "assets/videos/branding/general-branding-ref-1.mp4",
+                bullets: [
+                  {
+                    ko: "**AI 보이스가 미국 생활에 대해 질문하고 크리에이터가 답하는 Q&A 형식**으로, 지루하지 않고 몰입감 있게 플랫폼을 소개해요.",
+                    en: "Uses an engaging **Q&A format where an AI voice asks about life in the U.S.** and the creator answers."
+                  },
+                  {
+                    ko: "답변 속에 **YAMI의 강점**, 본인이 **YAMI를 이용하는 개인적인 이유**, 그리고 YAMI 덕분에 **미국 생활이 얼마나 편해졌는지**를 자연스럽게 녹여냈어요.",
+                    en: "Naturally weaves in **YAMI's strengths**, her **personal reasons for using YAMI**, and **how much more convenient her life in the U.S. became** after using the platform."
+                  }
+                ]
+              },
+              {
+                id: "br-general-ref-2",
+                title: {
+                  ko: "레퍼런스 2: 가격 경쟁력 & 핵심 강점 비교 (올리브영 한국 비교)",
+                  en: "Reference 2: Competitive Pricing & Core Strengths (vs. Olive Young Korea)"
+                },
+                videoSrc: "assets/videos/branding/general-branding-ref-2.mp4",
+                bullets: [
+                  {
+                    ko: "**경쟁력 있는 가격**, 고객에게 **추가 관세 부담이 없다는 점**, **정품 보장**, **빠른 배송** 등 YAMI의 핵심 강점을 명확하게 강조해요.",
+                    en: "Clearly highlights YAMI's core strengths: **competitive pricing**, **no tariffs passed on to customers**, **authentic products**, and **fast shipping**."
+                  },
+                  {
+                    ko: "**한국 올리브영(Olive Young Korea)과 실제 가격을 비교**하며, 일부 제품은 **한국 올리브영보다도 YAMI가 더 저렴하다**는 점을 효과적으로 보여줘요.",
+                    en: "Compares YAMI's prices directly with **Olive Young Korea**, emphasizing that **some products are even cheaper on YAMI than at Olive Young Korea**."
+                  }
+                ]
+              },
+              {
+                id: "br-general-ref-3",
+                title: {
+                  ko: "레퍼런스 3: 1인 2역 대화 포맷 (신규 고객의 궁금증 해소)",
+                  en: "Reference 3: Conversational Format (Answering New-Customer Doubts)"
+                },
+                videoSrc: "assets/videos/branding/general-branding-ref-3.mp4",
+                bullets: [
+                  {
+                    ko: "**대화형(1인 2역) 포맷**으로 YAMI라는 새로운 플랫폼을 처음 알게 된 여정을 흥미롭게 풀어내요.",
+                    en: "Uses a **conversational (dual-role) format** to walk through the creator's journey of discovering YAMI."
+                  },
+                  {
+                    ko: "Amazon보다 훨씬 저렴해서 **신규 고객이 가질 수 있는 의심이나 궁금증**을 또 다른 자아가 질문하고 답하는 방식으로 해소해, 시청자가 플랫폼을 정확히 이해하고 직접 써보고 싶게 만들어요.",
+                    en: "Her other self asks the exact **questions and doubts new shoppers might have** (especially since prices are way cheaper than Amazon), educating viewers and motivating them to try YAMI."
+                  },
+                  {
+                    ko: "실제로 구매한 **뷰티 제품들을 자연스럽게 함께 소개**해 신뢰감과 설득력을 높였어요.",
+                    en: "Naturally integrates **beauty products she actually purchased** to build trust and make the video feel authentic."
+                  }
+                ]
+              }
+            ]
+          },
+          keyPoint: {
+            ko: "흥미로운 포맷(Q&A·대화형·가격 비교) × YAMI 핵심 강점(가격, 관세 부담 없음, 정품 보장, 빠른 배송) × 강점을 잘 보여주는 제품 선택.",
+            en: "Engaging format (Q&A, conversational, price comparison) × YAMI's core strengths (pricing, no tariffs, authentic products, fast shipping) × products that highlight those strengths best."
+          }
+        },
+        {
+          id: "br-app",
+          title: {
+            ko: "2. 앱 브랜딩 (YAMI 앱 신규 유저 유입)",
+            en: "2. App Branding (Acquiring New Users via the App)"
+          },
+          videoNote: {
+            ko: "3개 레퍼런스 — 앱 다운로드 랜딩 페이지 & 앱 전용 혜택 소개",
+            en: "3 references — app download landing page & app-exclusive benefits"
+          },
+          videos: [
+            {
+              src: "assets/videos/branding/app-branding-ref-1.mp4",
+              label: { ko: "레퍼런스 1", en: "Reference 1" }
+            },
+            {
+              src: "assets/videos/branding/app-branding-ref-2.mp4",
+              label: { ko: "레퍼런스 2", en: "Reference 2" }
+            },
+            {
+              src: "assets/videos/branding/app-branding-ref-3.mp4",
+              label: { ko: "레퍼런스 3", en: "Reference 3" }
+            }
+          ],
+          lead: {
+            ko: "앱 브랜딩 홍보 시 전용 랜딩 페이지 **[미국 최대 아시안 마켓 Yami 앱 다운로드](https://www.yami.com/us/ko/app-download)**를 활용해 주세요. 웹보다 **YAMI 앱의 UI/UX가 훨씬 편리**하고, 실제로 신규 한국 고객은 웹보다 **앱 전환율이 훨씬 높으며 첫 구매부터 앱을 선택**하는 경우가 많아요. 전환율이 높은 앱으로 신규 고객 트래픽을 직접 안내하는 것이 목표입니다.",
+            en: "When promoting the app, please use our dedicated landing page: **[Download the Yami App — America's Largest Asian Market](https://www.yami.com/us/ko/app-download)**. YAMI's **app UI/UX is much smoother than the web**, and among new Korean customers, **app conversion is significantly higher**—many already choose the app even for their first purchase. The goal is to drive new user traffic directly to the higher-converting app."
+          },
+          bulletsHeading: {
+            ko: "앱 다운로드 페이지 & 촬영 포인트",
+            en: "App Download Page & Filming Guidelines"
+          },
+          bullets: [
+            {
+              ko: "**랜딩 페이지 워크스루:** 앱을 다운로드해 첫 구매할 때 받을 수 있는 **앱 전용 쿠폰 혜택**을 중심으로 [미국 최대 아시안 마켓 Yami 앱 다운로드](https://www.yami.com/us/ko/app-download) 페이지를 소개해 주세요.",
+              en: "**Walk through the landing page:** Guide viewers through the [Download the Yami App — America's Largest Asian Market](https://www.yami.com/us/ko/app-download) page, focusing on the **app-exclusive coupon benefits** they unlock when downloading the app for their first purchase."
+            },
+            {
+              ko: "**2번째 섹션 선정 상품 활용:** 랜딩 페이지 2번째 섹션에 뷰티, 주방가전, 홈 & 리빙 등 앱 전용 혜택 상품이 엄선되어 있어요. **선정 상품들을 화면으로 보여주고 그중 하나를 직접 구매**해 소개해 주세요.",
+              en: "**Feature the Section 2 curated picks:** The second section highlights curated app-exclusive products across beauty, kitchen appliances, and home & living. **Show these selected products on screen and purchase one of them** to include in your video."
+            },
+            {
+              ko: "**제품보다 앱 혜택에 집중:** 구매한 제품을 자연스럽게 녹이되, **제품 자체보다 'YAMI 앱 혜택과 앱 사용 경험' 소개에 초점**을 맞춰 주세요.",
+              en: "**Focus on app benefits over the product:** Integrate the product you purchased naturally, but **keep the main spotlight on YAMI's app benefits rather than the product itself**."
+            },
+            {
+              ko: "**레퍼런스 참고:** 위 3개 레퍼런스 영상 모두 이 앱 다운로드 페이지를 소개하고 있어요. 구매한 제품과 앱 전용 혜택을 어떻게 자연스럽게 함께 풀어내는지 참고해 주세요.",
+              en: "**Check the references:** All 3 reference videos above introduce this exact landing page—watch how each creator blends the app introduction, app-exclusive perks, and the products they bought."
+            }
+          ],
+          table: {
+            headers: [
+              { ko: "꼭 소개해야 할 혜택 / 섹션", en: "Must-Highlight Benefit / Section" },
+              { ko: "이렇게 안내해 주세요", en: "What to Share" }
+            ],
+            rows: [
+              [
+                {
+                  ko: "신규 고객 첫 구매 중복 쿠폰",
+                  en: "Stackable First-Purchase Coupons"
+                },
+                {
+                  ko: "**$10 할인 쿠폰(KOREA)** + 랜딩 페이지 내 **영상 속에 숨겨진 10% 쿠폰(WELCOME)** → **$10 KOREA + 10% WELCOME 중복 적용 가능!**",
+                  en: "**$10 off coupon (KOREA)** stacked with the **10% off coupon (WELCOME) hidden in the landing page video** → **$10 KOREA + 10% WELCOME are stackable!**"
+                }
+              ],
+              [
+                {
+                  ko: "할인 금액 계산기 (Calculator)",
+                  en: "Discount Calculator Section"
+                },
+                {
+                  ko: "랜딩 페이지 내 **계산기 섹션**을 보여주며, 시청자가 본인의 **총 예상 할인 금액**을 직접 확인해 볼 수 있다는 점을 알려주세요.",
+                  en: "Point out the **calculator section** on the landing page where shoppers can estimate their **total discount amount**."
+                }
+              ],
+              [
+                {
+                  ko: "재구매 고객 혜택 (2번째 섹션)",
+                  en: "Returning Customer Benefit (Section 2)"
+                },
+                {
+                  ko: "**10% 쿠폰(WELCOME26)**은 **첫 번째 구매를 완료한 뒤 다시 돌아온 재구매 고객**을 위해 설계된 2번째 혜택이에요. 고객이 다시 돌아올 수 있도록, **첫 구매 이후 두 번째 구매 시** 2번째 섹션의 앱 전용 혜택 선정 상품(뷰티, 주방가전, 홈 & 리빙 등)에서 이 혜택을 받을 수 있다는 점을 알려주세요. 해당 쿠폰 역시 **앱에서만 사용 가능**합니다. *(※ 레퍼런스 영상에서는 '기존 고객 혜택'으로 소개하고 있지만, 본래 목적은 첫 구매를 마치고 다시 YAMI를 찾는 재방문 고객을 위한 혜택이므로 이에 맞게 홍보해 주세요.)*",
+                  en: "The **10% WELCOME26 coupon** is a second-order perk designed specifically for **returning customers who come back after completing their first purchase**. To encourage repeat visits, let viewers know they can use it on their **second purchase after their first order** across the curated Section 2 app-exclusive products (beauty, kitchen appliances, home & living). This coupon is also **app-only**. *(Note: While the reference videos refer to it as an \"existing customer\" perk, the real goal is to reward customers returning to YAMI after their first purchase—please promote it that way.)*"
+                }
+              ],
+              [
+                {
+                  ko: "앱 전용 쿠폰 유의사항",
+                  en: "App-Only Coupon Note"
+                },
+                {
+                  ko: "**모든 쿠폰은 YAMI 앱에서만 사용 가능**하다는 점을 꼭 명확하게 안내해 주세요.",
+                  en: "Make sure viewers clearly know that **all coupons can only be redeemed through the YAMI app**."
+                }
+              ]
+            ]
+          },
+          keyPoint: {
+            ko: "앱 다운로드 전용 페이지 워크스루 → 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME) & 할인 계산기 → 첫 구매 후 재방문·재구매 고객용 10% WELCOME26(앱 전용) → 제품보다 'YAMI 앱 혜택' 중심 소개.",
+            en: "Walk through the app download page → stackable first-order coupons ($10 KOREA + hidden 10% WELCOME) & discount calculator → 10% WELCOME26 for returning customers on their second purchase (app-only) → spotlight YAMI app benefits over the product itself."
+          }
+        }
+      ],
+      checklist: [
+        {
+          id: "br-chk-1",
+          text: {
+            ko: "[일반 브랜딩] YAMI의 강점(가격 경쟁력, 관세 부담 없음, 정품 보장, 빠른 배송 등)을 잘 보여줄 수 있는 제품을 선택했나요?",
+            en: "[General Branding] Did you choose products that effectively highlight YAMI's strengths (competitive pricing, no tariffs, authentic products, fast shipping, etc.)?"
+          }
+        },
+        {
+          id: "br-chk-2",
+          text: {
+            ko: "[일반 브랜딩] 가격 비교를 활용하는 경우, 미국 내 다른 신뢰할 수 있는 플랫폼보다 YAMI 가격이 더 좋은 제품을 선정했나요?",
+            en: "[General Branding] If using a price-comparison angle, did you pick products with better prices on YAMI than on other reliable U.S. platforms?"
+          }
+        },
+        {
+          id: "br-chk-3",
+          text: {
+            ko: "[일반 브랜딩] Q&A, 대화형, 가격 비교 등 흥미로운 포맷으로 신규 고객의 궁금증을 해소하고 YAMI를 써보고 싶게 만들었나요?",
+            en: "[General Branding] Did you use an engaging format (Q&A, conversational, price comparison, etc.) to answer new shoppers' doubts and inspire them to try YAMI?"
+          }
+        },
+        {
+          id: "br-chk-4",
+          text: {
+            ko: "[앱 브랜딩] 앱 다운로드 랜딩 페이지의 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME), 할인 계산기, 그리고 첫 구매 후 두 번째 구매(재방문 고객)용 10% WELCOME26(모두 앱 전용)을 안내했나요?",
+            en: "[App Branding] Did you walk through the app download landing page's stackable first-purchase coupons ($10 KOREA + hidden 10% WELCOME), discount calculator, and the 10% WELCOME26 coupon for returning customers on their second purchase (all app-only)?"
+          }
+        },
+        {
+          id: "br-chk-5",
+          text: {
+            ko: "[앱 브랜딩] 2번째 섹션 선정 상품들을 보여주고 그중 하나를 구매해 소개하되, 제품 자체보다 YAMI 앱 혜택 소개에 집중했나요?",
+            en: "[App Branding] Did you show the Section 2 curated picks and feature one you purchased while keeping the focus on YAMI app benefits rather than the product itself?"
+          }
+        }
+      ]
     }
   ],
 
@@ -1036,16 +1271,8 @@ window.GUIDE_CONTENT = {
       },
       bullets: [
         {
-          ko: "모든 영상은 **한국어로 말하는 콘텐츠**여야 합니다. (멘트, 내레이션 모두 한국어)",
-          en: "Every video must be **Korean**-speaking content. All talking and narration should be in **Korean**."
-        },
-        {
-          ko: "영어를 추가하고 싶다면 **EN 자막(EN caption)**으로만 넣어주세요.",
-          en: "If you want to include English, add it **only as English captions (EN captions)**."
-        },
-        {
-          ko: "자막은 영어로 추가할 수 있지만, 영상 자체는 꼭 한국어로 진행해 주세요.",
-          en: "English captions are welcome, but the video itself must be spoken in **Korean**."
+          ko: "모든 영상은 **한국어로 말하는 콘텐츠**여야 합니다. (멘트, 내레이션 모두 한국어) **자막은 영어 가능합니다!**",
+          en: "Every video must be **Korean**-speaking content (all talking and narration in **Korean**). **English captions are welcome!**"
         }
       ]
     },
@@ -1141,9 +1368,15 @@ window.GUIDE_CONTENT = {
           ko: "2개 레퍼런스",
           en: "2 references"
         },
+        videoLayout: "row",
         videos: [
           {
-            src: "assets/videos/common/why-yami.mp4"
+            src: "assets/videos/common/why-yami.mp4",
+            label: { ko: "레퍼런스 1", en: "Reference 1" }
+          },
+          {
+            src: "assets/videos/common/why-yami-2.mp4",
+            label: { ko: "레퍼런스 2", en: "Reference 2" }
           }
         ],
         lead: {
