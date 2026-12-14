@@ -759,6 +759,17 @@
       });
       popover.appendChild(btn);
     });
+    if (aff.checklist && aff.checklist.length > 0) {
+      var chkBtn = el("button", "jump-item", escapeHtml(t(data.ui.checklistTitle)));
+      chkBtn.type = "button";
+      chkBtn.addEventListener("click", function () {
+        state.jumpOpen = false;
+        popover.hidden = true;
+        jumpBtn.setAttribute("aria-expanded", "false");
+        scrollToId("checklist");
+      });
+      popover.appendChild(chkBtn);
+    }
 
     jumpBtn.addEventListener("click", function (e) {
       e.stopPropagation();
@@ -841,12 +852,20 @@
         card.appendChild(ol);
       }
 
-      /* Bullets (or Icon list) */
+      /* Bullets (or Icon list, with optional nested subBullets) */
       if (sec.bullets && sec.bullets.length > 0) {
         var ulClass = "guide-list" + (sec.iconList ? " is-icon-list" : "") + (sec.tables ? " card-bullets-after" : "");
         var ul = el("ul", ulClass);
         sec.bullets.forEach(function (b) {
-          ul.appendChild(el("li", "", formatInline(b)));
+          var li = el("li", "", formatInline(b));
+          if (b && b.subBullets && b.subBullets.length > 0) {
+            var subUl = el("ul", "guide-sublist");
+            b.subBullets.forEach(function (sb) {
+              subUl.appendChild(el("li", "", formatInline(sb)));
+            });
+            li.appendChild(subUl);
+          }
+          ul.appendChild(li);
         });
         card.appendChild(ul);
       }
@@ -871,6 +890,67 @@
       kp.appendChild(el("div", "key-point-label", escapeHtml(t(data.ui.keyPoint))));
       kp.appendChild(el("p", "key-point-text", formatInline(aff.keyPoint)));
       main.appendChild(kp);
+    }
+
+    if (aff.checklist && aff.checklist.length > 0) {
+      var chkSec = el("section", "checklist-section");
+      chkSec.id = "checklist";
+      var chkCard = el("div", "checklist-card");
+      var total = aff.checklist.length;
+
+      function countAffChecked() {
+        var n = 0;
+        for (var i = 0; i < aff.checklist.length; i++) {
+          if (state.checks[aff.checklist[i].id]) n++;
+        }
+        return n;
+      }
+
+      var cHead = el("div", "checklist-head");
+      cHead.appendChild(el("h2", "", escapeHtml(t(data.ui.checklistTitle))));
+      var cControls = el("div", "checklist-controls");
+      var cProgress = el("span", "checklist-progress");
+      function updateAffProgress() {
+        cProgress.textContent =
+          countAffChecked() + " / " + total + " " + t(data.ui.checklistProgressSuffix);
+      }
+      updateAffProgress();
+      cControls.appendChild(cProgress);
+
+      var cReset = el("button", "checklist-reset", escapeHtml(t(data.ui.checklistReset)));
+      cReset.type = "button";
+      cReset.addEventListener("click", function () {
+        state.checks = {};
+        saveChecks();
+        render();
+      });
+      cControls.appendChild(cReset);
+      cHead.appendChild(cControls);
+      chkCard.appendChild(cHead);
+      chkCard.appendChild(el("p", "checklist-sub", escapeHtml(t(data.ui.checklistSubtitle))));
+
+      var cUl = el("ul", "checklist-items");
+      aff.checklist.forEach(function (item) {
+        var checked = !!state.checks[item.id];
+        var li = el("li", "checklist-item" + (checked ? " is-checked" : ""));
+        var label = document.createElement("label");
+        var cb = document.createElement("input");
+        cb.type = "checkbox";
+        cb.checked = checked;
+        cb.addEventListener("change", function () {
+          state.checks[item.id] = cb.checked;
+          li.classList.toggle("is-checked", cb.checked);
+          saveChecks();
+          updateAffProgress();
+        });
+        label.appendChild(cb);
+        label.appendChild(el("span", "checklist-text", formatInline(item.text)));
+        li.appendChild(label);
+        cUl.appendChild(li);
+      });
+      chkCard.appendChild(cUl);
+      chkSec.appendChild(chkCard);
+      main.appendChild(chkSec);
     }
 
     frag.appendChild(main);

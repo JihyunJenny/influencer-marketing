@@ -930,6 +930,20 @@ button {
   color: var(--accent);
 }
 
+.guide-sublist {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.guide-sublist li::marker {
+  color: var(--text-muted);
+}
+
 .card-subblock {
   margin-top: 18px;
   padding-top: 16px;

@@ -270,7 +270,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 16 | `text` | 프로모션 기간의 경쟁력 있는 가격(가능하면 앱 할인 가격 화면 포함)과 실제 쇼핑 경험을 보여줬나요? | Did you show the competitive prices during the promotion period (ideally with an app screen clip of the discounted price) and your shopping experience? |
 | 17 | `text` | 프로모션 혜택 + 제품 매력 + YAMI의 강점(가격, 배송, 셀렉션)을 연결해 "지금 YAMI에서 사야 하는 이유"를 만들었나요? | Did you connect the promotion + product appeal + YAMI's strengths (pricing, shipping, product selection) to create a "why buy on YAMI right now" moment? |
 
-## 5. Creator Program Sign-Up Guide (affiliate.html — YAMI 크리에이터 프로그램 가입 안내) (114 strings)
+## 5. Creator Program Sign-Up Guide (affiliate.html — YAMI 크리에이터 프로그램 가입 안내) (136 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -355,39 +355,61 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 79 | `item` | 고객이 그 사이 **다른 크리에이터의 링크를 클릭하면**, 그 이후 구매는 마지막으로 클릭한 크리에이터에게 인정돼요. | If the shopper **clicks another creator's link** in the meantime, any purchase after that is credited to the last creator whose link they clicked. |
 | 80 | `item` | **YAMI 직매입 제품과 Fulfilled by YAMI 제품**만 커미션 대상이에요. | Only **Yami-owned products and Fulfilled by YAMI products** are eligible for commission. |
 | 81 | `item` | 커미션은 **할인 적용 후 상품 금액** 기준이에요. (배송비, 세금 제외) | Commissions are calculated on the **net product price after discounts** (excluding shipping and tax). |
-| 82 | `item` | **인플루언서 전용 $10 신규 고객 쿠폰**과 함께 사용해도 커미션이 지급돼요. 단, 그 외 **프로모션 쿠폰이나 레퍼럴 쿠폰**을 사용한 주문은 커미션 대상이 아니에요. (무료배송 쿠폰은 괜찮아요.) | Orders using your **influencer-exclusive $10 new-customer coupon** still earn commission. However, orders using other **promotional or referral coupons** are not commission-eligible. (Free-shipping coupons are fine.) |
+| 82 | `item` | ⚠️ **$10 신규 고객 쿠폰을 사용한 주문은 커미션이 지급되지 않아요.** 내 링크로 들어온 고객이라도 쿠폰을 사용하면 커미션 대상에서 제외돼요. (인플루언서 전용 $10 쿠폰을 포함한 모든 프로모션·레퍼럴 쿠폰 해당, 무료배송 쿠폰은 괜찮아요) | ⚠️ **Orders using the $10 new-customer coupon are not eligible for commission.** Even if a customer comes through your link, using a coupon excludes the order from commission. (Applies to all promotional and referral coupons, including the influencer-exclusive $10 coupon; free-shipping coupons are fine.) |
 | 83 | `item` | 취소·반품·환불된 금액은 커미션에서 제외돼요. | Canceled, returned, or refunded amounts are excluded from commissions. |
-| 84 | `title` | 6. 커미션 지급 | 6. Commission Payouts |
-| 85 | `item` | **확정까지:** 고객에게 주문이 **배송 완료된 후 7~10 영업일** 동안은 '대기(Pending)' 상태예요. 이 기간에 반품·환불이 없으면 '확정(Confirmed)'으로 바뀌어요. | **Confirmation timeline:** Commissions stay in "Pending" status for **7–10 business days after the order is delivered**. If there are no returns or refunds during that window, they move to "Confirmed." |
-| 86 | `item` | **지급일:** 매월 **15일**, 전월에 확정된 커미션이 지급돼요. (따로 신청할 필요 없이 자동 지급) | **Payout date:** Commissions confirmed in the previous month are paid out automatically on the **15th of each month** (no manual withdrawal request needed). |
-| 87 | `item` | **최소 지급액:** 확정 커미션이 **$30 이상**일 때 지급돼요. $30 미만이면 다음 달로 자동 이월돼요. | **Minimum payout:** Payouts are issued once confirmed commissions reach **$30 or more**. Balances under $30 automatically roll over to the next month. |
-| 88 | `item` | **지급 방법:** PayPal 또는 ACH (USD) | **Payout methods:** PayPal or ACH (USD) |
-| 89 | `item` | **필수:** Tipalti에서 세금·지급 정보 등록과 인증을 완료해야 지급돼요. | **Required:** You must complete tax information and payout setup & verification in Tipalti to receive payouts. |
-| 90 | `item` | 💡 **예시:** 1월 5일 주문 → 1월 8일 배송 완료 → 1월 중하순 확정 → **2월 15일 지급** | 💡 **Example:** Order placed Jan 5 → Delivered Jan 8 → Confirmed mid-to-late Jan → **Paid out Feb 15** |
-| 91 | `title` | 7. 꼭 지켜주세요 ⚠️ (위반 시 즉시 탈퇴 및 미지급 커미션 몰수 가능) | 7. Important Rules ⚠️ (Violations may result in immediate removal and forfeiture of unpaid commissions) |
-| 92 | `item` | 🚫 **셀프 구매 금지:** 내 링크로 내가 구매하면 안 돼요. **언박싱용 제품을 살 때도 내 링크를 사용하지 마세요.** | 🚫 **No self-purchases:** Never buy through your own link—**including when purchasing products for your unboxing videos.** |
-| 93 | `item` | 🚫 **쿠폰·딜·캐시백 사이트 금지:** 할인 정보 사이트에 내 링크를 올리면 안 돼요. | 🚫 **No coupon, deal, or cashback sites:** Do not post your links on discount aggregator sites. |
-| 94 | `item` | 🚫 **검색광고 금지:** Google Ads 등 검색광고에 내 링크를 쓰거나 "YAMI" 관련 키워드에 입찰하면 안 돼요. | 🚫 **No search ads:** Do not use your links in search ads (like Google Ads) or bid on "YAMI"-related keywords. |
-| 95 | `item` | 🚫 **공식 계정 사칭 금지:** YAMI 공식 계정이나 공식 광고처럼 보이게 운영하면 안 돼요. (계정명, 로고, 이메일 포함) | 🚫 **No impersonating official accounts:** Do not present your account or content as an official YAMI account or ad (including handles, logos, or emails). |
-| 96 | `item` | 🚫 **YAMI 공식 채널에 링크 게시 금지:** YAMI 공식 SNS나 웹사이트의 댓글·리뷰에 내 링크를 올리면 안 돼요. | 🚫 **No posting links on official YAMI channels:** Do not post your links in comments or reviews on YAMI's official social media or website. |
-| 97 | `item` | 🚫 **봇·부정 트래픽 금지:** 자동화 클릭, 쿠키 스터핑 등 부정한 방법은 안 돼요. | 🚫 **No bots or fraudulent traffic:** Automated clicks, cookie stuffing, or any deceptive tactics are strictly prohibited. |
-| 98 | `item` | ✅ **협찬 표기 필수:** 게시물에 `#ad`, `#광고`, `#YAMI협찬` 등을 넣거나 플랫폼의 '유료 파트너십' 기능으로 협찬 관계를 밝혀 주세요. | ✅ **Sponsorship disclosure required:** Disclose the partnership using `#ad`, `#광고`, `#YAMI협찬`, or the platform's Paid Partnership label. |
-| 99 | `item` | ✅ **정확한 정보만:** 가격, 할인, 프로모션, 제품 효능은 사실에 맞게 소개해 주세요. | ✅ **Accurate claims only:** Keep all pricing, discounts, promotions, and product claims truthful and accurate. |
-| 100 | `item` | ✅ **내 게시물 부스팅 가능:** 내 SNS 게시물을 유료로 홍보하는 건 괜찮아요. 단, YAMI 브랜드 키워드·오디언스 타깃팅이나 YAMI 공식 광고처럼 보이는 것은 안 돼요. | ✅ **Boosting your own posts is allowed:** Paid boosting of your own social posts is fine, as long as you don't target YAMI brand keywords/audiences or make it look like an official YAMI ad. |
-| 101 | `title` | 8. 자주 묻는 질문 (FAQ) | 8. Frequently Asked Questions (FAQ) |
-| 102 | `q` | Q. 가입비가 있나요? | Q. Is there a sign-up fee? |
-| 103 | `a` | A. 아니요, 무료예요. 업로드 의무 횟수나 정해진 일정도 없어요. | A. No, it's completely free—and there is no required upload count or fixed posting schedule. |
-| 104 | `q` | Q. 다른 브랜드 어필리에이트도 함께 할 수 있나요? | Q. Can I participate in other brands' affiliate programs too? |
-| 105 | `a` | A. 네, 다른 회사 프로그램과 함께 참여할 수 있어요. | A. Yes, you are welcome to participate in other companies' programs alongside YAMI. |
-| 106 | `q` | Q. 한국에 거주하는데 가입할 수 있나요? | Q. I live in Korea—can I join? |
-| 107 | `a` | A. 아쉽지만 현재는 **미국 거주자**만 가입할 수 있어요. | A. Unfortunately, the program is currently open to **U.S. residents** only. |
-| 108 | `q` | Q. 내 콘텐츠를 YAMI가 사용하나요? | Q. Can YAMI use my content? |
-| 109 | `a` | A. YAMI 관련 콘텐츠는 YAMI 공식 채널(웹사이트, 앱, SNS, 이메일)에 소개될 수 있어요. 콘텐츠의 소유권은 크리에이터에게 있고, **유료 광고에 사용할 때는 별도로 연락드려 동의를 받아요.** | A. YAMI-related content may be featured on official YAMI channels (website, app, social media, email). You keep ownership of your content, and **we will always reach out separately for your permission before using it in paid ads.** |
-| 110 | `q` | Q. 탈퇴할 수 있나요? | Q. Can I leave the program later? |
-| 111 | `a` | A. 언제든 탈퇴할 수 있어요. 확정된 커미션은 정상적으로 지급돼요. (단, 최종 잔액이 $30 미만이면 지급되지 않아요.) | A. Yes, you can leave anytime. Any confirmed commissions will still be paid out as usual (note: final balances under $30 cannot be paid out). |
-| 112 | `q` | Q. 문의는 어디로 하나요? | Q. Who should I contact with questions? |
-| 113 | `a` | A. jenny.seo@yamibuy.com 으로 연락 주세요. | A. Please reach out to jenny.seo@yamibuy.com. |
-| 114 | `keyPoint` | 팔로워 5,000명 이상이면 Influencer Program 신청 → 승인 후 Tipalti 정보 등록 → Creator Portal에서 링크 생성 → 영상·프로필·DM에 링크 공유. 셀프 구매 금지, 협찬 표기 필수! | If you have 5,000+ followers, apply for the Influencer Program → complete Tipalti setup after approval → generate links in the Creator Portal → share in your videos, bio, and DMs. No self-purchases, and sponsorship disclosure is required! |
+| 84 | `title` | 6. 쿠폰 코드와 내 링크, 이렇게 나눠 쓰세요 | 6. How to Separate Your Coupon Code and Creator Link |
+| 85 | `lead` | $10 쿠폰 코드와 내 크리에이터 링크는 **역할이 달라요.** 영상에서는 쿠폰 코드를 안내하고, 내 링크는 영상 밖의 채널에서 공유해 주세요. | Your $10 coupon code and your creator link serve **different purposes.** Share the coupon code inside your video, and share your creator link on channels outside the video. |
+| 86 | `item` |  |  |
+| 87 | `item` | $10 쿠폰 코드 | $10 Coupon Code |
+| 88 | `item` | 내 크리에이터 링크 | Your Creator Link |
+| 89 | `item` | 역할 | Role |
+| 90 | `item` | 신규 고객의 첫 구매를 돕는 $10 할인 | $10 discount to help new customers make their first purchase |
+| 91 | `item` | 내 추천으로 구매가 일어날 때 받는 커미션 | Commission earned when shoppers buy through your recommendation |
+| 92 | `item` | 어디에 | Where to use |
+| 93 | `item` | **영상 속** (끝까지 보면 공개), 게시물 캡션 | **In your video** (revealed at the end), post caption |
+| 94 | `item` | **스토리 링크 스티커**, **프로필 링크(Link in bio)**, 댓글 DM, 지인 공유(카톡·문자·이메일 등 인스타그램 외 채널) | **Story link sticker**, **link in bio**, comment DMs, and personal sharing (KakaoTalk, text, email, and other channels outside Instagram) |
+| 95 | `item` | 커미션 | Commission |
+| 96 | `item` | ❌ 없음 | ❌ None |
+| 97 | `item` | ✅ 있음 (쿠폰을 사용하지 않은 주문) | ✅ Eligible (orders placed without a coupon) |
+| 98 | `item` | **영상 속 $10 쿠폰 안내는 그대로 유지해 주세요.** (공통 가이드 ② 끝까지 보게 하는 장치, ④ 앱에서 쿠폰 등록하기는 필수) | **Keep featuring the $10 coupon code in your video as usual.** (Common guide ② keeping viewers watching to the end and ④ redeeming the coupon in the app are still required.) |
+| 99 | `item` | 커미션은 **쿠폰 없이 내 링크로 구매한 주문**에서 생겨요. | Commissions are earned on **orders placed through your link without a coupon**. |
+| 100 | `item` | 예: 이미 YAMI에서 구매한 적이 있는 **기존 고객**은 신규 쿠폰을 쓸 수 없어요. 이런 고객이 내 링크로 구매하면 커미션을 받을 수 있어요. (예: Beauty & Personal Care 기존 고객 4%) | Example: **Returning customers** who have already ordered on YAMI can't use the new-customer coupon. When they shop through your link, you earn commission (e.g., 4% for returning customers in Beauty & Personal Care). |
+| 101 | `item` | 예: 영상을 보고 관심이 생긴 지인에게 **내 링크를 직접 공유**하면, 쿠폰 없이 구매할 때 커미션이 생겨요. | Example: Through **personal sharing**—sending your link directly to friends or followers who ask after watching—you earn commission whenever they buy without a coupon. |
+| 102 | `item` | 링크를 공유할 때도 **셀프 구매 금지**, **쿠폰·딜 사이트 게시 금지** 등 8번 '꼭 지켜주세요' 규칙은 똑같이 적용돼요. | All rules in Section 8 ('Important Rules')—such as **no self-purchases** and **no posting on coupon or deal sites**—apply equally whenever you share your link. |
+| 103 | `title` | 7. 커미션 지급 | 7. Commission Payouts |
+| 104 | `item` | **확정까지:** 고객에게 주문이 **배송 완료된 후 7~10 영업일** 동안은 '대기(Pending)' 상태예요. 이 기간에 반품·환불이 없으면 '확정(Confirmed)'으로 바뀌어요. | **Confirmation timeline:** Commissions stay in "Pending" status for **7–10 business days after the order is delivered**. If there are no returns or refunds during that window, they move to "Confirmed." |
+| 105 | `item` | **지급일:** 매월 **15일**, 전월에 확정된 커미션이 지급돼요. (따로 신청할 필요 없이 자동 지급) | **Payout date:** Commissions confirmed in the previous month are paid out automatically on the **15th of each month** (no manual withdrawal request needed). |
+| 106 | `item` | **최소 지급액:** 확정 커미션이 **$30 이상**일 때 지급돼요. $30 미만이면 다음 달로 자동 이월돼요. | **Minimum payout:** Payouts are issued once confirmed commissions reach **$30 or more**. Balances under $30 automatically roll over to the next month. |
+| 107 | `item` | **지급 방법:** PayPal 또는 ACH (USD) | **Payout methods:** PayPal or ACH (USD) |
+| 108 | `item` | **필수:** Tipalti에서 세금·지급 정보 등록과 인증을 완료해야 지급돼요. | **Required:** You must complete tax information and payout setup & verification in Tipalti to receive payouts. |
+| 109 | `item` | 💡 **예시:** 1월 5일 주문 → 1월 8일 배송 완료 → 1월 중하순 확정 → **2월 15일 지급** | 💡 **Example:** Order placed Jan 5 → Delivered Jan 8 → Confirmed mid-to-late Jan → **Paid out Feb 15** |
+| 110 | `title` | 8. 꼭 지켜주세요 ⚠️ (위반 시 즉시 탈퇴 및 미지급 커미션 몰수 가능) | 8. Important Rules ⚠️ (Violations may result in immediate removal and forfeiture of unpaid commissions) |
+| 111 | `item` | 🚫 **셀프 구매 금지:** 내 링크로 내가 구매하면 안 돼요. **언박싱용 제품을 살 때도 내 링크를 사용하지 마세요.** | 🚫 **No self-purchases:** Never buy through your own link—**including when purchasing products for your unboxing videos.** |
+| 112 | `item` | 🚫 **쿠폰·딜·캐시백 사이트 금지:** 할인 정보 사이트에 내 링크를 올리면 안 돼요. | 🚫 **No coupon, deal, or cashback sites:** Do not post your links on discount aggregator sites. |
+| 113 | `item` | 🚫 **검색광고 금지:** Google Ads 등 검색광고에 내 링크를 쓰거나 "YAMI" 관련 키워드에 입찰하면 안 돼요. | 🚫 **No search ads:** Do not use your links in search ads (like Google Ads) or bid on "YAMI"-related keywords. |
+| 114 | `item` | 🚫 **공식 계정 사칭 금지:** YAMI 공식 계정이나 공식 광고처럼 보이게 운영하면 안 돼요. (계정명, 로고, 이메일 포함) | 🚫 **No impersonating official accounts:** Do not present your account or content as an official YAMI account or ad (including handles, logos, or emails). |
+| 115 | `item` | 🚫 **YAMI 공식 채널에 링크 게시 금지:** YAMI 공식 SNS나 웹사이트의 댓글·리뷰에 내 링크를 올리면 안 돼요. | 🚫 **No posting links on official YAMI channels:** Do not post your links in comments or reviews on YAMI's official social media or website. |
+| 116 | `item` | 🚫 **봇·부정 트래픽 금지:** 자동화 클릭, 쿠키 스터핑 등 부정한 방법은 안 돼요. | 🚫 **No bots or fraudulent traffic:** Automated clicks, cookie stuffing, or any deceptive tactics are strictly prohibited. |
+| 117 | `item` | ✅ **협찬 표기 필수:** 게시물에 `#ad`, `#광고`, `#YAMI협찬` 등을 넣거나 플랫폼의 '유료 파트너십' 기능으로 협찬 관계를 밝혀 주세요. | ✅ **Sponsorship disclosure required:** Disclose the partnership using `#ad`, `#광고`, `#YAMI협찬`, or the platform's Paid Partnership label. |
+| 118 | `item` | ✅ **정확한 정보만:** 가격, 할인, 프로모션, 제품 효능은 사실에 맞게 소개해 주세요. | ✅ **Accurate claims only:** Keep all pricing, discounts, promotions, and product claims truthful and accurate. |
+| 119 | `item` | ✅ **내 게시물 부스팅 가능:** 내 SNS 게시물을 유료로 홍보하는 건 괜찮아요. 단, YAMI 브랜드 키워드·오디언스 타깃팅이나 YAMI 공식 광고처럼 보이는 것은 안 돼요. | ✅ **Boosting your own posts is allowed:** Paid boosting of your own social posts is fine, as long as you don't target YAMI brand keywords/audiences or make it look like an official YAMI ad. |
+| 120 | `title` | 9. 자주 묻는 질문 (FAQ) | 9. Frequently Asked Questions (FAQ) |
+| 121 | `q` | Q. $10 쿠폰 코드를 사용한 주문도 커미션을 받을 수 있나요? | Q. Can I earn commission on orders that use the $10 coupon code? |
+| 122 | `a` | A. 아니요. 쿠폰을 사용한 주문은 커미션 대상이 아니에요. 쿠폰 코드는 영상에서 신규 고객의 첫 구매를 돕는 용도로, 내 링크는 스토리·프로필 링크·지인 공유처럼 영상 밖의 채널에서 활용해 주세요. | A. No. Orders using a coupon are not eligible for commission. Use your coupon code in your video to help new customers with their first purchase, and share your creator link on channels outside the video—such as Stories, your link in bio, and personal sharing. |
+| 123 | `q` | Q. 가입비가 있나요? | Q. Is there a sign-up fee? |
+| 124 | `a` | A. 아니요, 무료예요. 업로드 의무 횟수나 정해진 일정도 없어요. | A. No, it's completely free—and there is no required upload count or fixed posting schedule. |
+| 125 | `q` | Q. 다른 브랜드 어필리에이트도 함께 할 수 있나요? | Q. Can I participate in other brands' affiliate programs too? |
+| 126 | `a` | A. 네, 다른 회사 프로그램과 함께 참여할 수 있어요. | A. Yes, you are welcome to participate in other companies' programs alongside YAMI. |
+| 127 | `q` | Q. 한국에 거주하는데 가입할 수 있나요? | Q. I live in Korea—can I join? |
+| 128 | `a` | A. 아쉽지만 현재는 **미국 거주자**만 가입할 수 있어요. | A. Unfortunately, the program is currently open to **U.S. residents** only. |
+| 129 | `q` | Q. 내 콘텐츠를 YAMI가 사용하나요? | Q. Can YAMI use my content? |
+| 130 | `a` | A. YAMI 관련 콘텐츠는 YAMI 공식 채널(웹사이트, 앱, SNS, 이메일)에 소개될 수 있어요. 콘텐츠의 소유권은 크리에이터에게 있고, **유료 광고에 사용할 때는 별도로 연락드려 동의를 받아요.** | A. YAMI-related content may be featured on official YAMI channels (website, app, social media, email). You keep ownership of your content, and **we will always reach out separately for your permission before using it in paid ads.** |
+| 131 | `q` | Q. 탈퇴할 수 있나요? | Q. Can I leave the program later? |
+| 132 | `a` | A. 언제든 탈퇴할 수 있어요. 확정된 커미션은 정상적으로 지급돼요. (단, 최종 잔액이 $30 미만이면 지급되지 않아요.) | A. Yes, you can leave anytime. Any confirmed commissions will still be paid out as usual (note: final balances under $30 cannot be paid out). |
+| 133 | `q` | Q. 문의는 어디로 하나요? | Q. Who should I contact with questions? |
+| 134 | `a` | A. jenny.seo@yamibuy.com 으로 연락 주세요. | A. Please reach out to jenny.seo@yamibuy.com. |
+| 135 | `keyPoint` | 팔로워 5,000명 이상이면 Influencer Program 신청 → 승인 후 Tipalti 정보 등록 → Creator Portal에서 링크 생성 → 영상·프로필·DM에 링크 공유. 셀프 구매 금지, 협찬 표기 필수! | If you have 5,000+ followers, apply for the Influencer Program → complete Tipalti setup after approval → generate links in the Creator Portal → share in your videos, bio, and DMs. No self-purchases, and sponsorship disclosure is required! |
+| 136 | `text` | 영상에는 $10 쿠폰 코드를, 스토리·프로필 링크에는 내 크리에이터 링크를 넣었나요? | Did you put the $10 coupon code in the video and your creator link in Stories and your link in bio? |
 
 ## 6. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (48 strings)
 
@@ -433,7 +455,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 38 | `item` | **$10 신규 쿠폰 등록 방법을 앱 화면으로 보여주세요.** 신규 고객은 쿠폰 입력 방법을 잘 몰라요. 레퍼런스처럼 쿠폰 코드를 입력하는 과정을 화면 녹화로 보여주시면 쿠폰 사용률이 크게 올라갑니다. | **Show how to redeem the $10 new-user coupon in the app.** First-time shoppers often don't know where to enter a code. A quick screen recording of typing in the coupon code—just like in the reference—significantly boosts redemption. |
 | 39 | `title` | ⑤ 댓글 이벤트를 하시는 경우 | ⑤ Running a Comment Event |
 | 40 | `item` | 참여(Engagement)를 높이고 싶다면, **댓글을 남기면 구매 링크를 DM으로 보내주는** 방식(Comment-to-DM 자동화)을 활용해 보세요. | If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link. |
-| 41 | `item` | 이때 DM으로 보내는 링크를 **내 크리에이터 프로그램 링크**로 보내면, 그 링크로 구매가 일어날 때마다 **커미션**을 받을 수 있어요. (예: Beauty & Personal Care 신규 고객 구매 시 **10%**) | If you send your **Creator Program link** in that DM, you'll earn a **commission** every time someone buys through your link. (For example, **10%** when a new customer buys in Beauty & Personal Care.) |
+| 41 | `item` | 이때 DM으로 **내 크리에이터 링크**를 보내면, 그 링크로 **쿠폰 없이** 구매한 주문에서 **커미션**을 받을 수 있어요. (예: Beauty & Personal Care 신규 고객 10%, 기존 고객 4% / **$10 쿠폰을 사용한 주문은 커미션 제외**) | If you send **your creator link** in that DM, you'll earn a **commission** on orders placed through that link **without a coupon**. (For example, Beauty & Personal Care: 10% for new customers, 4% for returning customers / **orders using the $10 coupon are excluded from commission**.) |
 | 42 | `item` | 가입 방법, 커미션율, 지급 방식은 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)**에서 확인해 주세요. | Check out the 👉 **[Creator Program Sign-Up Guide](affiliate.html)** for how to join, commission rates, and payout details. |
 | 43 | `text` | 영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만) | Is all speaking in the video in Korean? (English only as EN captions) |
 | 44 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
