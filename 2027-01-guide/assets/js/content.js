@@ -1548,8 +1548,8 @@ window.GUIDE_CONTENT = {
           en: "1. Choose the Right Program for You"
         },
         lead: {
-          ko: "두 프로그램 중 **하나만** 가입할 수 있어요. (동시 가입 불가)",
-          en: "You can join **only one** of the two programs. (Enrolling in both is not allowed.)"
+          ko: "두 프로그램 중 **하나만** 가입할 수 있어요. (동시 가입 불가) 적용 규칙이 동일하므로 아래 내용은 **Influencer Program** 기준으로 안내드리며, 가입 대상과 커미션 수익률은 다르니 Affiliate Program에 해당하시는 분들은 **[4번 커미션율](#aff-rates)**을 확인해 주세요.",
+          en: "You can join **only one** of the two programs. (Enrolling in both is not allowed.) Since both programs follow the same rules, the guide below is written around the **Influencer Program**. Eligibility and commission rates differ, so if you're joining the Affiliate Program, please check **[Section 4: Commission Rates](#aff-rates)**."
         },
         tables: [
           {
@@ -1578,7 +1578,10 @@ window.GUIDE_CONTENT = {
               [
                 { ko: "가입", en: "Enrollment" },
                 { ko: "신청 후 YAMI 심사·승인", en: "Apply, then YAMI review & approval" },
-                { ko: "신청", en: "Apply" }
+                {
+                  ko: "**신청 후 자동 승인**",
+                  en: "**Auto-approved after applying**"
+                }
               ],
               [
                 { ko: "신청 링크", en: "Sign-up link" },
@@ -1621,15 +1624,15 @@ window.GUIDE_CONTENT = {
           }
         ],
         noteAfter: {
-          ko: "팔로워 5,000명 이상이라면 커미션이 더 높은 **Influencer Program**을 추천해요.",
-          en: "If you have 5,000+ followers, we recommend the **Influencer Program** for higher commission rates."
+          ko: "팔로워 5,000명 이상이라면 커미션이 더 높은 **Influencer Program**을 추천해요. (Affiliate Program은 **신청 후 자동 승인**)",
+          en: "If you have 5,000+ followers, we recommend the **Influencer Program** for higher commission rates. (Affiliate Program is **auto-approved after applying**.)"
         }
       },
       {
         id: "aff-eligibility",
         title: {
-          ko: "2. 가입 조건",
-          en: "2. Eligibility Requirements"
+          ko: "2. Influencer Program 가입 조건",
+          en: "2. Influencer Program Eligibility Requirements"
         },
         bullets: [
           {
@@ -1657,8 +1660,8 @@ window.GUIDE_CONTENT = {
       {
         id: "aff-steps",
         title: {
-          ko: "3. 가입 방법 (5단계)",
-          en: "3. How to Join (5 Steps)"
+          ko: "3. Influencer Program 가입 방법 (5단계)",
+          en: "3. Influencer Program: How to Join (5 Steps)"
         },
         steps: [
           {
@@ -1724,6 +1727,10 @@ window.GUIDE_CONTENT = {
               ko: "Affiliate Program 커미션율",
               en: "Affiliate Program Commission Rates"
             },
+            note: {
+              ko: "승인 방식: **신청 후 자동 승인**",
+              en: "Approval: **Auto-approved after applying**"
+            },
             headers: [
               { ko: "카테고리", en: "Category" },
               { ko: "신규 고객", en: "New customer" },
@@ -1775,8 +1782,8 @@ window.GUIDE_CONTENT = {
       {
         id: "aff-calculation",
         title: {
-          ko: "5. 커미션이 계산되는 방식",
-          en: "5. How Commissions Are Calculated"
+          ko: "5. Influencer Program 커미션이 계산되는 방식",
+          en: "5. Influencer Program: How Commissions Are Calculated"
         },
         bullets: [
           {
@@ -1808,8 +1815,8 @@ window.GUIDE_CONTENT = {
       {
         id: "aff-coupon-vs-link",
         title: {
-          ko: "6. 쿠폰 코드와 내 링크, 이렇게 나눠 쓰세요",
-          en: "6. How to Separate Your Coupon Code and Creator Link"
+          ko: "6. Influencer Program 쿠폰 코드와 내 링크, 이렇게 나눠 쓰세요",
+          en: "6. Influencer Program: How to Separate Your Coupon Code and Creator Link"
         },
         lead: {
           ko: "$10 쿠폰 코드와 내 크리에이터 링크는 **역할이 달라요.** 영상에서는 쿠폰 코드를 안내하고, 내 링크는 영상 밖의 채널에서 공유해 주세요.",
@@ -1881,8 +1888,8 @@ window.GUIDE_CONTENT = {
       {
         id: "aff-payout",
         title: {
-          ko: "7. 커미션 지급",
-          en: "7. Commission Payouts"
+          ko: "7. Influencer Program 커미션 지급",
+          en: "7. Influencer Program Commission Payouts"
         },
         bullets: [
           {
@@ -1914,8 +1921,8 @@ window.GUIDE_CONTENT = {
       {
         id: "aff-rules",
         title: {
-          ko: "8. 꼭 지켜주세요 ⚠️ (위반 시 즉시 탈퇴 및 미지급 커미션 몰수 가능)",
-          en: "8. Important Rules ⚠️ (Violations may result in immediate removal and forfeiture of unpaid commissions)"
+          ko: "8. Influencer Program 꼭 지켜주세요 ⚠️ (위반 시 즉시 탈퇴 및 미지급 커미션 몰수 가능)",
+          en: "8. Influencer Program Important Rules ⚠️ (Violations may result in immediate removal and forfeiture of unpaid commissions)"
         },
         iconList: true,
         bullets: [
@@ -1960,8 +1967,8 @@ window.GUIDE_CONTENT = {
       {
         id: "aff-faq",
         title: {
-          ko: "9. 자주 묻는 질문 (FAQ)",
-          en: "9. Frequently Asked Questions (FAQ)"
+          ko: "9. Influencer Program 자주 묻는 질문 (FAQ)",
+          en: "9. Influencer Program FAQ"
         },
         faq: [
           {

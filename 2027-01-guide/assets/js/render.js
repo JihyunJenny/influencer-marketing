@@ -818,6 +818,9 @@
           if (tbl.heading) {
             card.appendChild(el("h4", "section-subhead", escapeHtml(t(tbl.heading))));
           }
+          if (tbl.note) {
+            card.appendChild(el("p", "card-note-after", formatInline(tbl.note)));
+          }
           card.appendChild(createTableElement(tbl));
         });
       }
