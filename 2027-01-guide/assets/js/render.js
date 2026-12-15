@@ -413,6 +413,25 @@
     }
     card.appendChild(head);
 
+    /* Optional Purchase Notice Box (directly after title, before reference videos) */
+    if (sec.purchaseNotice && sec.purchaseNotice.lines && sec.purchaseNotice.lines.length > 0) {
+      var pn = el("div", "dont-callout-box");
+      pn.style.marginTop = "0";
+      pn.style.marginBottom = "18px";
+      sec.purchaseNotice.lines.forEach(function (line) {
+        pn.appendChild(el("p", "", formatInline(line)));
+      });
+      if (sec.purchaseNotice.buttonUrl && sec.purchaseNotice.buttonLabel) {
+        var pnBtn = el("a", "cta-btn is-primary", escapeHtml(t(sec.purchaseNotice.buttonLabel)) + " &rarr;");
+        pnBtn.href = sec.purchaseNotice.buttonUrl;
+        pnBtn.target = "_blank";
+        pnBtn.rel = "noopener";
+        pnBtn.style.marginTop = "12px";
+        pn.appendChild(pnBtn);
+      }
+      card.appendChild(pn);
+    }
+
     /* Reference Videos */
     if (sec.videos && sec.videos.length > 0) {
       card.appendChild(createVideoBlock(sec.videos, sec.videoNote, sec.videoLayout, sec.videoAlert));

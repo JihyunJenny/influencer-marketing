@@ -767,6 +767,27 @@ window.GUIDE_CONTENT = {
             ko: "퍼스널케어: 헤어·두피 케어 (예: EPAIS)",
             en: "Personal Care: Hair & Scalp Care (e.g., EPAIS)"
           },
+          purchaseNotice: {
+            lines: [
+              {
+                ko: "🛒 **제품 구매 전 꼭 확인해 주세요! (EPAIS 배정 크리에이터)**",
+                en: "🛒 **Please read before you buy! (Creators assigned EPAIS)**"
+              },
+              {
+                ko: "EPAIS 제품을 배정받으셨다면, **반드시 아래 링크에 있는 제품 중 하나를 선택해 구매해 주세요.** 아래 제품은 **미국 야미 창고에서 직접 배송**됩니다.",
+                en: "If you've been assigned EPAIS, **you must choose one of the products at the link below.** These **ship directly from Yami's U.S. warehouse.**"
+              },
+              {
+                ko: "⚠️ 다른 EPAIS 상품을 구매하시면 셀러가 한국에서 배송하는 제품일 수 있어, 받기까지 시간이 오래 걸릴 수 있어요.",
+                en: "⚠️ Other EPAIS listings may ship from a seller in Korea and can take much longer to arrive."
+              }
+            ],
+            buttonUrl: "https://www.yami.com/us/en/b/epias/24029?is_fby=1&page=1",
+            buttonLabel: {
+              ko: "미국 배송 EPAIS 제품 보기",
+              en: "Shop U.S.-shipped EPAIS products"
+            }
+          },
           videoLayout: "stack",
           videos: [
             {
