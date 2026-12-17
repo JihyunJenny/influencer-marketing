@@ -47,10 +47,11 @@
     try {
       var params = new URLSearchParams(window.location.search);
       var l = params.get("lang");
-      if (l === "ko" || l === "en") return l;
+      if (l === "ko" || l === "kr") return "ko";
+      if (l === "en") return "en";
     } catch (e) {
-      var m = /[?&]lang=(ko|en)(?:&|$)/.exec(window.location.search || "");
-      if (m) return m[1];
+      var m = /[?&]lang=(ko|kr|en)(?:&|$)/.exec(window.location.search || "");
+      if (m) return m[1] === "en" ? "en" : "ko";
     }
     return null;
   }
@@ -483,6 +484,28 @@
     /* Optional lead paragraph */
     if (sec.lead) {
       card.appendChild(el("p", "card-lead", formatInline(sec.lead)));
+    }
+
+    /* Optional Highlighted Callout Box (reuses existing .ground-rule-box style) */
+    if (sec.highlightCallout) {
+      var hc = el("div", "ground-rule-box");
+      if (sec.highlightCallout.title) {
+        hc.appendChild(el("h4", "ground-rule-title", escapeHtml(t(sec.highlightCallout.title))));
+      }
+      if (sec.highlightCallout.body) {
+        hc.appendChild(el("p", "card-lead", formatInline(sec.highlightCallout.body)));
+      }
+      if (sec.highlightCallout.bullets && sec.highlightCallout.bullets.length > 0) {
+        var hcUl = el("ul", "guide-list");
+        sec.highlightCallout.bullets.forEach(function (b) {
+          hcUl.appendChild(el("li", "", formatInline(b)));
+        });
+        hc.appendChild(hcUl);
+      }
+      if (sec.highlightCallout.closing) {
+        hc.appendChild(el("p", "card-note-after", formatInline(sec.highlightCallout.closing)));
+      }
+      card.appendChild(hc);
     }
 
     /* Optional bullets heading */

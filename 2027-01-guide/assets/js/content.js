@@ -945,6 +945,30 @@ window.GUIDE_CONTENT = {
             ko: "일반 브랜딩 영상의 핵심은 시청자가 **YAMI 플랫폼의 강점**을 자연스럽고 흥미롭게 이해하고, *\"나도 한번 써보고 싶다\"*고 느끼게 만드는 것이에요.",
             en: "The goal of a General Branding video is to help viewers understand **YAMI's core strengths** in an engaging, relatable way so they feel inspired to try the platform themselves."
           },
+          highlightCallout: {
+            title: {
+              ko: "제품 선택 (카테고리를 배정받지 않은 경우)",
+              en: "Product selection (if no category is assigned)"
+            },
+            body: {
+              ko: "브랜딩 영상은 제품을 자유롭게 고를 수 있어요. 구매 전에 아래 내용을 담당자에게 먼저 공유해 주세요.",
+              en: "For branding videos, you're free to choose your products. Before purchasing, please share the following with your Yami contact:"
+            },
+            bullets: [
+              {
+                ko: "구매 예정 제품 목록 (제품명 또는 링크)",
+                en: "Your planned purchase list (product names or links)"
+              },
+              {
+                ko: "촬영할 카테고리 (예: 식품, 뷰티, 생활용품)",
+                en: "The category you'll feature (e.g., food, beauty, home)"
+              }
+            ],
+            closing: {
+              ko: "담당자의 확인을 받은 뒤 구매하고 촬영해 주세요.",
+              en: "Please wait for our confirmation before purchasing and filming."
+            }
+          },
           bulletsHeading: {
             ko: "제품 선택 가이드",
             en: "Product Selection Guide"
