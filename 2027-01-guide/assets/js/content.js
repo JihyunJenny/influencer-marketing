@@ -16,12 +16,28 @@ window.GUIDE_CONTENT = {
       en: "2027.01 Campaign Guide"
     },
     landingTitle: {
-      ko: "YAMI 크리에이터 촬영 가이드",
-      en: "YAMI Creator Filming Guide"
+      ko: "2027.01 촬영 캠페인",
+      en: "2027.01 Filming Campaign"
     },
     landingSubtitle: {
-      ko: "촬영 전에 배정받은 카테고리를 선택해 필수 가이드와 레퍼런스 영상을 확인해 주세요.",
-      en: "Select your assigned category before filming to review the required guidelines and reference videos."
+      ko: "아래 순서대로 진행해 주세요.",
+      en: "Please follow the steps below in order."
+    },
+    step1Title: {
+      ko: "STEP 1 영상 촬영·업로드",
+      en: "STEP 1 Film & Upload Your Video"
+    },
+    step1Subtitle: {
+      ko: "아래에서 배정받은 카테고리 선택",
+      en: "Choose your assigned category below"
+    },
+    step2Title: {
+      ko: "STEP 2 내 링크로 추가 수익",
+      en: "STEP 2 Earn Extra With Your Link"
+    },
+    step2Subtitle: {
+      ko: "영상 업로드 후 확인",
+      en: "Check after uploading your video"
     },
     landingCategoriesHeading: {
       ko: "카테고리 선택",
@@ -58,13 +74,25 @@ window.GUIDE_CONTENT = {
       ko: "캠페인",
       en: "Campaign"
     },
-    badgeNew: {
-      ko: "NEW",
-      en: "NEW"
+    badgeRequiredPill: {
+      ko: "필수",
+      en: "Required"
+    },
+    badgeOptionalPill: {
+      ko: "선택",
+      en: "Optional"
+    },
+    affiliateCardTitle: {
+      ko: "크리에이터 프로그램",
+      en: "Creator Program"
+    },
+    affiliateCardBody: {
+      ko: "영상 업로드 후, 내 링크로 판매될 때마다 최대 10% 커미션 · 📅 가입 마감 1월 31일",
+      en: "After you upload, earn up to 10% commission whenever someone buys through your link · 📅 Sign-up deadline: Jan 31"
     },
     affiliateCardCta: {
       ko: "가입 안내 보기",
-      en: "View sign-up guide"
+      en: "See how to join"
     },
     checklistCampaignGroup: {
       ko: "Part 1 · 프로모션 캠페인 핵심 포인트",
@@ -143,12 +171,36 @@ window.GUIDE_CONTENT = {
       en: "Part 1 · Category key points"
     },
     checklistPart2Group: {
-      ko: "Part 2 · 공통 가이드 핵심 포인트",
-      en: "Part 2 · Common guide key points"
+      ko: "Part 2 · 공통 가이드 핵심 포인트 (필수)",
+      en: "Part 2 · Common guide key points (Required)"
+    },
+    checklistOptionalGroup: {
+      ko: "선택 항목 (업로드 후 추가 수익)",
+      en: "Optional items (Extra income after upload)"
+    },
+    checklistRequiredLabel: {
+      ko: "필수",
+      en: "Required"
+    },
+    checklistDoneLabel: {
+      ko: "완료",
+      en: "Done"
     },
     checklistProgressSuffix: {
       ko: "완료",
       en: "checked"
+    },
+    checklistReadyTitle: {
+      ko: "업로드 준비 완료!",
+      en: "Ready to upload!"
+    },
+    checklistReadyBody: {
+      ko: "이제 내 링크로 추가 수익도 받아보세요.",
+      en: "Now earn extra with your own link."
+    },
+    checklistReadyCta: {
+      ko: "⑥ 스토리 링크 공유 보기",
+      en: "See ⑥ Share your link in your Story"
     },
     checklistReset: {
       ko: "초기화",
@@ -2087,12 +2139,12 @@ window.GUIDE_CONTENT = {
   },
 
   /* ========================================================================
-     PART 2 — COMMON GUIDE (Defined ONCE, rendered into every page: ①–⑤)
+     PART 2 — COMMON GUIDE (Defined ONCE, rendered into every page: ①–⑥)
      ======================================================================== */
   common: {
     intro: {
-      ko: "이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *\"이 제품은 YAMI에서 사야겠다\"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤는 선택입니다. **설날, 블랙프라이데이 등 프로모션 캠페인에 배정되셨다면 [프로모션 캠페인 가이드](campaign.html)도 꼭 확인해 주세요.**",
-      en: "The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *\"I need to buy this on YAMI.\"* Below, ①–④ are required and ⑤ is optional. **If you're assigned to a promotional campaign like Lunar New Year (Seollal) or Black Friday, be sure to check the [Promotional Campaigns Guide](campaign.html) as well.**"
+      ko: "이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *\"이 제품은 YAMI에서 사야겠다\"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤·⑥은 선택입니다. **설날, 블랙프라이데이 등 프로모션 캠페인에 배정되셨다면 [프로모션 캠페인 가이드](campaign.html)도 꼭 확인해 주세요.**",
+      en: "The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *\"I need to buy this on YAMI.\"* Below, ①–④ are required, and ⑤ & ⑥ are optional. **If you're assigned to a promotional campaign like Lunar New Year (Seollal) or Black Friday, be sure to check the [Promotional Campaigns Guide](campaign.html) as well.**"
     },
     groundRule: {
       title: {
@@ -2309,6 +2361,28 @@ window.GUIDE_CONTENT = {
             en: "Check out the 👉 **[Creator Program Sign-Up Guide](affiliate.html)** for how to join, commission rates, and payout details."
           }
         ]
+      },
+      {
+        id: "common-6",
+        badge: "optional",
+        title: {
+          ko: "⑥ 스토리에 내 링크 공유하기",
+          en: "⑥ Share Your Link in Your Story"
+        },
+        bullets: [
+          {
+            ko: "영상을 업로드한 뒤 **스토리에 공유하면서 링크 스티커로 내 크리에이터 링크**를 걸어주세요. **프로필 바이오링크(Link in bio)**에 걸어두는 것도 좋아요.",
+            en: "After uploading your video, **share it to your Story and add your creator link with a Story link sticker**. Putting it in your **link in bio** is a great idea too."
+          },
+          {
+            ko: "**쿠폰 없이 내 링크로 구매한 주문**에서 크리에이터는 커미션을 받을 수 있어요. (영상 속 **$10 쿠폰 안내는 그대로 유지**해 주세요.)",
+            en: "You earn commission on **orders placed through your link without a coupon**. (Please **keep featuring the $10 coupon code in your video as usual**.)"
+          },
+          {
+            ko: "가입은 선택이며, 원하시는 분은 **1월 31일까지** 가입을 완료해 주세요. 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)**",
+            en: "Joining is optional—if you'd like to participate, please complete your sign-up **by January 31**. 👉 **[Creator Program Sign-Up Guide](affiliate.html)**"
+          }
+        ]
       }
     ],
     checklist: [
@@ -2346,12 +2420,21 @@ window.GUIDE_CONTENT = {
           ko: "[필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요?",
           en: "[Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon?"
         }
+      }
+    ],
+    optionalChecklist: [
+      {
+        id: "common-opt-1",
+        text: {
+          ko: "[선택] 댓글 이벤트를 한다면, DM으로 보낼 내 링크를 설정했나요?",
+          en: "[Optional] If you're running a comment event, did you set up your link for the DMs?"
+        }
       },
       {
-        id: "common-chk-5",
+        id: "common-opt-2",
         text: {
-          ko: "[선택] 댓글 이벤트를 진행하는 경우 Comment-to-DM 및 제휴 링크 설정을 확인했나요?",
-          en: "[Optional] If running a comment event, did you verify your Comment-to-DM setup and affiliate link?"
+          ko: "[선택] 크리에이터 프로그램에 가입했다면, 스토리에 내 링크를 공유했나요?",
+          en: "[Optional] If you joined the Creator Program, did you share your link in your Story?"
         }
       }
     ]

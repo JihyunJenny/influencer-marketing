@@ -356,7 +356,7 @@ button {
 }
 
 .landing-tip {
-  margin-top: 14px;
+  margin-top: 16px;
   padding: 11px 14px;
   border-radius: var(--radius-md);
   background: var(--surface);
@@ -364,70 +364,158 @@ button {
   color: var(--text-secondary);
 }
 
-/* Creator Program Promo Banner Card (above category cards on index.html) */
-.affiliate-banner-card {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-bottom: 24px;
-  padding: 20px;
-  border-radius: var(--radius-lg);
-  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
-  color: #ffffff;
-  box-shadow: var(--shadow-md);
-  transition: transform 0.16s ease, box-shadow 0.16s ease;
+/* 2-Step Home Flow (STEP 1 Required -> STEP 2 Optional) */
+.step-flow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  align-items: center;
+  margin-top: 16px;
 }
 
-.affiliate-banner-card:hover,
-.affiliate-banner-card:focus-visible {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 26px rgba(229, 57, 53, 0.28);
+.step-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  width: 100%;
+  padding: 15px 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+}
+
+.step-card:hover,
+.step-card:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
   outline: none;
 }
 
-.affiliate-banner-top {
+.step-card.is-step1 {
+  border: 1.5px solid var(--accent);
+  background: var(--accent-soft);
+}
+
+.step-card.is-step2 {
+  border: 1.5px dashed var(--border-strong);
+  background: var(--surface);
+}
+
+.step-card-top {
   display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
 }
 
-.affiliate-banner-card h2 {
-  margin: 0;
-  font-size: 19px;
-  font-weight: 800;
-  line-height: 1.35;
-  color: #ffffff;
-}
-
-.affiliate-banner-card p {
-  margin: 6px 0 0;
-  font-size: 14px;
-  color: rgba(255, 255, 255, 0.92);
-}
-
-.badge-new {
+.step-badge {
   display: inline-flex;
   align-items: center;
-  padding: 3px 10px;
+  padding: 2px 8px;
   border-radius: var(--radius-pill);
-  background: #ffffff;
-  color: var(--accent-dark);
   font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  flex-shrink: 0;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
-.affiliate-banner-foot {
+.step-badge.is-required {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.step-badge.is-optional {
+  background: #e5e7eb;
+  color: #4b5563;
+}
+
+.step-card-title {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.step-card-sub {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.step-arrow {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding-top: 10px;
-  border-top: 1px solid rgba(255, 255, 255, 0.24);
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  transform: rotate(90deg);
+}
+
+.category-section {
+  scroll-margin-top: 80px;
+}
+
+/* Neutral Post-Upload Creator Program Card (below category list) */
+.creator-program-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: var(--radius-lg);
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  color: var(--text);
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.creator-program-card:hover,
+.creator-program-card:focus-visible {
+  border-color: #9ca3af;
+  background: #eef0f3;
+  box-shadow: var(--shadow-sm);
+  outline: none;
+}
+
+.creator-program-left {
+  min-width: 0;
+  flex: 1;
+}
+
+.creator-program-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.creator-program-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.creator-program-card h2 {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.creator-program-body {
+  margin: 6px 0 0;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.creator-program-cta {
   font-size: 13.5px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--text);
+  white-space: nowrap;
+  align-self: flex-start;
 }
 
 .section-heading-sm {
@@ -1209,6 +1297,33 @@ button {
   color: var(--accent-dark);
   font-size: 12.5px;
   font-weight: 700;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.checklist-progress.is-done {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.checklist-bar-track {
+  width: 100%;
+  height: 7px;
+  margin: 10px 0 12px;
+  border-radius: var(--radius-pill);
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.checklist-bar-fill {
+  width: 0%;
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  transition: width 0.24s ease, background-color 0.24s ease;
+}
+
+.checklist-bar-fill.is-done {
+  background: #16a34a;
 }
 
 .checklist-reset {
@@ -1317,6 +1432,98 @@ button {
 .checklist-item.is-checked .checklist-text {
   color: var(--text-muted);
   text-decoration: line-through;
+}
+
+.checklist-group.is-optional-group {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--border);
+}
+
+.checklist-item.is-optional label {
+  background: #fafafa;
+  border-style: dashed;
+}
+
+.checklist-item.is-optional .checklist-text {
+  color: var(--text-muted);
+}
+
+/* Ready-to-upload reveal card below checklist */
+.ready-upload-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  margin-top: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius-lg);
+  background: #ecfdf5;
+  border: 1.5px solid #86efac;
+  color: #14532d;
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.26s ease, transform 0.26s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.ready-upload-card[hidden] {
+  display: none;
+}
+
+.ready-upload-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ready-upload-card:hover,
+.ready-upload-card:focus-visible {
+  background: #dcfce7;
+  border-color: #4ade80;
+  outline: none;
+}
+
+.ready-upload-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.ready-upload-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.ready-upload-copy {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #14532d;
+}
+
+.ready-upload-cta {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 13px;
+  border-radius: var(--radius-pill);
+  background: #ffffff;
+  border: 1px solid #86efac;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -1585,6 +1792,31 @@ button {
 
   .category-grid .category-card:last-child:nth-child(odd) {
     grid-column: 1 / -1;
+  }
+
+  .step-flow {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .step-arrow {
+    transform: none;
+  }
+
+  .creator-program-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .creator-program-cta {
+    align-self: center;
+  }
+
+  .ready-upload-card {
+    flex-direction: row;
+    align-items: center;
   }
 
   .guide-card {

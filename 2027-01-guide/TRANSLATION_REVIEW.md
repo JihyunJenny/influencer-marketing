@@ -4,20 +4,24 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 
 > **Open placeholders:** None — all placeholders have been filled.
 
-## 1. Site Metadata & Landing Page (8 strings)
+## 1. Site Metadata & Landing Page (12 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
 | 1 | `siteName` | YAMI 인플루언서 촬영 가이드 | YAMI Influencer Filming Guide |
 | 2 | `campaignBadge` | 2027.01 캠페인 가이드 | 2027.01 Campaign Guide |
-| 3 | `landingTitle` | YAMI 크리에이터 촬영 가이드 | YAMI Creator Filming Guide |
-| 4 | `landingSubtitle` | 촬영 전에 배정받은 카테고리를 선택해 필수 가이드와 레퍼런스 영상을 확인해 주세요. | Select your assigned category before filming to review the required guidelines and reference videos. |
-| 5 | `landingCategoriesHeading` | 카테고리 선택 | Select a category |
-| 6 | `landingCampaignHeading` | 프로모션 캠페인 | Promotional Campaigns |
-| 7 | `landingTip` | 모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다. **카테고리 가이드**에는 해당 카테고리별 추가 요청 사항과 필수 레퍼런스가 담겨 있으며, **공통 가이드**에는 카테고리와 관계없이 모든 콘텐츠에 들어가야 하는 필수 요소를 안내하고 있습니다. | Every category page has two parts: **Part 1 (Category guide)** and **Part 2 (Common guide)**. The **Category guide** covers category-specific requests and required references, while the **Common guide** outlines the must-have elements for every video regardless of category. |
-| 8 | `footer` | 문의: jenny.seo@yamibuy.com | Contact: jenny.seo@yamibuy.com |
+| 3 | `landingTitle` | 2027.01 촬영 캠페인 | 2027.01 Filming Campaign |
+| 4 | `landingSubtitle` | 아래 순서대로 진행해 주세요. | Please follow the steps below in order. |
+| 5 | `step1Title` | STEP 1 영상 촬영·업로드 | STEP 1 Film & Upload Your Video |
+| 6 | `step1Subtitle` | 아래에서 배정받은 카테고리 선택 | Choose your assigned category below |
+| 7 | `step2Title` | STEP 2 내 링크로 추가 수익 | STEP 2 Earn Extra With Your Link |
+| 8 | `step2Subtitle` | 영상 업로드 후 확인 | Check after uploading your video |
+| 9 | `landingCategoriesHeading` | 카테고리 선택 | Select a category |
+| 10 | `landingCampaignHeading` | 프로모션 캠페인 | Promotional Campaigns |
+| 11 | `landingTip` | 모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다. **카테고리 가이드**에는 해당 카테고리별 추가 요청 사항과 필수 레퍼런스가 담겨 있으며, **공통 가이드**에는 카테고리와 관계없이 모든 콘텐츠에 들어가야 하는 필수 요소를 안내하고 있습니다. | Every category page has two parts: **Part 1 (Category guide)** and **Part 2 (Common guide)**. The **Category guide** covers category-specific requests and required references, while the **Common guide** outlines the must-have elements for every video regardless of category. |
+| 12 | `footer` | 문의: jenny.seo@yamibuy.com | Contact: jenny.seo@yamibuy.com |
 
-## 2. UI Labels & Controls (34 strings)
+## 2. UI Labels & Controls (43 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -25,36 +29,45 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 2 | `part1Tab` | Part 1 · 카테고리 | Part 1 · Category |
 | 3 | `part1CampaignTab` | Part 1 · 캠페인 | Part 1 · Campaign |
 | 4 | `campaignCardBadge` | 캠페인 | Campaign |
-| 5 | `badgeNew` | NEW | NEW |
-| 6 | `affiliateCardCta` | 가입 안내 보기 | View sign-up guide |
-| 7 | `checklistCampaignGroup` | Part 1 · 프로모션 캠페인 핵심 포인트 | Part 1 · Promotional campaign key points |
-| 8 | `part2Tab` | Part 2 · 공통 가이드 | Part 2 · Common guide |
-| 9 | `part1Label` | PART 1 | PART 1 |
-| 10 | `part1TitlePrefix` | 카테고리 가이드 | Category guide |
-| 11 | `part2Label` | PART 2 | PART 2 |
-| 12 | `part2Title` | 공통 가이드 | Common guide |
-| 13 | `jumpMenuButton` | 섹션 이동 | Jump to |
-| 14 | `jumpMenuTitle` | 바로 이동하기 | Jump to section |
-| 15 | `referenceVideo` | 레퍼런스 영상 | Reference video |
-| 16 | `videoClipLabel` | 레퍼런스 | Reference |
-| 17 | `keyPoint` | 핵심 포인트 | Key point |
-| 18 | `comingSoonBadge` | 준비 중 | Coming soon |
-| 19 | `availableBadge` | 가이드 보기 | View guide |
-| 20 | `comingSoonCardTitle` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
-| 21 | `comingSoonCardBody` | 이 카테고리의 세부 가이드는 곧 업데이트될 예정입니다. 아래 **Part 2 공통 가이드**는 모든 카테고리에 동일하게 적용되니 먼저 확인해 주세요. | Detailed guidelines for this category are coming soon. Please review the **Part 2 Common guide** below first—it applies to every category. |
-| 22 | `goToPart2Cta` | Part 2 공통 가이드 보기 | Go to Part 2 Common guide |
-| 23 | `checklistTitle` | 업로드 전 체크리스트 | Pre-upload checklist |
-| 24 | `checklistSubtitle` | 촬영과 편집을 마친 뒤 업로드 전에 빠진 항목이 없는지 체크해 주세요. | Before uploading, check off every item to make sure nothing is missing. |
-| 25 | `checklistPart1Group` | Part 1 · 카테고리 핵심 포인트 | Part 1 · Category key points |
-| 26 | `checklistPart2Group` | Part 2 · 공통 가이드 핵심 포인트 | Part 2 · Common guide key points |
-| 27 | `checklistProgressSuffix` | 완료 | checked |
-| 28 | `checklistReset` | 초기화 | Reset |
-| 29 | `badgeRequired` | [필수] | [Required] |
-| 30 | `badgeOptional` | [선택] | [Optional] |
-| 31 | `badgePromo` | [프로모션] | [Promo] |
-| 32 | `langToggleAria` | 언어 전환 (한국어 / 영어) | Switch language (Korean / English) |
-| 33 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
-| 34 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
+| 5 | `badgeRequiredPill` | 필수 | Required |
+| 6 | `badgeOptionalPill` | 선택 | Optional |
+| 7 | `affiliateCardTitle` | 크리에이터 프로그램 | Creator Program |
+| 8 | `affiliateCardBody` | 영상 업로드 후, 내 링크로 판매될 때마다 최대 10% 커미션 · 📅 가입 마감 1월 31일 | After you upload, earn up to 10% commission whenever someone buys through your link · 📅 Sign-up deadline: Jan 31 |
+| 9 | `affiliateCardCta` | 가입 안내 보기 | See how to join |
+| 10 | `checklistCampaignGroup` | Part 1 · 프로모션 캠페인 핵심 포인트 | Part 1 · Promotional campaign key points |
+| 11 | `part2Tab` | Part 2 · 공통 가이드 | Part 2 · Common guide |
+| 12 | `part1Label` | PART 1 | PART 1 |
+| 13 | `part1TitlePrefix` | 카테고리 가이드 | Category guide |
+| 14 | `part2Label` | PART 2 | PART 2 |
+| 15 | `part2Title` | 공통 가이드 | Common guide |
+| 16 | `jumpMenuButton` | 섹션 이동 | Jump to |
+| 17 | `jumpMenuTitle` | 바로 이동하기 | Jump to section |
+| 18 | `referenceVideo` | 레퍼런스 영상 | Reference video |
+| 19 | `videoClipLabel` | 레퍼런스 | Reference |
+| 20 | `keyPoint` | 핵심 포인트 | Key point |
+| 21 | `comingSoonBadge` | 준비 중 | Coming soon |
+| 22 | `availableBadge` | 가이드 보기 | View guide |
+| 23 | `comingSoonCardTitle` | 카테고리 가이드 준비 중입니다 | Category guide coming soon |
+| 24 | `comingSoonCardBody` | 이 카테고리의 세부 가이드는 곧 업데이트될 예정입니다. 아래 **Part 2 공통 가이드**는 모든 카테고리에 동일하게 적용되니 먼저 확인해 주세요. | Detailed guidelines for this category are coming soon. Please review the **Part 2 Common guide** below first—it applies to every category. |
+| 25 | `goToPart2Cta` | Part 2 공통 가이드 보기 | Go to Part 2 Common guide |
+| 26 | `checklistTitle` | 업로드 전 체크리스트 | Pre-upload checklist |
+| 27 | `checklistSubtitle` | 촬영과 편집을 마친 뒤 업로드 전에 빠진 항목이 없는지 체크해 주세요. | Before uploading, check off every item to make sure nothing is missing. |
+| 28 | `checklistPart1Group` | Part 1 · 카테고리 핵심 포인트 | Part 1 · Category key points |
+| 29 | `checklistPart2Group` | Part 2 · 공통 가이드 핵심 포인트 (필수) | Part 2 · Common guide key points (Required) |
+| 30 | `checklistOptionalGroup` | 선택 항목 (업로드 후 추가 수익) | Optional items (Extra income after upload) |
+| 31 | `checklistRequiredLabel` | 필수 | Required |
+| 32 | `checklistDoneLabel` | 완료 | Done |
+| 33 | `checklistProgressSuffix` | 완료 | checked |
+| 34 | `checklistReadyTitle` | 업로드 준비 완료! | Ready to upload! |
+| 35 | `checklistReadyBody` | 이제 내 링크로 추가 수익도 받아보세요. | Now earn extra with your own link. |
+| 36 | `checklistReadyCta` | ⑥ 스토리 링크 공유 보기 | See ⑥ Share your link in your Story |
+| 37 | `checklistReset` | 초기화 | Reset |
+| 38 | `badgeRequired` | [필수] | [Required] |
+| 39 | `badgeOptional` | [선택] | [Optional] |
+| 40 | `badgePromo` | [프로모션] | [Promo] |
+| 41 | `langToggleAria` | 언어 전환 (한국어 / 영어) | Switch language (Korean / English) |
+| 42 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
+| 43 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
 ## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (243 strings)
 
@@ -468,11 +481,11 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 136 | `keyPoint` | 팔로워 5,000명 이상이면 Influencer Program 신청 → 승인 후 Tipalti 정보 등록 → Creator Portal에서 링크 생성 → 영상·프로필·DM에 링크 공유. 셀프 구매 금지, 협찬 표기 필수! | If you have 5,000+ followers, apply for the Influencer Program → complete Tipalti setup after approval → generate links in the Creator Portal → share in your videos, bio, and DMs. No self-purchases, and sponsorship disclosure is required! |
 | 137 | `text` | 영상에는 $10 쿠폰 코드를, 스토리·프로필 링크에는 내 크리에이터 링크를 넣었나요? | Did you put the $10 coupon code in the video and your creator link in Stories and your link in bio? |
 
-## 6. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (48 strings)
+## 6. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (53 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
-| 1 | `intro` | 이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *"이 제품은 YAMI에서 사야겠다"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤는 선택입니다. **설날, 블랙프라이데이 등 프로모션 캠페인에 배정되셨다면 [프로모션 캠페인 가이드](campaign.html)도 꼭 확인해 주세요.** | The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *"I need to buy this on YAMI."* Below, ①–④ are required and ⑤ is optional. **If you're assigned to a promotional campaign like Lunar New Year (Seollal) or Black Friday, be sure to check the [Promotional Campaigns Guide](campaign.html) as well.** |
+| 1 | `intro` | 이 캠페인의 주인공은 **YAMI 플랫폼**입니다. 제품을 매력적으로 보여주면서도, 시청자가 *"이 제품은 YAMI에서 사야겠다"*고 느끼게 만드는 것이 목표예요. 아래 ①~④는 필수, ⑤·⑥은 선택입니다. **설날, 블랙프라이데이 등 프로모션 캠페인에 배정되셨다면 [프로모션 캠페인 가이드](campaign.html)도 꼭 확인해 주세요.** | The star of this campaign is the **YAMI platform**. While showcasing the product attractively, the goal is to make viewers feel, *"I need to buy this on YAMI."* Below, ①–④ are required, and ⑤ & ⑥ are optional. **If you're assigned to a promotional campaign like Lunar New Year (Seollal) or Black Friday, be sure to check the [Promotional Campaigns Guide](campaign.html) as well.** |
 | 2 | `title` | 🗣️ 기본 원칙: 한국어 콘텐츠 | 🗣️ Ground rule: Korean-language content |
 | 3 | `item` | 모든 영상은 **한국어로 말하는 콘텐츠**여야 합니다. (멘트, 내레이션 모두 한국어) **자막은 영어 가능합니다!** | Every video must be **Korean**-speaking content (all talking and narration in **Korean**). **English captions are welcome!** |
 | 4 | `title` | ① YAMI 언박싱 | ① YAMI Unboxing |
@@ -514,10 +527,15 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 40 | `item` | 참여(Engagement)를 높이고 싶다면, **댓글을 남기면 구매 링크를 DM으로 보내주는** 방식(Comment-to-DM 자동화)을 활용해 보세요. | If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link. |
 | 41 | `item` | 이때 DM으로 **내 크리에이터 링크**를 보내면, 그 링크로 **쿠폰 없이** 구매한 주문에서 **커미션**을 받을 수 있어요. (예: Beauty & Personal Care 신규 고객 10%, 기존 고객 4% / **$10 쿠폰을 사용한 주문은 커미션 제외**) | If you send **your creator link** in that DM, you'll earn a **commission** on orders placed through that link **without a coupon**. (For example, Beauty & Personal Care: 10% for new customers, 4% for returning customers / **orders using the $10 coupon are excluded from commission**.) |
 | 42 | `item` | 가입 방법, 커미션율, 지급 방식은 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)**에서 확인해 주세요. | Check out the 👉 **[Creator Program Sign-Up Guide](affiliate.html)** for how to join, commission rates, and payout details. |
-| 43 | `text` | 영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만) | Is all speaking in the video in Korean? (English only as EN captions) |
-| 44 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
-| 45 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
-| 46 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
-| 47 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
-| 48 | `text` | [선택] 댓글 이벤트를 진행하는 경우 Comment-to-DM 및 제휴 링크 설정을 확인했나요? | [Optional] If running a comment event, did you verify your Comment-to-DM setup and affiliate link? |
+| 43 | `title` | ⑥ 스토리에 내 링크 공유하기 | ⑥ Share Your Link in Your Story |
+| 44 | `item` | 영상을 업로드한 뒤 **스토리에 공유하면서 링크 스티커로 내 크리에이터 링크**를 걸어주세요. **프로필 바이오링크(Link in bio)**에 걸어두는 것도 좋아요. | After uploading your video, **share it to your Story and add your creator link with a Story link sticker**. Putting it in your **link in bio** is a great idea too. |
+| 45 | `item` | **쿠폰 없이 내 링크로 구매한 주문**에서 크리에이터는 커미션을 받을 수 있어요. (영상 속 **$10 쿠폰 안내는 그대로 유지**해 주세요.) | You earn commission on **orders placed through your link without a coupon**. (Please **keep featuring the $10 coupon code in your video as usual**.) |
+| 46 | `item` | 가입은 선택이며, 원하시는 분은 **1월 31일까지** 가입을 완료해 주세요. 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)** | Joining is optional—if you'd like to participate, please complete your sign-up **by January 31**. 👉 **[Creator Program Sign-Up Guide](affiliate.html)** |
+| 47 | `text` | 영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만) | Is all speaking in the video in Korean? (English only as EN captions) |
+| 48 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
+| 49 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
+| 50 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
+| 51 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
+| 52 | `text` | [선택] 댓글 이벤트를 한다면, DM으로 보낼 내 링크를 설정했나요? | [Optional] If you're running a comment event, did you set up your link for the DMs? |
+| 53 | `text` | [선택] 크리에이터 프로그램에 가입했다면, 스토리에 내 링크를 공유했나요? | [Optional] If you joined the Creator Program, did you share your link in your Story? |
 

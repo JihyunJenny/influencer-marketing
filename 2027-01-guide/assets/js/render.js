@@ -243,39 +243,62 @@
     var main = el("main", "container");
 
     var hero = el("section", "landing-hero");
-    hero.appendChild(el("span", "campaign-pill", escapeHtml(t(data.meta.campaignBadge))));
     hero.appendChild(el("h1", "", escapeHtml(t(data.meta.landingTitle))));
     hero.appendChild(el("p", "", escapeHtml(t(data.meta.landingSubtitle))));
+
+    /* 2-Step Flow (STEP 1 Required -> STEP 2 Optional) */
+    var stepFlow = el("div", "step-flow");
+
+    var step1 = el("button", "step-card is-step1");
+    step1.type = "button";
+    var s1Top = el("div", "step-card-top");
+    s1Top.appendChild(el("span", "step-badge is-required", escapeHtml(t(data.ui.badgeRequiredPill))));
+    step1.appendChild(s1Top);
+    step1.appendChild(el("div", "step-card-title", escapeHtml(t(data.meta.step1Title))));
+    step1.appendChild(el("div", "step-card-sub", escapeHtml(t(data.meta.step1Subtitle))));
+    step1.addEventListener("click", function () {
+      scrollToId("category-list");
+    });
+
+    var stepArrow = el("div", "step-arrow", "&rarr;");
+    stepArrow.setAttribute("aria-hidden", "true");
+
+    var step2 = el("a", "step-card is-step2");
+    step2.href = buildPageHref(data.affiliate ? data.affiliate.href : "affiliate.html");
+    var s2Top = el("div", "step-card-top");
+    s2Top.appendChild(el("span", "step-badge is-optional", escapeHtml(t(data.ui.badgeOptionalPill))));
+    step2.appendChild(s2Top);
+    step2.appendChild(el("div", "step-card-title", escapeHtml(t(data.meta.step2Title))));
+    step2.appendChild(el("div", "step-card-sub", escapeHtml(t(data.meta.step2Subtitle))));
+
+    stepFlow.appendChild(step1);
+    stepFlow.appendChild(stepArrow);
+    stepFlow.appendChild(step2);
+    hero.appendChild(stepFlow);
+
     hero.appendChild(el("div", "landing-tip", formatInline(data.meta.landingTip)));
     main.appendChild(hero);
 
-    /* Creator Program Banner Card (above category cards) */
-    if (data.affiliate) {
-      var affCard = el("a", "affiliate-banner-card");
-      affCard.href = buildPageHref(data.affiliate.href);
-
-      var aTop = el("div", "affiliate-banner-top");
-      var aText = el("div", "");
-      aText.appendChild(el("h2", "", escapeHtml(t(data.affiliate.cardTitle))));
-      aText.appendChild(el("p", "", escapeHtml(t(data.affiliate.cardSubtitle))));
-      aTop.appendChild(aText);
-      aTop.appendChild(el("span", "badge-new", escapeHtml(t(data.ui.badgeNew))));
-      affCard.appendChild(aTop);
-
-      var aFoot = el("div", "affiliate-banner-foot");
-      aFoot.appendChild(el("span", "", escapeHtml(t(data.ui.affiliateCardCta))));
-      aFoot.appendChild(el("span", "", "&rarr;"));
-      affCard.appendChild(aFoot);
-
-      main.appendChild(affCard);
-    }
-
-    main.appendChild(el("h2", "section-heading-sm", escapeHtml(t(data.meta.landingCategoriesHeading))));
+    /* Category List (6 cards in balanced 2-col desktop / 1-col mobile grid) */
+    var catSection = el("section", "category-section");
+    catSection.id = "category-list";
+    catSection.appendChild(
+      el("h2", "section-heading-sm", escapeHtml(t(data.meta.landingCategoriesHeading)))
+    );
 
     var grid = el("div", "category-grid");
-    data.categories.forEach(function (cat) {
+    var allCards = data.categories.slice();
+    if (data.campaign) {
+      allCards.push(data.campaign);
+    }
+
+    allCards.forEach(function (cat) {
       var isReady = cat.status === "ready";
-      var card = el("a", "category-card" + (isReady ? "" : " is-coming-soon"));
+      var isCamp = !!cat.isCampaign;
+      var card = el(
+        "a",
+        "category-card" + (isReady ? "" : " is-coming-soon") + (isCamp ? " is-campaign-card" : "")
+      );
       card.href = buildPageHref(cat.href);
 
       var top = el("div", "category-card-top");
@@ -284,12 +307,11 @@
       textWrap.appendChild(el("p", "", escapeHtml(t(cat.summary))));
       top.appendChild(textWrap);
 
-      var badge = el(
-        "span",
-        "status-badge " + (isReady ? "is-ready" : "is-soon"),
-        escapeHtml(t(isReady ? data.ui.availableBadge : data.ui.comingSoonBadge))
-      );
-      top.appendChild(badge);
+      var badgeClass = isCamp ? "is-campaign" : (isReady ? "is-ready" : "is-soon");
+      var badgePair = isCamp
+        ? data.ui.campaignCardBadge
+        : (isReady ? data.ui.availableBadge : data.ui.comingSoonBadge);
+      top.appendChild(el("span", "status-badge " + badgeClass, escapeHtml(t(badgePair))));
       card.appendChild(top);
 
       var foot = el("div", "category-card-foot");
@@ -299,35 +321,33 @@
 
       grid.appendChild(card);
     });
-    main.appendChild(grid);
+    catSection.appendChild(grid);
+    main.appendChild(catSection);
 
-    /* 5th Card: Promotional Campaigns — visually set apart below the 4 categories */
-    if (data.campaign) {
-      var campDivider = el("div", "campaign-section-divider");
-      campDivider.appendChild(
-        el("h2", "section-heading-sm", escapeHtml(t(data.meta.landingCampaignHeading)))
+    /* Neutral Post-Upload Creator Program Card (below category list) */
+    if (data.affiliate) {
+      var cpCard = el("a", "creator-program-card");
+      cpCard.href = buildPageHref(data.affiliate.href);
+
+      var cpLeft = el("div", "creator-program-left");
+      var cpTitleRow = el("div", "creator-program-title-row");
+      cpTitleRow.appendChild(el("span", "creator-program-icon", "&#128279;"));
+      cpTitleRow.appendChild(el("h2", "", escapeHtml(t(data.ui.affiliateCardTitle))));
+      cpTitleRow.appendChild(
+        el("span", "step-badge is-optional", escapeHtml(t(data.ui.badgeOptionalPill)))
       );
-      main.appendChild(campDivider);
+      cpLeft.appendChild(cpTitleRow);
+      cpLeft.appendChild(el("p", "creator-program-body", escapeHtml(t(data.ui.affiliateCardBody))));
 
-      var campCard = el("a", "category-card campaign-feature-card");
-      campCard.href = buildPageHref(data.campaign.href);
-
-      var cTop = el("div", "category-card-top");
-      var cText = el("div", "");
-      cText.appendChild(el("h2", "", escapeHtml(t(data.campaign.title))));
-      cText.appendChild(el("p", "", escapeHtml(t(data.campaign.summary))));
-      cTop.appendChild(cText);
-      cTop.appendChild(
-        el("span", "status-badge is-campaign", escapeHtml(t(data.ui.campaignCardBadge)))
+      var cpRight = el(
+        "div",
+        "creator-program-cta",
+        escapeHtml(t(data.ui.affiliateCardCta)) + " &rarr;"
       );
-      campCard.appendChild(cTop);
 
-      var cFoot = el("div", "category-card-foot");
-      cFoot.appendChild(el("span", "", escapeHtml(t(data.ui.availableBadge))));
-      cFoot.appendChild(el("span", "", "&rarr;"));
-      campCard.appendChild(cFoot);
-
-      main.appendChild(campCard);
+      cpCard.appendChild(cpLeft);
+      cpCard.appendChild(cpRight);
+      main.appendChild(cpCard);
     }
 
     frag.appendChild(main);
@@ -635,13 +655,14 @@
 
     var card = el("div", "checklist-card");
 
-    var allItems = (category.checklist || []).concat(data.common.checklist || []);
-    var total = allItems.length;
+    var requiredItems = (category.checklist || []).concat(data.common.checklist || []);
+    var optionalItems = data.common.optionalChecklist || [];
+    var totalReq = requiredItems.length;
 
-    function countChecked() {
+    function countRequiredChecked() {
       var n = 0;
-      for (var i = 0; i < allItems.length; i++) {
-        if (state.checks[allItems[i].id]) n++;
+      for (var i = 0; i < requiredItems.length; i++) {
+        if (state.checks[requiredItems[i].id]) n++;
       }
       return n;
     }
@@ -651,11 +672,6 @@
 
     var controls = el("div", "checklist-controls");
     var progressBadge = el("span", "checklist-progress");
-    function updateProgress() {
-      progressBadge.textContent =
-        countChecked() + " / " + total + " " + t(data.ui.checklistProgressSuffix);
-    }
-    updateProgress();
     controls.appendChild(progressBadge);
 
     var resetBtn = el("button", "checklist-reset", escapeHtml(t(data.ui.checklistReset)));
@@ -669,17 +685,89 @@
     head.appendChild(controls);
     card.appendChild(head);
 
+    /* Required-only progress bar */
+    var barTrack = el("div", "checklist-bar-track");
+    barTrack.setAttribute("role", "progressbar");
+    barTrack.setAttribute("aria-valuemin", "0");
+    barTrack.setAttribute("aria-valuemax", String(totalReq));
+    var barFill = el("div", "checklist-bar-fill");
+    barTrack.appendChild(barFill);
+    card.appendChild(barTrack);
+
     card.appendChild(el("p", "checklist-sub", escapeHtml(t(data.ui.checklistSubtitle))));
 
-    function renderGroup(groupTitlePair, items) {
+    /* Ready-to-upload card (shown below checklist when ALL required items are checked) */
+    var readyCard = el("button", "ready-upload-card");
+    readyCard.type = "button";
+    readyCard.hidden = true;
+
+    var readyLeft = el("div", "ready-upload-left");
+    readyLeft.appendChild(el("span", "ready-upload-icon", "&#10003;"));
+    var readyCopy = el(
+      "div",
+      "ready-upload-copy",
+      "<strong>" +
+        escapeHtml(t(data.ui.checklistReadyTitle)) +
+        "</strong> " +
+        escapeHtml(t(data.ui.checklistReadyBody))
+    );
+    readyLeft.appendChild(readyCopy);
+
+    var readyCta = el(
+      "span",
+      "ready-upload-cta",
+      escapeHtml(t(data.ui.checklistReadyCta)) + " &rarr;"
+    );
+
+    readyCard.appendChild(readyLeft);
+    readyCard.appendChild(readyCta);
+    readyCard.addEventListener("click", function () {
+      setActivePart("part-2");
+      scrollToId("common-6");
+    });
+
+    function updateProgress() {
+      var done = countRequiredChecked();
+      var pct = totalReq > 0 ? Math.round((done / totalReq) * 100) : 0;
+      var allDone = totalReq > 0 && done === totalReq;
+
+      barFill.style.width = pct + "%";
+      barFill.classList.toggle("is-done", allDone);
+      barTrack.setAttribute("aria-valuenow", String(done));
+
+      progressBadge.classList.toggle("is-done", allDone);
+      if (allDone) {
+        progressBadge.textContent =
+          "✓ " + t(data.ui.checklistDoneLabel) + " (" + done + " / " + totalReq + ")";
+      } else {
+        progressBadge.textContent =
+          t(data.ui.checklistRequiredLabel) + " " + done + " / " + totalReq;
+      }
+
+      if (allDone) {
+        readyCard.hidden = false;
+        window.requestAnimationFrame(function () {
+          readyCard.classList.add("is-visible");
+        });
+      } else {
+        readyCard.classList.remove("is-visible");
+        readyCard.hidden = true;
+      }
+    }
+
+    function renderGroup(groupTitlePair, items, isOptionalGroup) {
       if (!items || items.length === 0) return;
-      var grp = el("div", "checklist-group");
+      var grp = el("div", "checklist-group" + (isOptionalGroup ? " is-optional-group" : ""));
       grp.appendChild(el("h3", "checklist-group-title", escapeHtml(t(groupTitlePair))));
       var ul = el("ul", "checklist-items");
 
       items.forEach(function (item) {
         var checked = !!state.checks[item.id];
-        var li = el("li", "checklist-item" + (checked ? " is-checked" : ""));
+        var liClass =
+          "checklist-item" +
+          (checked ? " is-checked" : "") +
+          (isOptionalGroup ? " is-optional" : "");
+        var li = el("li", liClass);
         var label = document.createElement("label");
 
         var cb = document.createElement("input");
@@ -706,10 +794,14 @@
     var part1GroupTitle = category.isCampaign
       ? data.ui.checklistCampaignGroup
       : data.ui.checklistPart1Group;
-    renderGroup(part1GroupTitle, category.checklist);
-    renderGroup(data.ui.checklistPart2Group, data.common.checklist);
+    renderGroup(part1GroupTitle, category.checklist, false);
+    renderGroup(data.ui.checklistPart2Group, data.common.checklist, false);
+    renderGroup(data.ui.checklistOptionalGroup, optionalItems, true);
+
+    updateProgress();
 
     sec.appendChild(card);
+    sec.appendChild(readyCard);
     return sec;
   }
 
