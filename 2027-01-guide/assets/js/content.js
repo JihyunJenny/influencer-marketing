@@ -2335,8 +2335,8 @@ window.GUIDE_CONTENT = {
             en: "**At least 1 YAMI strength:** Naturally mention **at least one** of YAMI's strengths—competitive pricing, fast shipping, or our Korean product selection."
           },
           {
-            ko: "**쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**(전달받은 코드 또는 **KOREA**)을 안내해 주세요.",
-            en: "**Mention the coupon code:** Share the **$10 new-customer coupon** (your personal code or **KOREA**) for first orders on the YAMI app."
+            ko: "**쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**을 안내해 주세요. 쿠폰 코드는 **크리에이터마다 다르게 발급**되며, **담당자가 개별로 전달**드려요. 전달받은 **본인 코드**를 사용해 주세요.",
+            en: "**Mention the coupon code:** Tell viewers about the **$10 new-customer coupon** for their first order in the YAMI app. Each creator gets **their own code**, which **we'll send you individually**. Please use **your own code**."
           },
           {
             ko: "**초안 컨펌:** 업로드 전에 초안을 보내 확인을 받아주세요.",
@@ -2387,8 +2387,8 @@ window.GUIDE_CONTENT = {
       {
         id: "seeding-chk-3",
         text: {
-          ko: "$10 쿠폰 코드를 안내했나요?",
-          en: "Did you mention the $10 coupon code?"
+          ko: "담당자에게 전달받은 본인 $10 쿠폰 코드를 안내했나요?",
+          en: "Did you mention your own $10 coupon code (sent to you by us)?"
         }
       },
       {

@@ -534,7 +534,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 23 | `title` | 꼭 지켜주세요 (6가지) | 6 Must-Dos |
 | 24 | `item` | **영상 초반에 YAMI 언급:** 영상 앞부분에서 YAMI를 언급해 주세요. (예: "YAMI에서 주문한 ~") | **Mention YAMI early in the video:** Mention YAMI near the start of your video (e.g., "I ordered this from YAMI..."). |
 | 25 | `item` | **YAMI 장점 1가지 이상:** 가격 경쟁력, 빠른 배송, 한국 제품 셀렉션 중 **1가지 이상** 자연스럽게 이야기해 주세요. | **At least 1 YAMI strength:** Naturally mention **at least one** of YAMI's strengths—competitive pricing, fast shipping, or our Korean product selection. |
-| 26 | `item` | **쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**(전달받은 코드 또는 **KOREA**)을 안내해 주세요. | **Mention the coupon code:** Share the **$10 new-customer coupon** (your personal code or **KOREA**) for first orders on the YAMI app. |
+| 26 | `item` | **쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**을 안내해 주세요. 쿠폰 코드는 **크리에이터마다 다르게 발급**되며, **담당자가 개별로 전달**드려요. 전달받은 **본인 코드**를 사용해 주세요. | **Mention the coupon code:** Tell viewers about the **$10 new-customer coupon** for their first order in the YAMI app. Each creator gets **their own code**, which **we'll send you individually**. Please use **your own code**. |
 | 27 | `item` | **초안 컨펌:** 업로드 전에 초안을 보내 확인을 받아주세요. | **Draft approval:** Send your draft for approval before uploading. |
 | 28 | `item` | **콜라보 태그:** 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그해 주세요. | **Collab tag:** Tag @yamibuy_kr as a Collab (collaborator) when you upload. |
 | 29 | `item` | **7일 후 결과 공유:** 좋아요 · 조회수 · 댓글 · 저장 수를 공유해 주세요. (캡처 가능) | **Share results after 7 days:** Share your likes · views · comments · saves (screenshots are fine). |
@@ -542,7 +542,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 31 | `text` | 💡 레퍼런스 영상은 **[Part 2 · 참고 가이드 (선택)](#part-2)**에서 볼 수 있어요. | 💡 You can view the reference videos in **[Part 2 · Reference Guide (Optional)](#part-2)**. |
 | 32 | `text` | 영상 초반에 YAMI를 언급했나요? | Did you mention YAMI early in the video? |
 | 33 | `text` | YAMI 장점을 1가지 이상 이야기했나요? | Did you mention at least one YAMI strength? |
-| 34 | `text` | $10 쿠폰 코드를 안내했나요? | Did you mention the $10 coupon code? |
+| 34 | `text` | 담당자에게 전달받은 본인 $10 쿠폰 코드를 안내했나요? | Did you mention your own $10 coupon code (sent to you by us)? |
 | 35 | `text` | Yami 배송 상품으로 주문했나요? | Did you order items Fulfilled by Yami? |
 | 36 | `text` | 초안을 보내 확인을 받았나요? | Did you send your draft and get it approved? |
 | 37 | `text` | @yamibuy_kr를 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag @yamibuy_kr as a Collab? |
