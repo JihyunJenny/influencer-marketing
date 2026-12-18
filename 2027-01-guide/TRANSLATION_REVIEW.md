@@ -70,7 +70,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 43 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
 | 44 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
-## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (243 strings)
+## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (264 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -264,59 +264,80 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 188 | `item` | **10% 쿠폰(WELCOME26)**은 **첫 번째 구매를 완료한 뒤 다시 돌아온 재구매 고객**을 위해 설계된 2번째 혜택이에요. 고객이 다시 돌아올 수 있도록, **첫 구매 이후 두 번째 구매 시** 2번째 섹션의 앱 전용 혜택 선정 상품(뷰티, 주방가전, 홈 & 리빙 등)에서 이 혜택을 받을 수 있다는 점을 알려주세요. 해당 쿠폰 역시 **앱에서만 사용 가능**합니다. *(※ 레퍼런스 영상에서는 '기존 고객 혜택'으로 소개하고 있지만, 본래 목적은 첫 구매를 마치고 다시 YAMI를 찾는 재방문 고객을 위한 혜택이므로 이에 맞게 홍보해 주세요.)* | The **10% WELCOME26 coupon** is a second-order perk designed specifically for **returning customers who come back after completing their first purchase**. To encourage repeat visits, let viewers know they can use it on their **second purchase after their first order** across the curated Section 2 app-exclusive products (beauty, kitchen appliances, home & living). This coupon is also **app-only**. *(Note: While the reference videos refer to it as an "existing customer" perk, the real goal is to reward customers returning to YAMI after their first purchase—please promote it that way.)* |
 | 189 | `item` | 앱 전용 쿠폰 유의사항 | App-Only Coupon Note |
 | 190 | `item` | **모든 쿠폰은 YAMI 앱에서만 사용 가능**하다는 점을 꼭 명확하게 안내해 주세요. | Make sure viewers clearly know that **all coupons can only be redeemed through the YAMI app**. |
-| 191 | `keyPoint` | 앱 다운로드 전용 페이지 워크스루 → 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME) & 할인 계산기 → 첫 구매 후 재방문·재구매 고객용 10% WELCOME26(앱 전용) → 제품보다 'YAMI 앱 혜택' 중심 소개. | Walk through the app download page → stackable first-order coupons ($10 KOREA + hidden 10% WELCOME) & discount calculator → 10% WELCOME26 for returning customers on their second purchase (app-only) → spotlight YAMI app benefits over the product itself. |
-| 192 | `text` | [일반 브랜딩] YAMI의 강점(가격 경쟁력, 관세 부담 없음, 정품 보장, 빠른 배송 등)을 잘 보여줄 수 있는 제품을 선택했나요? | [General Branding] Did you choose products that effectively highlight YAMI's strengths (competitive pricing, no tariffs, authentic products, fast shipping, etc.)? |
-| 193 | `text` | [일반 브랜딩] 가격 비교를 활용하는 경우, 미국 내 다른 신뢰할 수 있는 플랫폼보다 YAMI 가격이 더 좋은 제품을 선정했나요? | [General Branding] If using a price-comparison angle, did you pick products with better prices on YAMI than on other reliable U.S. platforms? |
-| 194 | `text` | [일반 브랜딩] Q&A, 대화형, 가격 비교 등 흥미로운 포맷으로 신규 고객의 궁금증을 해소하고 YAMI를 써보고 싶게 만들었나요? | [General Branding] Did you use an engaging format (Q&A, conversational, price comparison, etc.) to answer new shoppers' doubts and inspire them to try YAMI? |
-| 195 | `text` | [앱 브랜딩] 앱 다운로드 랜딩 페이지의 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME), 할인 계산기, 그리고 첫 구매 후 두 번째 구매(재방문 고객)용 10% WELCOME26(모두 앱 전용)을 안내했나요? | [App Branding] Did you walk through the app download landing page's stackable first-purchase coupons ($10 KOREA + hidden 10% WELCOME), discount calculator, and the 10% WELCOME26 coupon for returning customers on their second purchase (all app-only)? |
-| 196 | `text` | [앱 브랜딩] 2번째 섹션 선정 상품들을 보여주고 그중 하나를 구매해 소개하되, 제품 자체보다 YAMI 앱 혜택 소개에 집중했나요? | [App Branding] Did you show the Section 2 curated picks and feature one you purchased while keeping the focus on YAMI app benefits rather than the product itself? |
-| 197 | `title` | 푸드 | Food |
-| 198 | `summary` | 간단하고 맛있는 레시피 · 동원 고추참치 · 저칼로리 | Easy, tasty recipes · Dongwon Spicy Tuna · Low-calorie |
-| 199 | `intro` | 푸드 레퍼런스 영상들의 공통점은 YAMI 식료품으로 만드는 **간단하지만 먹음직스러운 레시피**예요. 복잡한 요리보다는 **누구나 쉽게 따라 할 수 있는 레시피**로, 시청자가 *"나도 이거 사서 만들어 보고 싶다"*고 느끼게 해주세요. | What all great Food reference videos have in common is a **simple yet mouthwatering recipe** made with YAMI groceries. Skip complicated cooking—focus on **easy recipes anyone can follow** so viewers think, *"I want to buy this and make it myself."* |
-| 200 | `videoNote` | 레퍼런스 영상 1–5 | Reference videos 1–5 |
-| 201 | `label` | 레퍼런스 1 · 고추참치 (레시피 중심) | Reference 1 · Dongwon Spicy Tuna (Recipe-Focused) |
-| 202 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on an appetizing recipe and weaves in the YAMI introduction at the end |
-| 203 | `label` | 레퍼런스 2 · 킬로리 (저칼로리 면) | Reference 2 · KILLORIE (Low-Calorie Noodles) |
-| 204 | `caption` | 저칼로리·저당 면 브랜드 킬로리 활용 | Features KILLORIE low-calorie, low-sugar noodles |
-| 205 | `label` | 레퍼런스 3 · 열라면 vs 비빔면 | Reference 3 · Yeul Ramen vs. Paldo Bibim-myeon |
-| 206 | `caption` | 이열치열 vs 이냉치냉 비교·대결 구도로 재미 추가 | Adds fun with a "fighting heat with heat" vs. "fighting cold with cold" face-off |
-| 207 | `label` | 레퍼런스 4 · 물비빔국수 (레시피 중심) | Reference 4 · Mul-Bibim-Guksu (Recipe-Focused) |
-| 208 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on a crave-worthy cold spicy noodle recipe and introduces YAMI at the end |
-| 209 | `label` | 레퍼런스 5 · 고추참치 (저당·저칼로리) | Reference 5 · Dongwon Spicy Tuna (Low-Sugar) |
-| 210 | `caption` | 설탕 대신 저칼로리 알룰로스·저당 양념을 활용한 고추참치 레시피 | Spicy tuna recipe using low-calorie allulose and low-sugar seasonings instead of sugar |
-| 211 | `title` | 1. 추천 제품: 동원 고추참치 ⭐ | 1. Recommended Product: Dongwon Spicy Tuna (고추참치) ⭐ |
-| 212 | `item` | **동원 고추참치**는 현재 YAMI에서 **가장 잘 팔리는 제품 중 하나**예요. 푸드 콘텐츠를 요청받으셨다면 이 제품을 우선 추천드려요. | **Dongwon Spicy Tuna (고추참치)** is currently **one of the top-selling products on YAMI**. If you've been assigned a Food video, we recommend starting with this item first. |
-| 213 | `item` | **동원 일반참치**도 꾸준히 잘 팔리는 베스트셀러예요. | **Dongwon Original Tuna** is also a steady best seller. |
-| 214 | `item` | 예: **고추참치비빔밥**처럼 참치 하나로 뚝딱 만드는 한 끼 레시피 | Example: A quick one-bowl meal like **spicy tuna bibimbap** made effortlessly with a single can of tuna |
-| 215 | `title` | 2. 저칼로리·저당 제품 함께 활용하기 | 2. Pair With Low-Calorie & Low-Sugar Products |
-| 216 | `item` | YAMI의 타깃 시청자는 **체중 관리에 관심이 많아요.** 레시피에 **저칼로리·저당 제품**을 함께 활용해 주세요. | YAMI's target audience cares deeply about **weight management**. Try incorporating **low-calorie and low-sugar products** into your recipe. |
-| 217 | `item` | 예: 고추참치비빔밥을 만들 때 설탕 대신 **저칼로리 알룰로스**와 저칼로리 양념을 사용했어요. | Example: When making spicy tuna bibimbap, the creator used **low-calorie allulose** and low-calorie seasonings instead of sugar. |
-| 218 | `item` | **KILLORIE(킬로리)**: 저칼로리 면 브랜드로, YAMI에서 좋은 성과를 냈어요. (한국 쿠팡 저당 제품 베스트셀러, 짜왕을 만든 개발자가 만든 브랜드) | **KILLORIE**: A low-calorie noodle brand that has performed strongly on YAMI (a low-sugar best seller on Coupang in Korea, created by the developer behind Zhawang). |
-| 219 | `item` | 제품 패키지의 **칼로리·당 정보를 클로즈업**하면 저칼로리 포인트가 한눈에 전달돼요. | Getting a **close-up of the calorie and sugar info on the package** makes the low-calorie benefit immediately clear. |
-| 220 | `title` | 3. 재미 요소 넣기 | 3. Add a Fun Element |
-| 221 | `item` | 단순히 조리 과정만 보여주기보다 **재미있는 포인트**를 넣어주세요. | Go beyond just filming cooking steps—add a **fun twist or angle**. |
-| 222 | `item` | 예: 팔도비빔면 영상에서는 **비빔면 vs 열라면**을 비교하며 **이냉치냉 vs 이열치열** 대결 구도로 재미를 더했어요. | Example: The Paldo Bibim-myeon video compared **Paldo Bibim-myeon (spicy cold noodles) vs. Yeul Ramen (spicy hot ramen)** in a fun **"fighting cold with cold" (이냉치냉) vs. "fighting heat with heat" (이열치열)** face-off. |
-| 223 | `item` | 비교, 대결, 의외의 조합처럼 시청자가 끝까지 보고 싶어지는 장치를 활용해 보세요. | Try comparisons, face-offs, or unexpected combos—anything that makes viewers want to keep watching until the end. |
-| 224 | `title` | 4. 레시피 영상 구성 (예시) | 4. Recipe Video Flow (Example) |
-| 225 | `item` | 순서 | Step |
-| 226 | `item` | 이렇게 보여주세요 | How to show it |
-| 227 | `item` | ① 훅 | ① Hook |
-| 228 | `item` | 먹음직스러운 **완성샷** 또는 재미있는 비교 구도로 시작 | Open with an appetizing **finished-dish shot** or a fun comparison setup |
-| 229 | `item` | ② YAMI 언박싱 | ② YAMI unboxing |
-| 230 | `item` | 구매한 식료품을 YAMI 박스에서 꺼내기 (공통 가이드 ①) | Take the groceries you bought out of the YAMI box (Common guide ①) |
-| 231 | `item` | ③ 재료 소개 | ③ Ingredients |
-| 232 | `item` | 사용할 제품을 클로즈업 (베스트셀러, 저칼로리 포인트) | Close-up of the featured products (best seller, low-calorie callouts) |
-| 233 | `item` | ④ 간단 조리 | ④ Quick cooking |
-| 234 | `item` | 누구나 따라 할 수 있게 짧고 쉽게 | Keep it short and simple enough for anyone to follow |
-| 235 | `item` | ⑤ 먹방·리액션 | ⑤ Taste test & reaction |
-| 236 | `item` | 맛있게 먹는 모습과 솔직한 반응 | Enjoying a bite on camera with a genuine reaction |
-| 237 | `item` | ⑥ 앱 & 쿠폰 | ⑥ App & coupon |
-| 238 | `item` | 제품을 찾는 검색 키워드와 $10 쿠폰 등록 (공통 가이드 ②, ④) | Search keywords to find the products and how to apply the $10 coupon (Common guide ②, ④) |
-| 239 | `keyPoint` | 베스트셀러(동원 고추참치) × 간단한 레시피 × 저칼로리 제품 × 재미 요소. 그리고 'YAMI에서 사야 하는 이유'(가격, 빠른 배송, 한국 식료품 셀렉션)를 꼭 연결해 주세요. | Best seller (Dongwon Spicy Tuna (고추참치)) × simple recipe × low-calorie products × fun twist—and always connect it back to why to buy on YAMI (pricing, fast shipping, Korean grocery product selection). |
-| 240 | `text` | 추천 제품(동원 고추참치 등 베스트셀러)을 활용했나요? | Did you feature a recommended best seller (e.g. Dongwon Spicy Tuna)? |
-| 241 | `text` | 누구나 따라 할 수 있는 간단한 레시피인가요? | Is the recipe simple enough for anyone to follow? |
-| 242 | `text` | 저칼로리·저당 제품을 함께 활용했나요? | Did you include low-calorie or low-sugar products? |
-| 243 | `text` | 비교·대결 같은 재미 요소가 있나요? | Is there a fun element, like a comparison or face-off? |
+| 191 | `title` | 🎟️ 앱 전용 쿠폰, 이렇게 안내해 주세요 | 🎟️ How to Explain App-Only Coupons |
+| 192 | `lead` | 쿠폰은 모두 **YAMI 앱에서만** 사용할 수 있어요. (웹에서는 사용 불가) 시청자가 헷갈리지 않도록 **첫 주문**과 **두 번째 주문** 혜택을 나눠서 안내해 주세요. | All coupons are **app-only**—they can only be used in the **YAMI app** (not on the web). To keep things clear for viewers, break down the **1st order** and **2nd order** benefits separately. |
+| 193 | `item` |  |  |
+| 194 | `item` | 1차 주문 (신규 고객) | 1st Order (New Customer) |
+| 195 | `item` | 2차 주문 (재구매 고객) | 2nd Order (Repeat Purchase) |
+| 196 | `item` | 사용 가능 | Availability |
+| 197 | `item` | YAMI 앱 전용 | YAMI app-only |
+| 198 | `item` | YAMI 앱 전용 | YAMI app-only |
+| 199 | `item` | 쿠폰 | Coupon |
+| 200 | `item` | **$10 신규 고객 쿠폰** (내 쿠폰 코드 또는 **KOREA**) **+ WELCOME 10%**, **중복 사용 가능** | **$10 new-customer coupon** (your coupon code or **KOREA**) **+ WELCOME 10%**, **can be stacked / used together** |
+| 201 | `item` | **WELCOME26** 10% 할인 | **WELCOME26** 10% off |
+| 202 | `item` | 적용 상품 | Eligible items |
+| 203 | `item` | 첫 구매 | First purchase |
+| 204 | `item` | **앱 전용 혜택 상품** (카테고리별로 선정된 상품) | **App-exclusive deal items** (selected items by category) |
+| 205 | `item` | 확인 방법 | How to check |
+| 206 | `item` | 결제 단계에서 두 쿠폰이 모두 적용됐는지 확인 | Confirm both coupons are applied at checkout |
+| 207 | `item` | 앱 랜딩 페이지에서 앱 전용 혜택 상품 확인 | Check the app-exclusive deal items on the app landing page |
+| 208 | `item` | 영상에서는 **1차 주문 혜택**을 중심으로, 쿠폰 코드를 입력하는 **앱 화면**을 보여주세요. ($10 쿠폰 + WELCOME 10% 중복 적용 장면) | In your video, focus on the **1st order benefit** and show the **app screen** where you enter the coupon codes (showing the $10 coupon + WELCOME 10% stacked together). |
+| 209 | `item` | 여유가 있다면 **2차 주문 혜택(WELCOME26)**도 한 줄로 덧붙여 주세요. 재구매까지 이어지게 하는 데 도움이 돼요. | If you have time, add a quick mention of the **2nd order benefit (WELCOME26)** too—it helps encourage repeat purchases. |
+| 210 | `item` | 💬 **멘트 예시:** "YAMI 앱에서 첫 주문하면 **$10 쿠폰에 WELCOME 10%까지 중복 할인**! 두 번째 주문도 앱에서 **WELCOME26**으로 10% 할인받을 수 있어요." | 💬 **Sample script:** "Get **$10 off plus 10% off with WELCOME—stacked together**—on your first order in the YAMI app! And on your second order, you can also get 10% off in the app with **WELCOME26**." |
+| 211 | `item` | ⚠️ 쿠폰을 사용한 주문은 크리에이터 프로그램 커미션 대상이 아니에요. (자세한 내용은 [크리에이터 프로그램 가입 안내](affiliate.html)) | ⚠️ Orders using a coupon are not eligible for Creator Program commissions. (See the [Creator Program Sign-Up Guide](affiliate.html) for details.) |
+| 212 | `keyPoint` | 앱 다운로드 전용 페이지 워크스루 → 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME) & 할인 계산기 → 첫 구매 후 재방문·재구매 고객용 10% WELCOME26(앱 전용) → 제품보다 'YAMI 앱 혜택' 중심 소개. | Walk through the app download page → stackable first-order coupons ($10 KOREA + hidden 10% WELCOME) & discount calculator → 10% WELCOME26 for returning customers on their second purchase (app-only) → spotlight YAMI app benefits over the product itself. |
+| 213 | `text` | [일반 브랜딩] YAMI의 강점(가격 경쟁력, 관세 부담 없음, 정품 보장, 빠른 배송 등)을 잘 보여줄 수 있는 제품을 선택했나요? | [General Branding] Did you choose products that effectively highlight YAMI's strengths (competitive pricing, no tariffs, authentic products, fast shipping, etc.)? |
+| 214 | `text` | [일반 브랜딩] 가격 비교를 활용하는 경우, 미국 내 다른 신뢰할 수 있는 플랫폼보다 YAMI 가격이 더 좋은 제품을 선정했나요? | [General Branding] If using a price-comparison angle, did you pick products with better prices on YAMI than on other reliable U.S. platforms? |
+| 215 | `text` | [일반 브랜딩] Q&A, 대화형, 가격 비교 등 흥미로운 포맷으로 신규 고객의 궁금증을 해소하고 YAMI를 써보고 싶게 만들었나요? | [General Branding] Did you use an engaging format (Q&A, conversational, price comparison, etc.) to answer new shoppers' doubts and inspire them to try YAMI? |
+| 216 | `text` | [앱 브랜딩] 앱 다운로드 랜딩 페이지의 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME), 할인 계산기, 그리고 첫 구매 후 두 번째 구매(재방문 고객)용 10% WELCOME26(모두 앱 전용)을 안내했나요? | [App Branding] Did you walk through the app download landing page's stackable first-purchase coupons ($10 KOREA + hidden 10% WELCOME), discount calculator, and the 10% WELCOME26 coupon for returning customers on their second purchase (all app-only)? |
+| 217 | `text` | [앱 브랜딩] 2번째 섹션 선정 상품들을 보여주고 그중 하나를 구매해 소개하되, 제품 자체보다 YAMI 앱 혜택 소개에 집중했나요? | [App Branding] Did you show the Section 2 curated picks and feature one you purchased while keeping the focus on YAMI app benefits rather than the product itself? |
+| 218 | `title` | 푸드 | Food |
+| 219 | `summary` | 간단하고 맛있는 레시피 · 동원 고추참치 · 저칼로리 | Easy, tasty recipes · Dongwon Spicy Tuna · Low-calorie |
+| 220 | `intro` | 푸드 레퍼런스 영상들의 공통점은 YAMI 식료품으로 만드는 **간단하지만 먹음직스러운 레시피**예요. 복잡한 요리보다는 **누구나 쉽게 따라 할 수 있는 레시피**로, 시청자가 *"나도 이거 사서 만들어 보고 싶다"*고 느끼게 해주세요. | What all great Food reference videos have in common is a **simple yet mouthwatering recipe** made with YAMI groceries. Skip complicated cooking—focus on **easy recipes anyone can follow** so viewers think, *"I want to buy this and make it myself."* |
+| 221 | `videoNote` | 레퍼런스 영상 1–5 | Reference videos 1–5 |
+| 222 | `label` | 레퍼런스 1 · 고추참치 (레시피 중심) | Reference 1 · Dongwon Spicy Tuna (Recipe-Focused) |
+| 223 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on an appetizing recipe and weaves in the YAMI introduction at the end |
+| 224 | `label` | 레퍼런스 2 · 킬로리 (저칼로리 면) | Reference 2 · KILLORIE (Low-Calorie Noodles) |
+| 225 | `caption` | 저칼로리·저당 면 브랜드 킬로리 활용 | Features KILLORIE low-calorie, low-sugar noodles |
+| 226 | `label` | 레퍼런스 3 · 열라면 vs 비빔면 | Reference 3 · Yeul Ramen vs. Paldo Bibim-myeon |
+| 227 | `caption` | 이열치열 vs 이냉치냉 비교·대결 구도로 재미 추가 | Adds fun with a "fighting heat with heat" vs. "fighting cold with cold" face-off |
+| 228 | `label` | 레퍼런스 4 · 물비빔국수 (레시피 중심) | Reference 4 · Mul-Bibim-Guksu (Recipe-Focused) |
+| 229 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on a crave-worthy cold spicy noodle recipe and introduces YAMI at the end |
+| 230 | `label` | 레퍼런스 5 · 고추참치 (저당·저칼로리) | Reference 5 · Dongwon Spicy Tuna (Low-Sugar) |
+| 231 | `caption` | 설탕 대신 저칼로리 알룰로스·저당 양념을 활용한 고추참치 레시피 | Spicy tuna recipe using low-calorie allulose and low-sugar seasonings instead of sugar |
+| 232 | `title` | 1. 추천 제품: 동원 고추참치 ⭐ | 1. Recommended Product: Dongwon Spicy Tuna (고추참치) ⭐ |
+| 233 | `item` | **동원 고추참치**는 현재 YAMI에서 **가장 잘 팔리는 제품 중 하나**예요. 푸드 콘텐츠를 요청받으셨다면 이 제품을 우선 추천드려요. | **Dongwon Spicy Tuna (고추참치)** is currently **one of the top-selling products on YAMI**. If you've been assigned a Food video, we recommend starting with this item first. |
+| 234 | `item` | **동원 일반참치**도 꾸준히 잘 팔리는 베스트셀러예요. | **Dongwon Original Tuna** is also a steady best seller. |
+| 235 | `item` | 예: **고추참치비빔밥**처럼 참치 하나로 뚝딱 만드는 한 끼 레시피 | Example: A quick one-bowl meal like **spicy tuna bibimbap** made effortlessly with a single can of tuna |
+| 236 | `title` | 2. 저칼로리·저당 제품 함께 활용하기 | 2. Pair With Low-Calorie & Low-Sugar Products |
+| 237 | `item` | YAMI의 타깃 시청자는 **체중 관리에 관심이 많아요.** 레시피에 **저칼로리·저당 제품**을 함께 활용해 주세요. | YAMI's target audience cares deeply about **weight management**. Try incorporating **low-calorie and low-sugar products** into your recipe. |
+| 238 | `item` | 예: 고추참치비빔밥을 만들 때 설탕 대신 **저칼로리 알룰로스**와 저칼로리 양념을 사용했어요. | Example: When making spicy tuna bibimbap, the creator used **low-calorie allulose** and low-calorie seasonings instead of sugar. |
+| 239 | `item` | **KILLORIE(킬로리)**: 저칼로리 면 브랜드로, YAMI에서 좋은 성과를 냈어요. (한국 쿠팡 저당 제품 베스트셀러, 짜왕을 만든 개발자가 만든 브랜드) | **KILLORIE**: A low-calorie noodle brand that has performed strongly on YAMI (a low-sugar best seller on Coupang in Korea, created by the developer behind Zhawang). |
+| 240 | `item` | 제품 패키지의 **칼로리·당 정보를 클로즈업**하면 저칼로리 포인트가 한눈에 전달돼요. | Getting a **close-up of the calorie and sugar info on the package** makes the low-calorie benefit immediately clear. |
+| 241 | `title` | 3. 재미 요소 넣기 | 3. Add a Fun Element |
+| 242 | `item` | 단순히 조리 과정만 보여주기보다 **재미있는 포인트**를 넣어주세요. | Go beyond just filming cooking steps—add a **fun twist or angle**. |
+| 243 | `item` | 예: 팔도비빔면 영상에서는 **비빔면 vs 열라면**을 비교하며 **이냉치냉 vs 이열치열** 대결 구도로 재미를 더했어요. | Example: The Paldo Bibim-myeon video compared **Paldo Bibim-myeon (spicy cold noodles) vs. Yeul Ramen (spicy hot ramen)** in a fun **"fighting cold with cold" (이냉치냉) vs. "fighting heat with heat" (이열치열)** face-off. |
+| 244 | `item` | 비교, 대결, 의외의 조합처럼 시청자가 끝까지 보고 싶어지는 장치를 활용해 보세요. | Try comparisons, face-offs, or unexpected combos—anything that makes viewers want to keep watching until the end. |
+| 245 | `title` | 4. 레시피 영상 구성 (예시) | 4. Recipe Video Flow (Example) |
+| 246 | `item` | 순서 | Step |
+| 247 | `item` | 이렇게 보여주세요 | How to show it |
+| 248 | `item` | ① 훅 | ① Hook |
+| 249 | `item` | 먹음직스러운 **완성샷** 또는 재미있는 비교 구도로 시작 | Open with an appetizing **finished-dish shot** or a fun comparison setup |
+| 250 | `item` | ② YAMI 언박싱 | ② YAMI unboxing |
+| 251 | `item` | 구매한 식료품을 YAMI 박스에서 꺼내기 (공통 가이드 ①) | Take the groceries you bought out of the YAMI box (Common guide ①) |
+| 252 | `item` | ③ 재료 소개 | ③ Ingredients |
+| 253 | `item` | 사용할 제품을 클로즈업 (베스트셀러, 저칼로리 포인트) | Close-up of the featured products (best seller, low-calorie callouts) |
+| 254 | `item` | ④ 간단 조리 | ④ Quick cooking |
+| 255 | `item` | 누구나 따라 할 수 있게 짧고 쉽게 | Keep it short and simple enough for anyone to follow |
+| 256 | `item` | ⑤ 먹방·리액션 | ⑤ Taste test & reaction |
+| 257 | `item` | 맛있게 먹는 모습과 솔직한 반응 | Enjoying a bite on camera with a genuine reaction |
+| 258 | `item` | ⑥ 앱 & 쿠폰 | ⑥ App & coupon |
+| 259 | `item` | 제품을 찾는 검색 키워드와 $10 쿠폰 등록 (공통 가이드 ②, ④) | Search keywords to find the products and how to apply the $10 coupon (Common guide ②, ④) |
+| 260 | `keyPoint` | 베스트셀러(동원 고추참치) × 간단한 레시피 × 저칼로리 제품 × 재미 요소. 그리고 'YAMI에서 사야 하는 이유'(가격, 빠른 배송, 한국 식료품 셀렉션)를 꼭 연결해 주세요. | Best seller (Dongwon Spicy Tuna (고추참치)) × simple recipe × low-calorie products × fun twist—and always connect it back to why to buy on YAMI (pricing, fast shipping, Korean grocery product selection). |
+| 261 | `text` | 추천 제품(동원 고추참치 등 베스트셀러)을 활용했나요? | Did you feature a recommended best seller (e.g. Dongwon Spicy Tuna)? |
+| 262 | `text` | 누구나 따라 할 수 있는 간단한 레시피인가요? | Is the recipe simple enough for anyone to follow? |
+| 263 | `text` | 저칼로리·저당 제품을 함께 활용했나요? | Did you include low-calorie or low-sugar products? |
+| 264 | `text` | 비교·대결 같은 재미 요소가 있나요? | Is there a fun element, like a comparison or face-off? |
 
 ## 4. Promotional Campaigns (campaign.html — 프로모션 캠페인) (17 strings)
 
@@ -482,7 +503,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 136 | `keyPoint` | 팔로워 5,000명 이상이면 Influencer Program 신청 → 승인 후 Tipalti 정보 등록 → Creator Portal에서 링크 생성 → 영상·프로필·DM에 링크 공유. 셀프 구매 금지, 협찬 표기 필수! | If you have 5,000+ followers, apply for the Influencer Program → complete Tipalti setup after approval → generate links in the Creator Portal → share in your videos, bio, and DMs. No self-purchases, and sponsorship disclosure is required! |
 | 137 | `text` | 영상에는 $10 쿠폰 코드를, 스토리·프로필 링크에는 내 크리에이터 링크를 넣었나요? | Did you put the $10 coupon code in the video and your creator link in Stories and your link in bio? |
 
-## 6. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (90 strings)
+## 6. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (69 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -537,43 +558,22 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 49 | `item` | 앱 화면은 **영상 초반(언박싱과 함께)** 또는 **영상 마지막**에 넣어주세요. | Include the app screen clip **early in the video (alongside the unboxing)** or **at the end**. |
 | 50 | `item` | **검색 키워드를 화면에 보여주세요.** 소개한 제품을 찾을 때 실제로 사용한 검색어를 보여주거나, 추천하고 싶은 카테고리를 선택해 주요 제품을 보여주세요. (정확한 키워드를 알려주면 시청자가 제품을 훨씬 쉽게 찾을 수 있어요.) | **Show the search keywords on screen.** Display the exact search term you used to find the featured product, or open a category you want to recommend and scroll through top picks. (Giving exact keywords makes it much easier for viewers to find the item.) |
 | 51 | `item` | **$10 신규 쿠폰 등록 방법을 앱 화면으로 보여주세요.** 신규 고객은 쿠폰 입력 방법을 잘 몰라요. 레퍼런스처럼 쿠폰 코드를 입력하는 과정을 화면 녹화로 보여주시면 쿠폰 사용률이 크게 올라갑니다. | **Show how to redeem the $10 new-user coupon in the app.** First-time shoppers often don't know where to enter a code. A quick screen recording of typing in the coupon code—just like in the reference—significantly boosts redemption. |
-| 52 | `title` | 🎟️ 앱 전용 쿠폰, 이렇게 안내해 주세요 | 🎟️ How to Explain App-Only Coupons |
-| 53 | `lead` | 쿠폰은 모두 **YAMI 앱에서만** 사용할 수 있어요. (웹에서는 사용 불가) 시청자가 헷갈리지 않도록 **첫 주문**과 **두 번째 주문** 혜택을 나눠서 안내해 주세요. | All coupons are **app-only**—they can only be used in the **YAMI app** (not on the web). To keep things clear for viewers, break down the **1st order** and **2nd order** benefits separately. |
-| 54 | `item` |  |  |
-| 55 | `item` | 1차 주문 (신규 고객) | 1st Order (New Customer) |
-| 56 | `item` | 2차 주문 (재구매 고객) | 2nd Order (Repeat Purchase) |
-| 57 | `item` | 사용 가능 | Availability |
-| 58 | `item` | YAMI 앱 전용 | YAMI app-only |
-| 59 | `item` | YAMI 앱 전용 | YAMI app-only |
-| 60 | `item` | 쿠폰 | Coupon |
-| 61 | `item` | **$10 신규 고객 쿠폰** (내 쿠폰 코드 또는 **KOREA**) **+ WELCOME 10%**, **중복 사용 가능** | **$10 new-customer coupon** (your coupon code or **KOREA**) **+ WELCOME 10%**, **can be stacked / used together** |
-| 62 | `item` | **WELCOME26** 10% 할인 | **WELCOME26** 10% off |
-| 63 | `item` | 적용 상품 | Eligible items |
-| 64 | `item` | 첫 구매 | First purchase |
-| 65 | `item` | **앱 전용 혜택 상품** (카테고리별로 선정된 상품) | **App-exclusive deal items** (selected items by category) |
-| 66 | `item` | 확인 방법 | How to check |
-| 67 | `item` | 결제 단계에서 두 쿠폰이 모두 적용됐는지 확인 | Confirm both coupons are applied at checkout |
-| 68 | `item` | 앱 랜딩 페이지에서 앱 전용 혜택 상품 확인 | Check the app-exclusive deal items on the app landing page |
-| 69 | `item` | 영상에서는 **1차 주문 혜택**을 중심으로, 쿠폰 코드를 입력하는 **앱 화면**을 보여주세요. ($10 쿠폰 + WELCOME 10% 중복 적용 장면) | In your video, focus on the **1st order benefit** and show the **app screen** where you enter the coupon codes (showing the $10 coupon + WELCOME 10% stacked together). |
-| 70 | `item` | 여유가 있다면 **2차 주문 혜택(WELCOME26)**도 한 줄로 덧붙여 주세요. 재구매까지 이어지게 하는 데 도움이 돼요. | If you have time, add a quick mention of the **2nd order benefit (WELCOME26)** too—it helps encourage repeat purchases. |
-| 71 | `item` | 💬 **멘트 예시:** "YAMI 앱에서 첫 주문하면 **$10 쿠폰에 WELCOME 10%까지 중복 할인**! 두 번째 주문도 앱에서 **WELCOME26**으로 10% 할인받을 수 있어요." | 💬 **Sample script:** "Get **$10 off plus 10% off with WELCOME—stacked together**—on your first order in the YAMI app! And on your second order, you can also get 10% off in the app with **WELCOME26**." |
-| 72 | `item` | ⚠️ 쿠폰을 사용한 주문은 크리에이터 프로그램 커미션 대상이 아니에요. (자세한 내용은 [크리에이터 프로그램 가입 안내](affiliate.html)) | ⚠️ Orders using a coupon are not eligible for Creator Program commissions. (See the [Creator Program Sign-Up Guide](affiliate.html) for details.) |
-| 73 | `title` | ⑤ 댓글 이벤트를 하시는 경우 | ⑤ Running a Comment Event |
-| 74 | `item` | 참여(Engagement)를 높이고 싶다면, **댓글을 남기면 구매 링크를 DM으로 보내주는** 방식(Comment-to-DM 자동화)을 활용해 보세요. | If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link. |
-| 75 | `item` | 이때 DM으로 **내 크리에이터 링크**를 보내면, 그 링크로 **쿠폰 없이** 구매한 주문에서 **커미션**을 받을 수 있어요. (예: Beauty & Personal Care 신규 고객 10%, 기존 고객 4% / **$10 쿠폰을 사용한 주문은 커미션 제외**) | If you send **your creator link** in that DM, you'll earn a **commission** on orders placed through that link **without a coupon**. (For example, Beauty & Personal Care: 10% for new customers, 4% for returning customers / **orders using the $10 coupon are excluded from commission**.) |
-| 76 | `item` | 가입 방법, 커미션율, 지급 방식은 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)**에서 확인해 주세요. | Check out the 👉 **[Creator Program Sign-Up Guide](affiliate.html)** for how to join, commission rates, and payout details. |
-| 77 | `title` | ⑥ 스토리에 내 링크 공유하기 | ⑥ Share Your Link in Your Story |
-| 78 | `item` | 영상을 업로드한 뒤 **스토리에 공유하면서 링크 스티커로 내 크리에이터 링크**를 걸어주세요. **프로필 바이오링크(Link in bio)**에 걸어두는 것도 좋아요. | After uploading your video, **share it to your Story and add your creator link with a Story link sticker**. Putting it in your **link in bio** is a great idea too. |
-| 79 | `item` | **쿠폰 없이 내 링크로 구매한 주문**에서 크리에이터는 커미션을 받을 수 있어요. (영상 속 **$10 쿠폰 안내는 그대로 유지**해 주세요.) | You earn commission on **orders placed through your link without a coupon**. (Please **keep featuring the $10 coupon code in your video as usual**.) |
-| 80 | `item` | 가입은 선택이며, 원하시는 분은 **1월 31일까지** 가입을 완료해 주세요. 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)** | Joining is optional—if you'd like to participate, please complete your sign-up **by January 31**. 👉 **[Creator Program Sign-Up Guide](affiliate.html)** |
-| 81 | `text` | 영상 길이가 30초 이상 ~ 1분 미만인가요? (30초를 넘으면 초반에 '끝까지 보면 $10 쿠폰' 안내를 넣었나요?) | Is your video between 30 seconds and 1 minute? (If it's over 30 seconds, did you add the "watch till the end for a $10 coupon" hook at the start?) |
-| 82 | `text` | 담당자에게 초안을 전달하고 확인을 받았나요? | Did you send your draft and get it approved? |
-| 83 | `text` | 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag @yamibuy_kr as a Collab when you upload? |
-| 84 | `text` | 영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만) | Is all speaking in the video in Korean? (English only as EN captions) |
-| 85 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
-| 86 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
-| 87 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
-| 88 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
-| 89 | `text` | [선택] 댓글 이벤트를 한다면, DM으로 보낼 내 링크를 설정했나요? | [Optional] If you're running a comment event, did you set up your link for the DMs? |
-| 90 | `text` | [선택] 크리에이터 프로그램에 가입했다면, 스토리에 내 링크를 공유했나요? | [Optional] If you joined the Creator Program, did you share your link in your Story? |
+| 52 | `title` | ⑤ 댓글 이벤트를 하시는 경우 | ⑤ Running a Comment Event |
+| 53 | `item` | 참여(Engagement)를 높이고 싶다면, **댓글을 남기면 구매 링크를 DM으로 보내주는** 방식(Comment-to-DM 자동화)을 활용해 보세요. | If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link. |
+| 54 | `item` | 이때 DM으로 **내 크리에이터 링크**를 보내면, 그 링크로 **쿠폰 없이** 구매한 주문에서 **커미션**을 받을 수 있어요. (예: Beauty & Personal Care 신규 고객 10%, 기존 고객 4% / **$10 쿠폰을 사용한 주문은 커미션 제외**) | If you send **your creator link** in that DM, you'll earn a **commission** on orders placed through that link **without a coupon**. (For example, Beauty & Personal Care: 10% for new customers, 4% for returning customers / **orders using the $10 coupon are excluded from commission**.) |
+| 55 | `item` | 가입 방법, 커미션율, 지급 방식은 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)**에서 확인해 주세요. | Check out the 👉 **[Creator Program Sign-Up Guide](affiliate.html)** for how to join, commission rates, and payout details. |
+| 56 | `title` | ⑥ 스토리에 내 링크 공유하기 | ⑥ Share Your Link in Your Story |
+| 57 | `item` | 영상을 업로드한 뒤 **스토리에 공유하면서 링크 스티커로 내 크리에이터 링크**를 걸어주세요. **프로필 바이오링크(Link in bio)**에 걸어두는 것도 좋아요. | After uploading your video, **share it to your Story and add your creator link with a Story link sticker**. Putting it in your **link in bio** is a great idea too. |
+| 58 | `item` | **쿠폰 없이 내 링크로 구매한 주문**에서 크리에이터는 커미션을 받을 수 있어요. (영상 속 **$10 쿠폰 안내는 그대로 유지**해 주세요.) | You earn commission on **orders placed through your link without a coupon**. (Please **keep featuring the $10 coupon code in your video as usual**.) |
+| 59 | `item` | 가입은 선택이며, 원하시는 분은 **1월 31일까지** 가입을 완료해 주세요. 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)** | Joining is optional—if you'd like to participate, please complete your sign-up **by January 31**. 👉 **[Creator Program Sign-Up Guide](affiliate.html)** |
+| 60 | `text` | 영상 길이가 30초 이상 ~ 1분 미만인가요? (30초를 넘으면 초반에 '끝까지 보면 $10 쿠폰' 안내를 넣었나요?) | Is your video between 30 seconds and 1 minute? (If it's over 30 seconds, did you add the "watch till the end for a $10 coupon" hook at the start?) |
+| 61 | `text` | 담당자에게 초안을 전달하고 확인을 받았나요? | Did you send your draft and get it approved? |
+| 62 | `text` | 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag @yamibuy_kr as a Collab when you upload? |
+| 63 | `text` | 영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만) | Is all speaking in the video in Korean? (English only as EN captions) |
+| 64 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
+| 65 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
+| 66 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
+| 67 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
+| 68 | `text` | [선택] 댓글 이벤트를 한다면, DM으로 보낼 내 링크를 설정했나요? | [Optional] If you're running a comment event, did you set up your link for the DMs? |
+| 69 | `text` | [선택] 크리에이터 프로그램에 가입했다면, 스토리에 내 링크를 공유했나요? | [Optional] If you joined the Creator Program, did you share your link in your Story? |
 

@@ -1208,6 +1208,78 @@ window.GUIDE_CONTENT = {
               ]
             ]
           },
+          couponBox: {
+            title: {
+              ko: "🎟️ 앱 전용 쿠폰, 이렇게 안내해 주세요",
+              en: "🎟️ How to Explain App-Only Coupons"
+            },
+            lead: {
+              ko: "쿠폰은 모두 **YAMI 앱에서만** 사용할 수 있어요. (웹에서는 사용 불가) 시청자가 헷갈리지 않도록 **첫 주문**과 **두 번째 주문** 혜택을 나눠서 안내해 주세요.",
+              en: "All coupons are **app-only**—they can only be used in the **YAMI app** (not on the web). To keep things clear for viewers, break down the **1st order** and **2nd order** benefits separately."
+            },
+            table: {
+              headers: [
+                { ko: "", en: "" },
+                { ko: "1차 주문 (신규 고객)", en: "1st Order (New Customer)" },
+                { ko: "2차 주문 (재구매 고객)", en: "2nd Order (Repeat Purchase)" }
+              ],
+              rows: [
+                [
+                  { ko: "사용 가능", en: "Availability" },
+                  { ko: "YAMI 앱 전용", en: "YAMI app-only" },
+                  { ko: "YAMI 앱 전용", en: "YAMI app-only" }
+                ],
+                [
+                  { ko: "쿠폰", en: "Coupon" },
+                  {
+                    ko: "**$10 신규 고객 쿠폰** (내 쿠폰 코드 또는 **KOREA**) **+ WELCOME 10%**, **중복 사용 가능**",
+                    en: "**$10 new-customer coupon** (your coupon code or **KOREA**) **+ WELCOME 10%**, **can be stacked / used together**"
+                  },
+                  {
+                    ko: "**WELCOME26** 10% 할인",
+                    en: "**WELCOME26** 10% off"
+                  }
+                ],
+                [
+                  { ko: "적용 상품", en: "Eligible items" },
+                  { ko: "첫 구매", en: "First purchase" },
+                  {
+                    ko: "**앱 전용 혜택 상품** (카테고리별로 선정된 상품)",
+                    en: "**App-exclusive deal items** (selected items by category)"
+                  }
+                ],
+                [
+                  { ko: "확인 방법", en: "How to check" },
+                  {
+                    ko: "결제 단계에서 두 쿠폰이 모두 적용됐는지 확인",
+                    en: "Confirm both coupons are applied at checkout"
+                  },
+                  {
+                    ko: "앱 랜딩 페이지에서 앱 전용 혜택 상품 확인",
+                    en: "Check the app-exclusive deal items on the app landing page"
+                  }
+                ]
+              ]
+            },
+            bullets: [
+              {
+                ko: "영상에서는 **1차 주문 혜택**을 중심으로, 쿠폰 코드를 입력하는 **앱 화면**을 보여주세요. ($10 쿠폰 + WELCOME 10% 중복 적용 장면)",
+                en: "In your video, focus on the **1st order benefit** and show the **app screen** where you enter the coupon codes (showing the $10 coupon + WELCOME 10% stacked together)."
+              },
+              {
+                ko: "여유가 있다면 **2차 주문 혜택(WELCOME26)**도 한 줄로 덧붙여 주세요. 재구매까지 이어지게 하는 데 도움이 돼요.",
+                en: "If you have time, add a quick mention of the **2nd order benefit (WELCOME26)** too—it helps encourage repeat purchases."
+              },
+              {
+                ko: "💬 **멘트 예시:** \"YAMI 앱에서 첫 주문하면 **$10 쿠폰에 WELCOME 10%까지 중복 할인**! 두 번째 주문도 앱에서 **WELCOME26**으로 10% 할인받을 수 있어요.\"",
+                en: "💬 **Sample script:** \"Get **$10 off plus 10% off with WELCOME—stacked together**—on your first order in the YAMI app! And on your second order, you can also get 10% off in the app with **WELCOME26**.\""
+              },
+              {
+                ko: "⚠️ 쿠폰을 사용한 주문은 크리에이터 프로그램 커미션 대상이 아니에요. (자세한 내용은 [크리에이터 프로그램 가입 안내](affiliate.html))",
+                en: "⚠️ Orders using a coupon are not eligible for Creator Program commissions. (See the [Creator Program Sign-Up Guide](affiliate.html) for details.)"
+              }
+            ]
+          },
           keyPoint: {
             ko: "앱 다운로드 전용 페이지 워크스루 → 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME) & 할인 계산기 → 첫 구매 후 재방문·재구매 고객용 10% WELCOME26(앱 전용) → 제품보다 'YAMI 앱 혜택' 중심 소개.",
             en: "Walk through the app download page → stackable first-order coupons ($10 KOREA + hidden 10% WELCOME) & discount calculator → 10% WELCOME26 for returning customers on their second purchase (app-only) → spotlight YAMI app benefits over the product itself."
@@ -2407,79 +2479,7 @@ window.GUIDE_CONTENT = {
             ko: "**$10 신규 쿠폰 등록 방법을 앱 화면으로 보여주세요.** 신규 고객은 쿠폰 입력 방법을 잘 몰라요. 레퍼런스처럼 쿠폰 코드를 입력하는 과정을 화면 녹화로 보여주시면 쿠폰 사용률이 크게 올라갑니다.",
             en: "**Show how to redeem the $10 new-user coupon in the app.** First-time shoppers often don't know where to enter a code. A quick screen recording of typing in the coupon code—just like in the reference—significantly boosts redemption."
           }
-        ],
-        couponBox: {
-          title: {
-            ko: "🎟️ 앱 전용 쿠폰, 이렇게 안내해 주세요",
-            en: "🎟️ How to Explain App-Only Coupons"
-          },
-          lead: {
-            ko: "쿠폰은 모두 **YAMI 앱에서만** 사용할 수 있어요. (웹에서는 사용 불가) 시청자가 헷갈리지 않도록 **첫 주문**과 **두 번째 주문** 혜택을 나눠서 안내해 주세요.",
-            en: "All coupons are **app-only**—they can only be used in the **YAMI app** (not on the web). To keep things clear for viewers, break down the **1st order** and **2nd order** benefits separately."
-          },
-          table: {
-            headers: [
-              { ko: "", en: "" },
-              { ko: "1차 주문 (신규 고객)", en: "1st Order (New Customer)" },
-              { ko: "2차 주문 (재구매 고객)", en: "2nd Order (Repeat Purchase)" }
-            ],
-            rows: [
-              [
-                { ko: "사용 가능", en: "Availability" },
-                { ko: "YAMI 앱 전용", en: "YAMI app-only" },
-                { ko: "YAMI 앱 전용", en: "YAMI app-only" }
-              ],
-              [
-                { ko: "쿠폰", en: "Coupon" },
-                {
-                  ko: "**$10 신규 고객 쿠폰** (내 쿠폰 코드 또는 **KOREA**) **+ WELCOME 10%**, **중복 사용 가능**",
-                  en: "**$10 new-customer coupon** (your coupon code or **KOREA**) **+ WELCOME 10%**, **can be stacked / used together**"
-                },
-                {
-                  ko: "**WELCOME26** 10% 할인",
-                  en: "**WELCOME26** 10% off"
-                }
-              ],
-              [
-                { ko: "적용 상품", en: "Eligible items" },
-                { ko: "첫 구매", en: "First purchase" },
-                {
-                  ko: "**앱 전용 혜택 상품** (카테고리별로 선정된 상품)",
-                  en: "**App-exclusive deal items** (selected items by category)"
-                }
-              ],
-              [
-                { ko: "확인 방법", en: "How to check" },
-                {
-                  ko: "결제 단계에서 두 쿠폰이 모두 적용됐는지 확인",
-                  en: "Confirm both coupons are applied at checkout"
-                },
-                {
-                  ko: "앱 랜딩 페이지에서 앱 전용 혜택 상품 확인",
-                  en: "Check the app-exclusive deal items on the app landing page"
-                }
-              ]
-            ]
-          },
-          bullets: [
-            {
-              ko: "영상에서는 **1차 주문 혜택**을 중심으로, 쿠폰 코드를 입력하는 **앱 화면**을 보여주세요. ($10 쿠폰 + WELCOME 10% 중복 적용 장면)",
-              en: "In your video, focus on the **1st order benefit** and show the **app screen** where you enter the coupon codes (showing the $10 coupon + WELCOME 10% stacked together)."
-            },
-            {
-              ko: "여유가 있다면 **2차 주문 혜택(WELCOME26)**도 한 줄로 덧붙여 주세요. 재구매까지 이어지게 하는 데 도움이 돼요.",
-              en: "If you have time, add a quick mention of the **2nd order benefit (WELCOME26)** too—it helps encourage repeat purchases."
-            },
-            {
-              ko: "💬 **멘트 예시:** \"YAMI 앱에서 첫 주문하면 **$10 쿠폰에 WELCOME 10%까지 중복 할인**! 두 번째 주문도 앱에서 **WELCOME26**으로 10% 할인받을 수 있어요.\"",
-              en: "💬 **Sample script:** \"Get **$10 off plus 10% off with WELCOME—stacked together**—on your first order in the YAMI app! And on your second order, you can also get 10% off in the app with **WELCOME26**.\""
-            },
-            {
-              ko: "⚠️ 쿠폰을 사용한 주문은 크리에이터 프로그램 커미션 대상이 아니에요. (자세한 내용은 [크리에이터 프로그램 가입 안내](affiliate.html))",
-              en: "⚠️ Orders using a coupon are not eligible for Creator Program commissions. (See the [Creator Program Sign-Up Guide](affiliate.html) for details.)"
-            }
-          ]
-        }
+        ]
       },
       {
         id: "common-comment-event",
