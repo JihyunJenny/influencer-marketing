@@ -796,6 +796,12 @@
       card.appendChild(cb);
     }
 
+    /* Optional Shared $10 Coupon Conditions Box at End of Section (e.g., Branding > General Branding, no addendum) */
+    if (sec.embedCouponConditionsAtEnd) {
+      var endCcBox = createCouponConditionsBox(false);
+      if (endCcBox) card.appendChild(endCcBox);
+    }
+
     /* Optional Key Point Callout Box */
     if (sec.keyPoint) {
       var kp = el("div", "key-point-box");

@@ -1113,6 +1113,7 @@ window.GUIDE_CONTENT = {
               }
             ]
           },
+          embedCouponConditionsAtEnd: true,
           keyPoint: {
             ko: "흥미로운 포맷(Q&A·대화형·가격 비교) × YAMI 핵심 강점(가격, 관세 부담 없음, 정품 보장, 빠른 배송) × 강점을 잘 보여주는 제품 선택.",
             en: "Engaging format (Q&A, conversational, price comparison) × YAMI's core strengths (pricing, no tariffs, authentic products, fast shipping) × products that highlight those strengths best."
