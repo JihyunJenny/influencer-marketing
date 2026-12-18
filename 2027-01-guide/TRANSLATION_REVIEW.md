@@ -505,7 +505,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 136 | `keyPoint` | 팔로워 5,000명 이상이면 Influencer Program 신청 → 승인 후 Tipalti 정보 등록 → Creator Portal에서 링크 생성 → 영상·프로필·DM에 링크 공유. 셀프 구매 금지, 협찬 표기 필수! | If you have 5,000+ followers, apply for the Influencer Program → complete Tipalti setup after approval → generate links in the Creator Portal → share in your videos, bio, and DMs. No self-purchases, and sponsorship disclosure is required! |
 | 137 | `text` | 영상에는 $10 쿠폰 코드를, 스토리·프로필 링크에는 내 크리에이터 링크를 넣었나요? | Did you put the $10 coupon code in the video and your creator link in Stories and your link in bio? |
 
-## 6. Gifted (Free Seeding) Collab Guide (seeding.html — 무가 시딩 가이드) (45 strings)
+## 6. Gifted (Free Seeding) Collab Guide (seeding.html — 무가 시딩 가이드) (39 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -514,8 +514,8 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 3 | `part1Tab` | Part 1 · 무가 시딩 가이드 | Part 1 · Gifted Collab Guide |
 | 4 | `part2Tab` | Part 2 · 참고 가이드 (선택) | Part 2 · Reference Guide (Optional) |
 | 5 | `part2Title` | 참고 가이드 (선택) | Reference Guide (Optional) |
-| 6 | `part2Notice` | 💡 아래 공통 가이드는 **참고용**이에요. 무가 시딩에서 꼭 지켜주실 부분은 Part 1의 6가지예요. 다만 **레퍼런스 영상은 그대로 참고**해서 촬영해 주세요. | 💡 The common guide below is **for reference**. For gifted collabs, the must-dos are the 6 items in Part 1. But please **follow the reference videos** when you shoot. |
-| 7 | `intro` | YAMI 제품을 받아 소개해 주시는 **무가 시딩 협업**이에요. 가이드가 길게 느껴지실 수 있지만, 꼭 지켜주실 부분은 아래 **6가지**예요. 촬영은 **배정받은 카테고리의 레퍼런스 영상**을 참고해 주세요. | This is a **gifted collab** where you receive YAMI products to feature in your content. The guide might look long at first, but the only must-dos are the **6 items** below. When shooting, please follow the **reference videos for your assigned category**. |
+| 6 | `part2Notice` | 💡 아래는 **참고용 가이드와 레퍼런스 영상**이에요. 무가 시딩에서 꼭 지켜주실 부분은 Part 1의 6가지예요. 어떻게 찍을지 막막하다면 레퍼런스 영상을 참고해 주세요. | 💡 Below are **reference guides and videos**. For gifted collabs, the must-dos are just the 6 items in Part 1. If you're not sure how to shoot, check the reference videos. |
+| 7 | `intro` | YAMI 제품을 받아 소개해 주시는 **무가 시딩 협업**이에요. 꼭 지켜주실 부분은 아래 **6가지**예요. | This is a **gifted collab** where you receive YAMI products to feature in your content. The only must-dos are the **6 items** below. |
 | 8 | `title` | 진행 순서 | How It Works |
 | 9 | `item` | 단계 | Step |
 | 10 | `item` | 내용 | Details |
@@ -523,37 +523,31 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 12 | `item` | 담당자가 추천 제품을 먼저 제안드려요. 수락해 주시면 협업이 진행돼요. | Your Yami contact will suggest recommended products first. Once you accept, the gifted collab begins. |
 | 13 | `item` | ② Yami 배송 상품으로 주문 | ② Order items Fulfilled by Yami |
 | 14 | `item` | 주문할 때 꼭 **Yami 배송(Fulfilled by Yami)** 상품을 선택해 주세요. 개인 셀러 상품은 배송이 오래 걸려요. | When ordering, be sure to choose items **Fulfilled by Yami**. Items from individual sellers take much longer to ship. |
-| 15 | `item` | ③ 촬영 | ③ Filming |
-| 16 | `item` | **배정받은 카테고리 페이지의 레퍼런스 영상**을 꼭 참고해서 촬영해 주세요. 영상 구성(훅 → YAMI 언박싱 → 제품 사용 → 쿠폰 안내)과 보여주는 방식은 레퍼런스를 따라가 주시면 돼요. | Please be sure to follow the **reference videos on your assigned category page** when shooting. Match the references for video flow (hook → YAMI unboxing → product in use → coupon code) and how to showcase the items. |
-| 17 | `label` | 📹 카테고리별 레퍼런스 영상 보기 | 📹 See reference videos by category |
-| 18 | `label` | 홈 & 주방가전 | Home & Kitchen Appliances |
-| 19 | `label` | 맘 & 베이비 | Mom & Baby |
-| 20 | `label` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
-| 21 | `label` | 푸드 | Food |
-| 22 | `item` | ④ 초안 컨펌 | ④ Draft approval |
-| 23 | `item` | 업로드 전에 담당자에게 초안을 보내 확인을 받아주세요. | Send your draft to your Yami contact for approval before uploading. |
-| 24 | `item` | ⑤ 업로드 | ⑤ Upload |
-| 25 | `item` | 업로드할 때 @yamibuy_kr 계정을 **콜라보레이터로 태그**해 주세요. | When uploading, **tag @yamibuy_kr as a Collab** (collaborator). |
-| 26 | `item` | ⑥ 결과 공유 | ⑥ Share results |
-| 27 | `item` | 업로드 **7일 후** 좋아요 · 조회수 · 댓글 · 저장 수를 공유해 주세요. | **7 days after upload**, share your likes · views · comments · saves. |
-| 28 | `title` | 꼭 지켜주세요 (6가지) | 6 Must-Dos |
-| 29 | `item` | **영상 초반에 YAMI 언급:** 영상 앞부분에서 YAMI를 언급해 주세요. (예: "YAMI에서 주문한 ~") | **Mention YAMI early in the video:** Mention YAMI near the start of your video (e.g., "I ordered this from YAMI..."). |
-| 30 | `item` | **YAMI 장점 1가지 이상:** 가격 경쟁력, 빠른 배송, 한국 제품 셀렉션 중 **1가지 이상** 자연스럽게 이야기해 주세요. | **At least 1 YAMI strength:** Naturally mention **at least one** of YAMI's strengths—competitive pricing, fast shipping, or our Korean product selection. |
-| 31 | `item` | **쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**(전달받은 코드 또는 **KOREA**)을 안내해 주세요. | **Mention the coupon code:** Share the **$10 new-customer coupon** (your personal code or **KOREA**) for first orders on the YAMI app. |
-| 32 | `item` | **초안 컨펌:** 업로드 전에 초안을 보내 확인을 받아주세요. | **Draft approval:** Send your draft for approval before uploading. |
-| 33 | `item` | **콜라보 태그:** 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그해 주세요. | **Collab tag:** Tag @yamibuy_kr as a Collab (collaborator) when you upload. |
-| 34 | `item` | **7일 후 결과 공유:** 좋아요 · 조회수 · 댓글 · 저장 수를 공유해 주세요. (캡처 가능) | **Share results after 7 days:** Share your likes · views · comments · saves (screenshots are fine). |
-| 35 | `text` | 📌 제품을 무료로 받으신 경우에도 게시물에 **협찬 표기**(#협찬, #gifted 등)를 해주세요. 미국 FTC 규정이에요. | 📌 Even when you receive products for free, please include a **disclosure** (#gifted, #협찬, etc.) in your post—this is required under U.S. FTC rules. |
-| 36 | `text` | 💡 레퍼런스 영상과 **Part 2 · 참고 가이드**를 보시면 어떻게 찍어야 할지 훨씬 쉬워져요. | 💡 Watching the reference videos and checking **Part 2 · Reference Guide** will make it much easier to plan your shoot. |
-| 37 | `text` | 영상 초반에 YAMI를 언급했나요? | Did you mention YAMI early in the video? |
-| 38 | `text` | 카테고리 레퍼런스 영상을 참고해서 촬영했나요? | Did you follow the category reference videos when shooting? |
-| 39 | `text` | YAMI 장점을 1가지 이상 이야기했나요? | Did you mention at least one YAMI strength? |
-| 40 | `text` | $10 쿠폰 코드를 안내했나요? | Did you mention the $10 coupon code? |
-| 41 | `text` | Yami 배송 상품으로 주문했나요? | Did you order items Fulfilled by Yami? |
-| 42 | `text` | 초안을 보내 확인을 받았나요? | Did you send your draft and get it approved? |
-| 43 | `text` | @yamibuy_kr를 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag @yamibuy_kr as a Collab? |
-| 44 | `text` | 협찬 표기를 넣었나요? | Did you add a disclosure (#gifted)? |
-| 45 | `checklistReadyMessage` | 업로드 준비 완료! 7일 후 결과 공유도 잊지 말아주세요 🙌 | Ready to upload! Don't forget to share your results after 7 days 🙌 |
+| 15 | `item` | ③ 촬영 | ③ Shoot |
+| 16 | `item` | 아래 **'꼭 지켜주세요' 6가지를 모두 포함**해서 촬영해 주세요. 레퍼런스 영상을 보고 싶다면 👉 **[Part 2 · 참고 가이드 (선택)](#part-2)**를 봐주세요! | Please shoot your video so it **includes all 6 must-dos** below. Want to see reference videos? 👉 **[Part 2 · Reference Guide (Optional)](#part-2)** |
+| 17 | `item` | ④ 초안 컨펌 | ④ Draft approval |
+| 18 | `item` | 업로드 전에 담당자에게 초안을 보내 확인을 받아주세요. | Send your draft to your Yami contact for approval before uploading. |
+| 19 | `item` | ⑤ 업로드 | ⑤ Upload |
+| 20 | `item` | 업로드할 때 @yamibuy_kr 계정을 **콜라보레이터로 태그**해 주세요. | When uploading, **tag @yamibuy_kr as a Collab** (collaborator). |
+| 21 | `item` | ⑥ 결과 공유 | ⑥ Share results |
+| 22 | `item` | 업로드 **7일 후** 좋아요 · 조회수 · 댓글 · 저장 수를 공유해 주세요. | **7 days after upload**, share your likes · views · comments · saves. |
+| 23 | `title` | 꼭 지켜주세요 (6가지) | 6 Must-Dos |
+| 24 | `item` | **영상 초반에 YAMI 언급:** 영상 앞부분에서 YAMI를 언급해 주세요. (예: "YAMI에서 주문한 ~") | **Mention YAMI early in the video:** Mention YAMI near the start of your video (e.g., "I ordered this from YAMI..."). |
+| 25 | `item` | **YAMI 장점 1가지 이상:** 가격 경쟁력, 빠른 배송, 한국 제품 셀렉션 중 **1가지 이상** 자연스럽게 이야기해 주세요. | **At least 1 YAMI strength:** Naturally mention **at least one** of YAMI's strengths—competitive pricing, fast shipping, or our Korean product selection. |
+| 26 | `item` | **쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**(전달받은 코드 또는 **KOREA**)을 안내해 주세요. | **Mention the coupon code:** Share the **$10 new-customer coupon** (your personal code or **KOREA**) for first orders on the YAMI app. |
+| 27 | `item` | **초안 컨펌:** 업로드 전에 초안을 보내 확인을 받아주세요. | **Draft approval:** Send your draft for approval before uploading. |
+| 28 | `item` | **콜라보 태그:** 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그해 주세요. | **Collab tag:** Tag @yamibuy_kr as a Collab (collaborator) when you upload. |
+| 29 | `item` | **7일 후 결과 공유:** 좋아요 · 조회수 · 댓글 · 저장 수를 공유해 주세요. (캡처 가능) | **Share results after 7 days:** Share your likes · views · comments · saves (screenshots are fine). |
+| 30 | `text` | 📌 제품을 무료로 받으신 경우에도 게시물에 **협찬 표기**(#협찬, #gifted 등)를 해주세요. 미국 FTC 규정이에요. | 📌 Even when you receive products for free, please include a **disclosure** (#gifted, #협찬, etc.) in your post—this is required under U.S. FTC rules. |
+| 31 | `text` | 💡 레퍼런스 영상은 **[Part 2 · 참고 가이드 (선택)](#part-2)**에서 볼 수 있어요. | 💡 You can view the reference videos in **[Part 2 · Reference Guide (Optional)](#part-2)**. |
+| 32 | `text` | 영상 초반에 YAMI를 언급했나요? | Did you mention YAMI early in the video? |
+| 33 | `text` | YAMI 장점을 1가지 이상 이야기했나요? | Did you mention at least one YAMI strength? |
+| 34 | `text` | $10 쿠폰 코드를 안내했나요? | Did you mention the $10 coupon code? |
+| 35 | `text` | Yami 배송 상품으로 주문했나요? | Did you order items Fulfilled by Yami? |
+| 36 | `text` | 초안을 보내 확인을 받았나요? | Did you send your draft and get it approved? |
+| 37 | `text` | @yamibuy_kr를 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag @yamibuy_kr as a Collab? |
+| 38 | `text` | 협찬 표기를 넣었나요? | Did you add a disclosure (#gifted)? |
+| 39 | `checklistReadyMessage` | 업로드 준비 완료! 7일 후 결과 공유도 잊지 말아주세요 🙌 | Ready to upload! Don't forget to share your results after 7 days 🙌 |
 
 ## 7. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (85 strings)
 

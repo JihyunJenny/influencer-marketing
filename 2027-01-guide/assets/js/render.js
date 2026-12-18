@@ -137,6 +137,8 @@
         if (/^[a-z0-9\-]+\.html(?:#[a-z0-9\-]+)?$/i.test(href)) {
           var parts = href.split("#");
           resolvedHref = buildPageHref(parts[0]) + (parts[1] ? "#" + parts[1] : "");
+        } else if (href === "#part-1" || href === "#part-2") {
+          extraAttrs = ' data-jump-part="' + href.slice(1) + '"';
         } else if (/^https?:\/\//i.test(href)) {
           extraAttrs = ' target="_blank" rel="noopener noreferrer"';
         }
@@ -686,25 +688,6 @@
             galTr.appendChild(galTd);
             tbody.appendChild(galTr);
           }
-        }
-
-        if (!Array.isArray(row) && row && row.linkButtons && row.linkButtons.items && row.linkButtons.items.length > 0) {
-          var linkTr = el("tr", "table-links-row");
-          var linkTd = document.createElement("td");
-          linkTd.colSpan = sec.table.headers.length;
-          linkTd.className = "table-links-cell";
-          if (row.linkButtons.label) {
-            linkTd.appendChild(el("div", "table-links-label", escapeHtml(t(row.linkButtons.label))));
-          }
-          var btnGrid = el("div", "table-links-grid");
-          row.linkButtons.items.forEach(function (item) {
-            var a = el("a", "table-ref-btn", escapeHtml(t(item.label)) + " &rarr;");
-            a.href = buildPageHref(item.href);
-            btnGrid.appendChild(a);
-          });
-          linkTd.appendChild(btnGrid);
-          linkTr.appendChild(linkTd);
-          tbody.appendChild(linkTr);
         }
       });
       table.appendChild(tbody);
@@ -1783,8 +1766,18 @@
     return fig;
   }
 
-  /* Close jump popover on outside click or Escape */
+  /* Handle inline Part 1/Part 2 tab-switch links & close jump popover on outside click */
   document.addEventListener("click", function (e) {
+    var jumpLink = e.target && e.target.closest ? e.target.closest("a[data-jump-part]") : null;
+    if (jumpLink) {
+      var targetPart = jumpLink.getAttribute("data-jump-part");
+      if (targetPart) {
+        e.preventDefault();
+        setActivePart(targetPart);
+        scrollToId(targetPart);
+      }
+      return;
+    }
     if (!state.jumpOpen) return;
     var wrap = document.querySelector(".jump-menu-wrap");
     if (wrap && !wrap.contains(e.target)) {
