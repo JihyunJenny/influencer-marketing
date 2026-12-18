@@ -2251,12 +2251,12 @@ window.GUIDE_CONTENT = {
       en: "Reference Guide (Optional)"
     },
     part2Notice: {
-      ko: "💡 아래 내용은 **참고용**이에요. 무가 시딩에서 꼭 지켜주실 부분은 Part 1의 6가지뿐이에요. 더 좋은 영상을 만들고 싶을 때 참고해 주세요.",
-      en: "💡 Everything below is **for reference only**. For gifted collabs, the only must-dos are the 6 items in Part 1. Use this if you'd like ideas for an even better video."
+      ko: "💡 아래 공통 가이드는 **참고용**이에요. 무가 시딩에서 꼭 지켜주실 부분은 Part 1의 6가지예요. 다만 **레퍼런스 영상은 그대로 참고**해서 촬영해 주세요.",
+      en: "💡 The common guide below is **for reference**. For gifted collabs, the must-dos are the 6 items in Part 1. But please **follow the reference videos** when you shoot."
     },
     intro: {
-      ko: "YAMI 제품을 받아 소개해 주시는 **무가 시딩 협업**이에요. 부담 갖지 마시고 평소 스타일대로 자연스럽게 소개해 주세요! 꼭 지켜주실 부분은 아래 **6가지**뿐이에요.",
-      en: "This is a **gifted collab** where you receive YAMI products to feature in your content. No pressure—just share them naturally in your usual style! The only must-dos are the **6 items** below."
+      ko: "YAMI 제품을 받아 소개해 주시는 **무가 시딩 협업**이에요. 가이드가 길게 느껴지실 수 있지만, 꼭 지켜주실 부분은 아래 **6가지**예요. 촬영은 **배정받은 카테고리의 레퍼런스 영상**을 참고해 주세요.",
+      en: "This is a **gifted collab** where you receive YAMI products to feature in your content. The guide might look long at first, but the only must-dos are the **6 items** below. When shooting, please follow the **reference videos for your assigned category**."
     },
     sections: [
       {
@@ -2288,13 +2288,39 @@ window.GUIDE_CONTENT = {
               ],
               embedFbyGallery: true
             },
-            [
-              { ko: "③ 촬영", en: "③ Filming" },
-              {
-                ko: "평소 스타일대로 자유롭게 촬영해 주세요.",
-                en: "Film freely in your usual style."
+            {
+              cells: [
+                { ko: "③ 촬영", en: "③ Filming" },
+                {
+                  ko: "**배정받은 카테고리 페이지의 레퍼런스 영상**을 꼭 참고해서 촬영해 주세요. 영상 구성(훅 → YAMI 언박싱 → 제품 사용 → 쿠폰 안내)과 보여주는 방식은 레퍼런스를 따라가 주시면 돼요.",
+                  en: "Please be sure to follow the **reference videos on your assigned category page** when shooting. Match the references for video flow (hook → YAMI unboxing → product in use → coupon code) and how to showcase the items."
+                }
+              ],
+              linkButtons: {
+                label: {
+                  ko: "📹 카테고리별 레퍼런스 영상 보기",
+                  en: "📹 See reference videos by category"
+                },
+                items: [
+                  {
+                    href: "home-kitchen.html",
+                    label: { ko: "홈 & 주방가전", en: "Home & Kitchen Appliances" }
+                  },
+                  {
+                    href: "mom-baby.html",
+                    label: { ko: "맘 & 베이비", en: "Mom & Baby" }
+                  },
+                  {
+                    href: "beauty-personal-care.html",
+                    label: { ko: "뷰티 & 퍼스널케어", en: "Beauty & Personal Care" }
+                  },
+                  {
+                    href: "food.html",
+                    label: { ko: "푸드", en: "Food" }
+                  }
+                ]
               }
-            ],
+            },
             [
               { ko: "④ 초안 컨펌", en: "④ Draft approval" },
               {
@@ -2362,8 +2388,8 @@ window.GUIDE_CONTENT = {
           {
             tone: "tip",
             text: {
-              ko: "💡 더 좋은 영상을 만들고 싶다면 **Part 2 · 참고 가이드**를 참고해 주세요. (선택)",
-              en: "💡 Want ideas for an even better video? Check out **Part 2 · Reference Guide** below. (Optional)"
+              ko: "💡 레퍼런스 영상과 **Part 2 · 참고 가이드**를 보시면 어떻게 찍어야 할지 훨씬 쉬워져요.",
+              en: "💡 Watching the reference videos and checking **Part 2 · Reference Guide** will make it much easier to plan your shoot."
             }
           }
         ]
@@ -2375,6 +2401,13 @@ window.GUIDE_CONTENT = {
         text: {
           ko: "영상 초반에 YAMI를 언급했나요?",
           en: "Did you mention YAMI early in the video?"
+        }
+      },
+      {
+        id: "seeding-chk-ref",
+        text: {
+          ko: "카테고리 레퍼런스 영상을 참고해서 촬영했나요?",
+          en: "Did you follow the category reference videos when shooting?"
         }
       },
       {

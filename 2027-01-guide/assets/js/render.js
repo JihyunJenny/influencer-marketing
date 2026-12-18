@@ -687,6 +687,25 @@
             tbody.appendChild(galTr);
           }
         }
+
+        if (!Array.isArray(row) && row && row.linkButtons && row.linkButtons.items && row.linkButtons.items.length > 0) {
+          var linkTr = el("tr", "table-links-row");
+          var linkTd = document.createElement("td");
+          linkTd.colSpan = sec.table.headers.length;
+          linkTd.className = "table-links-cell";
+          if (row.linkButtons.label) {
+            linkTd.appendChild(el("div", "table-links-label", escapeHtml(t(row.linkButtons.label))));
+          }
+          var btnGrid = el("div", "table-links-grid");
+          row.linkButtons.items.forEach(function (item) {
+            var a = el("a", "table-ref-btn", escapeHtml(t(item.label)) + " &rarr;");
+            a.href = buildPageHref(item.href);
+            btnGrid.appendChild(a);
+          });
+          linkTd.appendChild(btnGrid);
+          linkTr.appendChild(linkTd);
+          tbody.appendChild(linkTr);
+        }
       });
       table.appendChild(tbody);
       wrap.appendChild(table);

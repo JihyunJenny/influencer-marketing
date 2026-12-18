@@ -1358,6 +1358,49 @@ button {
   margin-top: 0;
 }
 
+.guide-table.has-embedded-gallery .table-links-row td.table-links-cell {
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--surface);
+  font-weight: 400;
+}
+
+.table-links-label {
+  margin: 0 0 10px;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.table-links-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.table-ref-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 13px;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1.5px solid var(--border-strong);
+  color: var(--text);
+  font-size: 13.5px;
+  font-weight: 700;
+  transition: border-color 0.14s ease, background-color 0.14s ease, color 0.14s ease;
+}
+
+.table-ref-btn:hover,
+.table-ref-btn:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  outline: none;
+}
+
 .section-notes {
   margin-top: 16px;
   display: flex;
@@ -2244,6 +2287,11 @@ button {
 
   .fby-shot-card.is-phone .fby-shot-btn img {
     max-height: 420px;
+  }
+
+  .table-links-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
 
   .guide-card {
