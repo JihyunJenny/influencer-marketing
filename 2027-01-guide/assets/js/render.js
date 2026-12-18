@@ -542,6 +542,52 @@
       card.appendChild(ul);
     }
 
+    /* Optional Highlighted Coupon Box (e.g., Part 2 ④ app-only 1st/2nd order coupons) */
+    if (sec.couponBox) {
+      var cb = el("div", "coupon-highlight-box");
+      if (sec.couponBox.title) {
+        cb.appendChild(el("h4", "coupon-highlight-title", escapeHtml(t(sec.couponBox.title))));
+      }
+      if (sec.couponBox.lead) {
+        cb.appendChild(el("p", "card-lead", formatInline(sec.couponBox.lead)));
+      }
+      if (sec.couponBox.table) {
+        var cWrap = el("div", "table-wrap is-stacked-wrap");
+        var cTable = el("table", "guide-table is-three-col is-stacked-mobile");
+        var cThead = el("thead");
+        var cHeadTr = el("tr");
+        sec.couponBox.table.headers.forEach(function (h) {
+          cHeadTr.appendChild(el("th", "", escapeHtml(t(h))));
+        });
+        cThead.appendChild(cHeadTr);
+        cTable.appendChild(cThead);
+
+        var cTbody = el("tbody");
+        sec.couponBox.table.rows.forEach(function (row) {
+          var tr = el("tr");
+          row.forEach(function (cell, colIdx) {
+            var td = el("td", "", formatInline(cell));
+            if (colIdx > 0 && sec.couponBox.table.headers[colIdx]) {
+              td.setAttribute("data-label", t(sec.couponBox.table.headers[colIdx]));
+            }
+            tr.appendChild(td);
+          });
+          cTbody.appendChild(tr);
+        });
+        cTable.appendChild(cTbody);
+        cWrap.appendChild(cTable);
+        cb.appendChild(cWrap);
+      }
+      if (sec.couponBox.bullets && sec.couponBox.bullets.length > 0) {
+        var cbUl = el("ul", "guide-list card-bullets-after");
+        sec.couponBox.bullets.forEach(function (b) {
+          cbUl.appendChild(el("li", "", formatInline(b)));
+        });
+        cb.appendChild(cbUl);
+      }
+      card.appendChild(cb);
+    }
+
     /* Optional Reference Video Sub-Cards (each video in its own card with notes) */
     if (sec.refCards && sec.refCards.items && sec.refCards.items.length > 0) {
       if (sec.refCards.heading) {
