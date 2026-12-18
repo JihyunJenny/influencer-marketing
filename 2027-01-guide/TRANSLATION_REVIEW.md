@@ -2,7 +2,7 @@
 
 Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` string on the site is listed side by side below for proofreading.
 
-> **Open placeholder:** `[YAMI_KR_HANDLE]`
+> **Open placeholders:** None (all placeholders resolved).
 
 ## 1. Site Metadata & Landing Page (12 strings)
 
@@ -235,9 +235,9 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 159 | `title` | 레퍼런스 1: Q&A 포맷 (AI 보이스 인터뷰) | Reference 1: Q&A Format (AI Voice Interview) |
 | 160 | `item` | **AI 보이스가 미국 생활에 대해 질문하고 크리에이터가 답하는 Q&A 형식**으로, 지루하지 않고 몰입감 있게 플랫폼을 소개해요. | Uses an engaging **Q&A format where an AI voice asks about life in the U.S.** and the creator answers. |
 | 161 | `item` | 답변 속에 **YAMI의 강점**, 본인이 **YAMI를 이용하는 개인적인 이유**, 그리고 YAMI 덕분에 **미국 생활이 얼마나 편해졌는지**를 자연스럽게 녹여냈어요. | Naturally weaves in **YAMI's strengths**, her **personal reasons for using YAMI**, and **how much more convenient her life in the U.S. became** after using the platform. |
-| 162 | `title` | 레퍼런스 2: 가격 경쟁력 & 핵심 강점 비교 (올리브영 한국 비교) | Reference 2: Competitive Pricing & Core Strengths (vs. Olive Young Korea) |
+| 162 | `title` | 레퍼런스 2: 가격 경쟁력 & 핵심 강점 비교 | Reference 2: Competitive Pricing & Core Strengths |
 | 163 | `item` | **경쟁력 있는 가격**, 고객에게 **추가 관세 부담이 없다는 점**, **정품 보장**, **빠른 배송** 등 YAMI의 핵심 강점을 명확하게 강조해요. | Clearly highlights YAMI's core strengths: **competitive pricing**, **no tariffs passed on to customers**, **authentic products**, and **fast shipping**. |
-| 164 | `item` | **한국 올리브영(Olive Young Korea)과 실제 가격을 비교**하며, 일부 제품은 **한국 올리브영보다도 YAMI가 더 저렴하다**는 점을 효과적으로 보여줘요. | Compares YAMI's prices directly with **Olive Young Korea**, emphasizing that **some products are even cheaper on YAMI than at Olive Young Korea**. |
+| 164 | `item` | **실제 가격을 비교**하며, 일부 제품은 **한국 현지 가격보다도 YAMI가 더 저렴하다**는 점을 효과적으로 보여줘요. 단, 영상에서 **특정 리테일러나 매장 이름은 언급하지 말아주세요.** | Shows YAMI's pricing advantage by **comparing real prices**, highlighting that **some products are even cheaper on YAMI than in Korea**. Please **don't name any specific retailer or store** in your video. |
 | 165 | `title` | 레퍼런스 3: 1인 2역 대화 포맷 (신규 고객의 궁금증 해소) | Reference 3: Conversational Format (Answering New-Customer Doubts) |
 | 166 | `item` | **대화형(1인 2역) 포맷**으로 YAMI라는 새로운 플랫폼을 처음 알게 된 여정을 흥미롭게 풀어내요. | Uses a **conversational (dual-role) format** to walk through the creator's journey of discovering YAMI. |
 | 167 | `item` | Amazon보다 훨씬 저렴해서 **신규 고객이 가질 수 있는 의심이나 궁금증**을 또 다른 자아가 질문하고 답하는 방식으로 해소해, 시청자가 플랫폼을 정확히 이해하고 직접 써보고 싶게 만들어요. | Her other self asks the exact **questions and doubts new shoppers might have** (especially since prices are way cheaper than Amazon), educating viewers and motivating them to try YAMI. |
@@ -497,7 +497,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 9 | `stage` | ① 업로드 전 | ① Before upload |
 | 10 | `detail` | **초안(편집본) 전달**: 업로드 전에 담당자에게 초안을 먼저 보내주세요. 확인 후 업로드를 진행해 주세요. | **Send your draft (edited cut)**: Send your draft to your Yami contact before uploading, and upload once it's approved. |
 | 11 | `stage` | ② 업로드 시 | ② When uploading |
-| 12 | `detail` | **YAMI 한국어 계정 콜라보레이터 태그**: 인스타그램 업로드 시 [YAMI_KR_HANDLE] 계정을 콜라보레이터(Collab)로 태그해 주세요. | **Instagram Collab (collaborator) tag for YAMI's Korean account**: When uploading to Instagram, add [YAMI_KR_HANDLE] with the Instagram Collab (collaborator) tag. |
+| 12 | `detail` | **YAMI 한국어 계정 콜라보레이터 태그**: 인스타그램 업로드 시 @yamibuy_kr 계정을 콜라보레이터(Collab)로 태그해 주세요. | **Instagram Collab (collaborator) tag for YAMI's Korean account**: When uploading to Instagram, add @yamibuy_kr with the Instagram Collab (collaborator) tag. |
 | 13 | `stage` | ③ 업로드 7일 후 | ③ 7 days after upload |
 | 14 | `detail` | **성과 공유**: 업로드 7일 후 **좋아요 · 조회수 · 댓글 · 저장 수**를 담당자에게 공유해 주세요. (캡처 이미지 가능) | **Performance report**: 7 days after uploading, share your **likes · views · comments · saves** with your Yami contact. (Screenshots are fine.) |
 | 15 | `title` | ① YAMI 언박싱 | ① YAMI Unboxing |
@@ -566,7 +566,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 78 | `item` | 가입은 선택이며, 원하시는 분은 **1월 31일까지** 가입을 완료해 주세요. 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)** | Joining is optional—if you'd like to participate, please complete your sign-up **by January 31**. 👉 **[Creator Program Sign-Up Guide](affiliate.html)** |
 | 79 | `text` | 영상 길이가 30초 이상인가요? | Is your video at least 30 seconds long? |
 | 80 | `text` | 담당자에게 초안을 전달하고 확인을 받았나요? | Did you send your draft and get it approved? |
-| 81 | `text` | 업로드할 때 [YAMI_KR_HANDLE] 계정을 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag [YAMI_KR_HANDLE] as a Collab when you upload? |
+| 81 | `text` | 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag @yamibuy_kr as a Collab when you upload? |
 | 82 | `text` | 영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만) | Is all speaking in the video in Korean? (English only as EN captions) |
 | 83 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
 | 84 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |

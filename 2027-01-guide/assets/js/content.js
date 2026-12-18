@@ -1066,8 +1066,8 @@ window.GUIDE_CONTENT = {
               {
                 id: "br-general-ref-2",
                 title: {
-                  ko: "레퍼런스 2: 가격 경쟁력 & 핵심 강점 비교 (올리브영 한국 비교)",
-                  en: "Reference 2: Competitive Pricing & Core Strengths (vs. Olive Young Korea)"
+                  ko: "레퍼런스 2: 가격 경쟁력 & 핵심 강점 비교",
+                  en: "Reference 2: Competitive Pricing & Core Strengths"
                 },
                 videoSrc: "assets/videos/branding/general-branding-ref-2.mp4",
                 bullets: [
@@ -1076,8 +1076,8 @@ window.GUIDE_CONTENT = {
                     en: "Clearly highlights YAMI's core strengths: **competitive pricing**, **no tariffs passed on to customers**, **authentic products**, and **fast shipping**."
                   },
                   {
-                    ko: "**한국 올리브영(Olive Young Korea)과 실제 가격을 비교**하며, 일부 제품은 **한국 올리브영보다도 YAMI가 더 저렴하다**는 점을 효과적으로 보여줘요.",
-                    en: "Compares YAMI's prices directly with **Olive Young Korea**, emphasizing that **some products are even cheaper on YAMI than at Olive Young Korea**."
+                    ko: "**실제 가격을 비교**하며, 일부 제품은 **한국 현지 가격보다도 YAMI가 더 저렴하다**는 점을 효과적으로 보여줘요. 단, 영상에서 **특정 리테일러나 매장 이름은 언급하지 말아주세요.**",
+                    en: "Shows YAMI's pricing advantage by **comparing real prices**, highlighting that **some products are even cheaper on YAMI than in Korea**. Please **don't name any specific retailer or store** in your video."
                   }
                 ]
               },
@@ -2206,8 +2206,8 @@ window.GUIDE_CONTENT = {
                 en: "② When uploading"
               },
               detail: {
-                ko: "**YAMI 한국어 계정 콜라보레이터 태그**: 인스타그램 업로드 시 [YAMI_KR_HANDLE] 계정을 콜라보레이터(Collab)로 태그해 주세요.",
-                en: "**Instagram Collab (collaborator) tag for YAMI's Korean account**: When uploading to Instagram, add [YAMI_KR_HANDLE] with the Instagram Collab (collaborator) tag."
+                ko: "**YAMI 한국어 계정 콜라보레이터 태그**: 인스타그램 업로드 시 @yamibuy_kr 계정을 콜라보레이터(Collab)로 태그해 주세요.",
+                en: "**Instagram Collab (collaborator) tag for YAMI's Korean account**: When uploading to Instagram, add @yamibuy_kr with the Instagram Collab (collaborator) tag."
               }
             },
             {
@@ -2541,8 +2541,8 @@ window.GUIDE_CONTENT = {
       {
         id: "common-top-3",
         text: {
-          ko: "업로드할 때 [YAMI_KR_HANDLE] 계정을 콜라보레이터로 태그할 준비가 됐나요?",
-          en: "Are you ready to tag [YAMI_KR_HANDLE] as a Collab when you upload?"
+          ko: "업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그할 준비가 됐나요?",
+          en: "Are you ready to tag @yamibuy_kr as a Collab when you upload?"
         }
       }
     ],
