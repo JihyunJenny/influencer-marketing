@@ -1,5 +1,17 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/seeding",
+      "destination": "/sponsorship",
+      "permanent": true
+    },
+    {
+      "source": "/seeding.html",
+      "destination": "/sponsorship",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/assets/videos/(.*)",

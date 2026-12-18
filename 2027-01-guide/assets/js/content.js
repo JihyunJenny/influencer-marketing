@@ -2224,24 +2224,24 @@ window.GUIDE_CONTENT = {
   },
 
   /* ========================================================================
-     GIFTED (FREE SEEDING) COLLAB GUIDE (seeding.html — Direct link only, noindex)
+     PRODUCT SPONSORSHIP GUIDE (sponsorship.html — Direct link only, noindex)
      ======================================================================== */
-  seeding: {
-    id: "seeding",
-    isSeeding: true,
-    href: "seeding.html",
+  sponsorship: {
+    id: "sponsorship",
+    isSponsorship: true,
+    href: "sponsorship.html",
     status: "ready",
     title: {
-      ko: "🎁 무가 시딩 가이드",
-      en: "🎁 Gifted Collab Guide"
+      ko: "🎁 제품 협찬 가이드",
+      en: "🎁 Product Sponsorship Guide"
     },
     part1Heading: {
-      ko: "🎁 무가 시딩 가이드",
-      en: "🎁 Gifted Collab Guide"
+      ko: "🎁 제품 협찬 가이드",
+      en: "🎁 Product Sponsorship Guide"
     },
     part1Tab: {
-      ko: "Part 1 · 무가 시딩 가이드",
-      en: "Part 1 · Gifted Collab Guide"
+      ko: "Part 1 · 제품 협찬 가이드",
+      en: "Part 1 · Product Sponsorship Guide"
     },
     part2Tab: {
       ko: "Part 2 · 참고 가이드 (선택)",
@@ -2252,16 +2252,16 @@ window.GUIDE_CONTENT = {
       en: "Reference Guide (Optional)"
     },
     part2Notice: {
-      ko: "💡 아래는 **참고용 가이드와 레퍼런스 영상**이에요. 무가 시딩에서 꼭 지켜주실 부분은 Part 1의 6가지예요. 어떻게 찍을지 막막하다면 레퍼런스 영상을 참고해 주세요.",
-      en: "💡 Below are **reference guides and videos**. For gifted collabs, the must-dos are just the 6 items in Part 1. If you're not sure how to shoot, check the reference videos."
+      ko: "💡 아래는 **참고용 가이드와 레퍼런스 영상**이에요. 제품 협찬에서 꼭 지켜주실 부분은 Part 1의 6가지예요. 어떻게 찍을지 막막하다면 레퍼런스 영상을 참고해 주세요.",
+      en: "💡 Below are **reference guides and videos**. For product sponsorship, the must-dos are just the 6 items in Part 1. If you're not sure how to shoot, check the reference videos."
     },
     intro: {
-      ko: "YAMI 제품을 받아 소개해 주시는 **무가 시딩 협업**이에요. 꼭 지켜주실 부분은 아래 **6가지**예요.",
-      en: "This is a **gifted collab** where you receive YAMI products to feature in your content. The only must-dos are the **6 items** below."
+      ko: "YAMI 제품을 **협찬**받아 소개해 주시는 **제품 협찬 협업**이에요. 꼭 지켜주실 부분은 아래 **6가지**예요.",
+      en: "This is a **product sponsorship** collaboration where you receive sponsored YAMI products to feature in your content. The only must-dos are the **6 items** below."
     },
     sections: [
       {
-        id: "seeding-process",
+        id: "sponsorship-process",
         title: {
           ko: "진행 순서",
           en: "How It Works"
@@ -2276,15 +2276,15 @@ window.GUIDE_CONTENT = {
               { ko: "① 제품 사전 협의", en: "① Products agreed in advance" },
               {
                 ko: "담당자가 추천 제품을 먼저 제안드려요. 수락해 주시면 협업이 진행돼요.",
-                en: "Your Yami contact will suggest recommended products first. Once you accept, the gifted collab begins."
+                en: "Your Yami contact will suggest recommended products first. Once you accept, the product sponsorship begins."
               }
             ],
             {
               cells: [
-                { ko: "② Yami 배송 상품으로 주문", en: "② Order items Fulfilled by Yami" },
+                { ko: "② 협찬 제품 주문", en: "② Order sponsored products" },
                 {
-                  ko: "주문할 때 꼭 **Yami 배송(Fulfilled by Yami)** 상품을 선택해 주세요. 개인 셀러 상품은 배송이 오래 걸려요.",
-                  en: "When ordering, be sure to choose items **Fulfilled by Yami**. Items from individual sellers take much longer to ship."
+                  ko: "**사전 협의한 협찬 제품**을 주문할 때 꼭 **Yami 배송(Fulfilled by Yami)** 상품을 선택해 주세요. 같은 제품이라도 개인 셀러 상품은 배송이 오래 걸려요.",
+                  en: "When ordering your **agreed-in-advance sponsored products**, be sure to choose items **Fulfilled by Yami**. Even for the exact same product, items from individual sellers take much longer to ship."
                 }
               ],
               embedFbyGallery: true
@@ -2321,7 +2321,7 @@ window.GUIDE_CONTENT = {
         }
       },
       {
-        id: "seeding-must-dos",
+        id: "sponsorship-must-dos",
         title: {
           ko: "꼭 지켜주세요 (6가지)",
           en: "6 Must-Dos"
@@ -2359,8 +2359,8 @@ window.GUIDE_CONTENT = {
           {
             tone: "pin",
             text: {
-              ko: "📌 제품을 무료로 받으신 경우에도 게시물에 **협찬 표기**(#협찬, #gifted 등)를 해주세요. 미국 FTC 규정이에요.",
-              en: "📌 Even when you receive products for free, please include a **disclosure** (#gifted, #협찬, etc.) in your post—this is required under U.S. FTC rules."
+              ko: "📌 협찬받은 제품을 소개하는 게시물에는 **협찬 표기**(#협찬, #ad 등)를 꼭 해주세요. 미국 FTC 규정이에요.",
+              en: "📌 For any post featuring sponsored products, you must include a **sponsorship disclosure** (#협찬, #ad, etc.)—this is required under U.S. FTC rules."
             }
           },
           {
@@ -2375,52 +2375,52 @@ window.GUIDE_CONTENT = {
     ],
     checklist: [
       {
-        id: "seeding-chk-1",
+        id: "sponsorship-chk-1",
         text: {
           ko: "영상 초반에 YAMI를 언급했나요?",
           en: "Did you mention YAMI early in the video?"
         }
       },
       {
-        id: "seeding-chk-2",
+        id: "sponsorship-chk-2",
         text: {
           ko: "YAMI 장점을 1가지 이상 이야기했나요?",
           en: "Did you mention at least one YAMI strength?"
         }
       },
       {
-        id: "seeding-chk-3",
+        id: "sponsorship-chk-3",
         text: {
           ko: "담당자에게 전달받은 본인 $10 쿠폰 코드를 안내했나요?",
           en: "Did you mention your own $10 coupon code (sent to you by us)?"
         }
       },
       {
-        id: "seeding-chk-4",
+        id: "sponsorship-chk-4",
         text: {
           ko: "Yami 배송 상품으로 주문했나요?",
           en: "Did you order items Fulfilled by Yami?"
         }
       },
       {
-        id: "seeding-chk-5",
+        id: "sponsorship-chk-5",
         text: {
           ko: "초안을 보내 확인을 받았나요?",
           en: "Did you send your draft and get it approved?"
         }
       },
       {
-        id: "seeding-chk-6",
+        id: "sponsorship-chk-6",
         text: {
           ko: "@yamibuy_kr를 콜라보레이터로 태그할 준비가 됐나요?",
           en: "Are you ready to tag @yamibuy_kr as a Collab?"
         }
       },
       {
-        id: "seeding-chk-7",
+        id: "sponsorship-chk-7",
         text: {
-          ko: "협찬 표기를 넣었나요?",
-          en: "Did you add a disclosure (#gifted)?"
+          ko: "협찬 표기(#협찬, #ad)를 넣었나요?",
+          en: "Did you add a sponsorship disclosure (#협찬, #ad)?"
         }
       }
     ],

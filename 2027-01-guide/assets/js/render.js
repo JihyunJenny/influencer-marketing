@@ -217,7 +217,7 @@
 
   function getCategory(id) {
     if (id === "campaign" && data.campaign) return data.campaign;
-    if (id === "seeding" && data.seeding) return data.seeding;
+    if (id === "sponsorship" && data.sponsorship) return data.sponsorship;
     for (var i = 0; i < data.categories.length; i++) {
       if (data.categories[i].id === id) return data.categories[i];
     }
@@ -663,7 +663,7 @@
       card.appendChild(sub);
     }
 
-    /* Optional Numbered Steps (e.g., Seeding 6 Must-Dos) */
+    /* Optional Numbered Steps (e.g., Sponsorship 6 Must-Dos) */
     if (sec.numberedSteps && sec.numberedSteps.length > 0) {
       var ol = el("ol", "guide-steps");
       sec.numberedSteps.forEach(function (step, idx) {
@@ -813,13 +813,13 @@
     return card;
   }
 
-  /* ---------- Render Standalone Part 1 Checklist (Seeding Page) ---------- */
-  function renderSeedingChecklist(seedingData) {
-    var sec = el("section", "checklist-section is-seeding-checklist");
-    sec.id = "seeding-checklist";
+  /* ---------- Render Standalone Part 1 Checklist (Sponsorship Page) ---------- */
+  function renderSponsorshipChecklist(sponsorshipData) {
+    var sec = el("section", "checklist-section is-sponsorship-checklist");
+    sec.id = "sponsorship-checklist";
 
     var card = el("div", "checklist-card");
-    var items = seedingData.checklist || [];
+    var items = sponsorshipData.checklist || [];
     var totalReq = items.length;
 
     function countChecked() {
@@ -858,11 +858,11 @@
 
     card.appendChild(el("p", "checklist-sub", escapeHtml(t(data.ui.checklistSubtitle))));
 
-    var readyBanner = el("div", "seeding-ready-banner");
+    var readyBanner = el("div", "sponsorship-ready-banner");
     readyBanner.hidden = true;
     readyBanner.appendChild(el("span", "ready-upload-icon", "&#10003;"));
     readyBanner.appendChild(
-      el("div", "ready-upload-copy", "<strong>" + escapeHtml(t(seedingData.checklistReadyMessage)) + "</strong>")
+      el("div", "ready-upload-copy", "<strong>" + escapeHtml(t(sponsorshipData.checklistReadyMessage)) + "</strong>")
     );
 
     function updateProgress() {
@@ -1486,8 +1486,8 @@
         part: "part-1"
       });
     }
-    if (category.isSeeding && category.checklist && category.checklist.length > 0) {
-      part1Entries.push({ id: "seeding-checklist", label: t(data.ui.checklistTitle), part: "part-1" });
+    if (category.isSponsorship && category.checklist && category.checklist.length > 0) {
+      part1Entries.push({ id: "sponsorship-checklist", label: t(data.ui.checklistTitle), part: "part-1" });
     }
     addJumpGroup(t(part1TabPair), part1Entries);
 
@@ -1496,7 +1496,7 @@
     });
     addJumpGroup(t(part2TabPair), part2Entries);
 
-    if (!category.isSeeding) {
+    if (!category.isSponsorship) {
       addJumpGroup(t(data.ui.checklistTitle), [
         { id: "checklist", label: t(data.ui.checklistTitle), part: "part-2" }
       ]);
@@ -1556,8 +1556,8 @@
         partKp.appendChild(el("p", "key-point-text", formatInline(category.keyPoint)));
         part1.appendChild(partKp);
       }
-      if (category.isSeeding && category.checklist && category.checklist.length > 0) {
-        part1.appendChild(renderSeedingChecklist(category));
+      if (category.isSponsorship && category.checklist && category.checklist.length > 0) {
+        part1.appendChild(renderSponsorshipChecklist(category));
       }
     } else {
       var soonCard = el("div", "coming-soon-card");
@@ -1658,8 +1658,8 @@
     });
     main.appendChild(part2);
 
-    /* Pre-Upload Checklist (hidden on seeding page, which has its own Part 1 checklist) */
-    if (!category.isSeeding) {
+    /* Pre-Upload Checklist (hidden on sponsorship page, which has its own Part 1 checklist) */
+    if (!category.isSponsorship) {
       main.appendChild(renderChecklist(category));
     }
 

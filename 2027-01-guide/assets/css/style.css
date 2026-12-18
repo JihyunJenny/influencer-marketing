@@ -1332,7 +1332,7 @@ button {
   width: 100%;
 }
 
-/* Seeding Page: Embedded Gallery Row, Callout Notes, Part 2 Optional Notice & Ready Banner */
+/* Sponsorship Page: Embedded Gallery Row, Callout Notes, Part 2 Optional Notice & Ready Banner */
 .table-wrap.is-gallery-table-wrap {
   overflow-x: visible;
 }
@@ -1402,11 +1402,11 @@ button {
   color: #0c4a6e;
 }
 
-.checklist-section.is-seeding-checklist {
+.checklist-section.is-sponsorship-checklist {
   margin-top: 18px;
 }
 
-.seeding-ready-banner {
+.sponsorship-ready-banner {
   display: flex;
   align-items: center;
   gap: 11px;
@@ -1423,16 +1423,16 @@ button {
   transition: opacity 0.26s ease, transform 0.26s ease;
 }
 
-.seeding-ready-banner[hidden] {
+.sponsorship-ready-banner[hidden] {
   display: none;
 }
 
-.seeding-ready-banner.is-visible {
+.sponsorship-ready-banner.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
 
-/* Shared $10 Coupon Conditions Box (Common Guide ④ & Seeding Must-Do #3) */
+/* Shared $10 Coupon Conditions Box (Common Guide ④ & Sponsorship Must-Do #3) */
 .coupon-conditions-box {
   margin-top: 14px;
   padding: 14px 16px;
