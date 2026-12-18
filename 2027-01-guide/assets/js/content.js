@@ -28,8 +28,8 @@ window.GUIDE_CONTENT = {
       en: "STEP 1 Film & Upload Your Video"
     },
     step1Subtitle: {
-      ko: "아래에서 배정받은 카테고리 선택",
-      en: "Choose your assigned category below"
+      ko: "아래에서 배정받은 카테고리 선택 · 업로드 전 초안 전달",
+      en: "Pick your assigned category below · Send your draft before uploading"
     },
     step2Title: {
       ko: "STEP 2 내 링크로 추가 수익",
@@ -165,6 +165,10 @@ window.GUIDE_CONTENT = {
     checklistSubtitle: {
       ko: "촬영과 편집을 마친 뒤 업로드 전에 빠진 항목이 없는지 체크해 주세요.",
       en: "Before uploading, check off every item to make sure nothing is missing."
+    },
+    checklistTopRequiredGroup: {
+      ko: "기본 필수 확인 (영상 길이 · 초안 · 태그)",
+      en: "Required basics (Length · Draft · Collab tag)"
     },
     checklistPart1Group: {
       ko: "Part 1 · 카테고리 핵심 포인트",
@@ -2148,13 +2152,75 @@ window.GUIDE_CONTENT = {
     },
     groundRule: {
       title: {
-        ko: "🗣️ 기본 원칙: 한국어 콘텐츠",
-        en: "🗣️ Ground rule: Korean-language content"
+        ko: "🗣️ 기본 원칙",
+        en: "🗣️ Ground rules"
       },
-      bullets: [
+      blocks: [
         {
-          ko: "모든 영상은 **한국어로 말하는 콘텐츠**여야 합니다. (멘트, 내레이션 모두 한국어) **자막은 영어 가능합니다!**",
-          en: "Every video must be **Korean**-speaking content (all talking and narration in **Korean**). **English captions are welcome!**"
+          heading: {
+            ko: "1) 한국어 콘텐츠",
+            en: "1) Korean-language content"
+          },
+          bullets: [
+            {
+              ko: "모든 영상은 **한국어로 말하는 콘텐츠**여야 합니다. (멘트, 내레이션 모두 한국어) **자막은 영어 가능합니다!**",
+              en: "Every video must be **Korean**-speaking content (all talking and narration in **Korean**). **English captions are welcome!**"
+            }
+          ]
+        },
+        {
+          heading: {
+            ko: "2) 영상 길이",
+            en: "2) Video length"
+          },
+          bullets: [
+            {
+              ko: "영상은 **최소 30초 이상**으로 제작해 주세요.",
+              en: "Please make your video **at least 30 seconds long**."
+            },
+            {
+              ko: "20초 미만의 짧은 영상은 제품과 YAMI의 장점을 충분히 전달하기 어려워요. 가이드의 필수 항목(언박싱, 왜 YAMI인지, 앱 & 쿠폰 안내)을 모두 담으려면 30초 이상이 필요해요.",
+              en: "Short videos under 20 seconds make it hard to fully show both the product and YAMI's strengths. You need at least 30 seconds to fit all required guide elements (unboxing, why YAMI, and the app & coupon walkthrough)."
+            }
+          ]
+        },
+        {
+          heading: {
+            ko: "3) 진행 프로세스",
+            en: "3) Upload process"
+          },
+          timeline: [
+            {
+              stage: {
+                ko: "① 업로드 전",
+                en: "① Before upload"
+              },
+              detail: {
+                ko: "**초안(편집본) 전달**: 업로드 전에 담당자에게 초안을 먼저 보내주세요. 확인 후 업로드를 진행해 주세요.",
+                en: "**Send your draft (edited cut)**: Send your draft to your Yami contact before uploading, and upload once it's approved."
+              }
+            },
+            {
+              stage: {
+                ko: "② 업로드 시",
+                en: "② When uploading"
+              },
+              detail: {
+                ko: "**YAMI 한국어 계정 콜라보레이터 태그**: 인스타그램 업로드 시 [YAMI_KR_HANDLE] 계정을 콜라보레이터(Collab)로 태그해 주세요.",
+                en: "**Instagram Collab (collaborator) tag for YAMI's Korean account**: When uploading to Instagram, add [YAMI_KR_HANDLE] with the Instagram Collab (collaborator) tag."
+              }
+            },
+            {
+              stage: {
+                ko: "③ 업로드 7일 후",
+                en: "③ 7 days after upload"
+              },
+              detail: {
+                ko: "**성과 공유**: 업로드 7일 후 **좋아요 · 조회수 · 댓글 · 저장 수**를 담당자에게 공유해 주세요. (캡처 이미지 가능)",
+                en: "**Performance report**: 7 days after uploading, share your **likes · views · comments · saves** with your Yami contact. (Screenshots are fine.)"
+              }
+            }
+          ]
         }
       ]
     },
@@ -2383,6 +2449,29 @@ window.GUIDE_CONTENT = {
             en: "Joining is optional—if you'd like to participate, please complete your sign-up **by January 31**. 👉 **[Creator Program Sign-Up Guide](affiliate.html)**"
           }
         ]
+      }
+    ],
+    topChecklist: [
+      {
+        id: "common-top-1",
+        text: {
+          ko: "영상 길이가 30초 이상인가요?",
+          en: "Is your video at least 30 seconds long?"
+        }
+      },
+      {
+        id: "common-top-2",
+        text: {
+          ko: "담당자에게 초안을 전달하고 확인을 받았나요?",
+          en: "Did you send your draft and get it approved?"
+        }
+      },
+      {
+        id: "common-top-3",
+        text: {
+          ko: "업로드할 때 [YAMI_KR_HANDLE] 계정을 콜라보레이터로 태그할 준비가 됐나요?",
+          en: "Are you ready to tag [YAMI_KR_HANDLE] as a Collab when you upload?"
+        }
       }
     ],
     checklist: [

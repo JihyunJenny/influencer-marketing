@@ -655,7 +655,10 @@
 
     var card = el("div", "checklist-card");
 
-    var requiredItems = (category.checklist || []).concat(data.common.checklist || []);
+    var topReqItems = data.common.topChecklist || [];
+    var requiredItems = topReqItems
+      .concat(category.checklist || [])
+      .concat(data.common.checklist || []);
     var optionalItems = data.common.optionalChecklist || [];
     var totalReq = requiredItems.length;
 
@@ -794,6 +797,7 @@
     var part1GroupTitle = category.isCampaign
       ? data.ui.checklistCampaignGroup
       : data.ui.checklistPart1Group;
+    renderGroup(data.ui.checklistTopRequiredGroup, topReqItems, false);
     renderGroup(part1GroupTitle, category.checklist, false);
     renderGroup(data.ui.checklistPart2Group, data.common.checklist, false);
     renderGroup(data.ui.checklistOptionalGroup, optionalItems, true);
@@ -1032,16 +1036,18 @@
       main.appendChild(kp);
     }
 
-    if (aff.checklist && aff.checklist.length > 0) {
+    var affTopItems = data.common.topChecklist || [];
+    var affAllChecklist = affTopItems.concat(aff.checklist || []);
+    if (affAllChecklist.length > 0) {
       var chkSec = el("section", "checklist-section");
       chkSec.id = "checklist";
       var chkCard = el("div", "checklist-card");
-      var total = aff.checklist.length;
+      var total = affAllChecklist.length;
 
       function countAffChecked() {
         var n = 0;
-        for (var i = 0; i < aff.checklist.length; i++) {
-          if (state.checks[aff.checklist[i].id]) n++;
+        for (var i = 0; i < affAllChecklist.length; i++) {
+          if (state.checks[affAllChecklist[i].id]) n++;
         }
         return n;
       }
@@ -1070,7 +1076,7 @@
       chkCard.appendChild(el("p", "checklist-sub", escapeHtml(t(data.ui.checklistSubtitle))));
 
       var cUl = el("ul", "checklist-items");
-      aff.checklist.forEach(function (item) {
+      affAllChecklist.forEach(function (item) {
         var checked = !!state.checks[item.id];
         var li = el("li", "checklist-item" + (checked ? " is-checked" : ""));
         var label = document.createElement("label");
@@ -1301,11 +1307,45 @@
       var gr = el("div", "ground-rule-box");
       gr.id = "common-ground-rule";
       gr.appendChild(el("h3", "ground-rule-title", escapeHtml(t(data.common.groundRule.title))));
-      var grUl = el("ul", "guide-list");
-      data.common.groundRule.bullets.forEach(function (b) {
-        grUl.appendChild(el("li", "", formatInline(b)));
-      });
-      gr.appendChild(grUl);
+
+      if (data.common.groundRule.blocks && data.common.groundRule.blocks.length > 0) {
+        data.common.groundRule.blocks.forEach(function (blk) {
+          var bEl = el("div", "ground-rule-block");
+          if (blk.heading) {
+            bEl.appendChild(el("h4", "ground-rule-subhead", escapeHtml(t(blk.heading))));
+          }
+          if (blk.bullets && blk.bullets.length > 0) {
+            var bUl = el("ul", "guide-list");
+            blk.bullets.forEach(function (b) {
+              bUl.appendChild(el("li", "", formatInline(b)));
+            });
+            bEl.appendChild(bUl);
+          }
+          if (blk.timeline && blk.timeline.length > 0) {
+            var pTimeline = el("div", "process-timeline");
+            blk.timeline.forEach(function (step, idx) {
+              if (idx > 0) {
+                var arr = el("div", "process-arrow", "&rarr;");
+                arr.setAttribute("aria-hidden", "true");
+                pTimeline.appendChild(arr);
+              }
+              var pStep = el("div", "process-step");
+              pStep.appendChild(el("div", "process-stage", escapeHtml(t(step.stage))));
+              pStep.appendChild(el("div", "process-detail", formatInline(step.detail)));
+              pTimeline.appendChild(pStep);
+            });
+            bEl.appendChild(pTimeline);
+          }
+          gr.appendChild(bEl);
+        });
+      } else if (data.common.groundRule.bullets) {
+        var grUl = el("ul", "guide-list");
+        data.common.groundRule.bullets.forEach(function (b) {
+          grUl.appendChild(el("li", "", formatInline(b)));
+        });
+        gr.appendChild(grUl);
+      }
+
       part2.appendChild(gr);
     }
 

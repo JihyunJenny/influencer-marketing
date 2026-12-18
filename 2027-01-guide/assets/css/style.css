@@ -1233,6 +1233,66 @@ button {
   gap: 8px;
 }
 
+.ground-rule-block + .ground-rule-block {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--accent-border);
+}
+
+.ground-rule-subhead {
+  margin: 0 0 8px;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+/* 3-Step Upload Process Timeline (vertical on mobile, horizontal on desktop) */
+.process-timeline {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  align-items: stretch;
+  margin-top: 10px;
+}
+
+.process-step {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 13px;
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  border: 1px solid var(--accent-border);
+}
+
+.process-stage {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.process-detail {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.process-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-dark);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1;
+  transform: rotate(90deg);
+}
+
 /* Highlighted Placeholder Tokens */
 .placeholder-token {
   display: inline-block;
@@ -1817,6 +1877,16 @@ button {
   .ready-upload-card {
     flex-direction: row;
     align-items: center;
+  }
+
+  .process-timeline {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 8px;
+    align-items: stretch;
+  }
+
+  .process-arrow {
+    transform: none;
   }
 
   .guide-card {
