@@ -2223,6 +2223,210 @@ window.GUIDE_CONTENT = {
   },
 
   /* ========================================================================
+     GIFTED (FREE SEEDING) COLLAB GUIDE (seeding.html — Direct link only, noindex)
+     ======================================================================== */
+  seeding: {
+    id: "seeding",
+    isSeeding: true,
+    href: "seeding.html",
+    status: "ready",
+    title: {
+      ko: "🎁 무가 시딩 가이드",
+      en: "🎁 Gifted Collab Guide"
+    },
+    part1Heading: {
+      ko: "🎁 무가 시딩 가이드",
+      en: "🎁 Gifted Collab Guide"
+    },
+    part1Tab: {
+      ko: "Part 1 · 무가 시딩 가이드",
+      en: "Part 1 · Gifted Collab Guide"
+    },
+    part2Tab: {
+      ko: "Part 2 · 참고 가이드 (선택)",
+      en: "Part 2 · Reference Guide (Optional)"
+    },
+    part2Title: {
+      ko: "참고 가이드 (선택)",
+      en: "Reference Guide (Optional)"
+    },
+    part2Notice: {
+      ko: "💡 아래 내용은 **참고용**이에요. 무가 시딩에서 꼭 지켜주실 부분은 Part 1의 6가지뿐이에요. 더 좋은 영상을 만들고 싶을 때 참고해 주세요.",
+      en: "💡 Everything below is **for reference only**. For gifted collabs, the only must-dos are the 6 items in Part 1. Use this if you'd like ideas for an even better video."
+    },
+    intro: {
+      ko: "YAMI 제품을 받아 소개해 주시는 **무가 시딩 협업**이에요. 부담 갖지 마시고 평소 스타일대로 자연스럽게 소개해 주세요! 꼭 지켜주실 부분은 아래 **6가지**뿐이에요.",
+      en: "This is a **gifted collab** where you receive YAMI products to feature in your content. No pressure—just share them naturally in your usual style! The only must-dos are the **6 items** below."
+    },
+    sections: [
+      {
+        id: "seeding-process",
+        title: {
+          ko: "진행 순서",
+          en: "How It Works"
+        },
+        table: {
+          headers: [
+            { ko: "단계", en: "Step" },
+            { ko: "내용", en: "Details" }
+          ],
+          rows: [
+            [
+              { ko: "① 제품 사전 협의", en: "① Products agreed in advance" },
+              {
+                ko: "담당자가 추천 제품을 먼저 제안드려요. 수락해 주시면 협업이 진행돼요.",
+                en: "Your Yami contact will suggest recommended products first. Once you accept, the gifted collab begins."
+              }
+            ],
+            {
+              cells: [
+                { ko: "② Yami 배송 상품으로 주문", en: "② Order items Fulfilled by Yami" },
+                {
+                  ko: "주문할 때 꼭 **Yami 배송(Fulfilled by Yami)** 상품을 선택해 주세요. 개인 셀러 상품은 배송이 오래 걸려요.",
+                  en: "When ordering, be sure to choose items **Fulfilled by Yami**. Items from individual sellers take much longer to ship."
+                }
+              ],
+              embedFbyGallery: true
+            },
+            [
+              { ko: "③ 촬영", en: "③ Filming" },
+              {
+                ko: "평소 스타일대로 자유롭게 촬영해 주세요.",
+                en: "Film freely in your usual style."
+              }
+            ],
+            [
+              { ko: "④ 초안 컨펌", en: "④ Draft approval" },
+              {
+                ko: "업로드 전에 담당자에게 초안을 보내 확인을 받아주세요.",
+                en: "Send your draft to your Yami contact for approval before uploading."
+              }
+            ],
+            [
+              { ko: "⑤ 업로드", en: "⑤ Upload" },
+              {
+                ko: "업로드할 때 @yamibuy_kr 계정을 **콜라보레이터로 태그**해 주세요.",
+                en: "When uploading, **tag @yamibuy_kr as a Collab** (collaborator)."
+              }
+            ],
+            [
+              { ko: "⑥ 결과 공유", en: "⑥ Share results" },
+              {
+                ko: "업로드 **7일 후** 좋아요 · 조회수 · 댓글 · 저장 수를 공유해 주세요.",
+                en: "**7 days after upload**, share your likes · views · comments · saves."
+              }
+            ]
+          ]
+        }
+      },
+      {
+        id: "seeding-must-dos",
+        title: {
+          ko: "꼭 지켜주세요 (6가지)",
+          en: "6 Must-Dos"
+        },
+        numberedSteps: [
+          {
+            ko: "**영상 초반에 YAMI 언급:** 영상 앞부분에서 YAMI를 언급해 주세요. (예: \"YAMI에서 주문한 ~\")",
+            en: "**Mention YAMI early in the video:** Mention YAMI near the start of your video (e.g., \"I ordered this from YAMI...\")."
+          },
+          {
+            ko: "**YAMI 장점 1가지 이상:** 가격 경쟁력, 빠른 배송, 한국 제품 셀렉션 중 **1가지 이상** 자연스럽게 이야기해 주세요.",
+            en: "**At least 1 YAMI strength:** Naturally mention **at least one** of YAMI's strengths—competitive pricing, fast shipping, or our Korean product selection."
+          },
+          {
+            ko: "**쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**(전달받은 코드 또는 **KOREA**)을 안내해 주세요.",
+            en: "**Mention the coupon code:** Share the **$10 new-customer coupon** (your personal code or **KOREA**) for first orders on the YAMI app."
+          },
+          {
+            ko: "**초안 컨펌:** 업로드 전에 초안을 보내 확인을 받아주세요.",
+            en: "**Draft approval:** Send your draft for approval before uploading."
+          },
+          {
+            ko: "**콜라보 태그:** 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그해 주세요.",
+            en: "**Collab tag:** Tag @yamibuy_kr as a Collab (collaborator) when you upload."
+          },
+          {
+            ko: "**7일 후 결과 공유:** 좋아요 · 조회수 · 댓글 · 저장 수를 공유해 주세요. (캡처 가능)",
+            en: "**Share results after 7 days:** Share your likes · views · comments · saves (screenshots are fine)."
+          }
+        ],
+        notes: [
+          {
+            tone: "pin",
+            text: {
+              ko: "📌 제품을 무료로 받으신 경우에도 게시물에 **협찬 표기**(#협찬, #gifted 등)를 해주세요. 미국 FTC 규정이에요.",
+              en: "📌 Even when you receive products for free, please include a **disclosure** (#gifted, #협찬, etc.) in your post—this is required under U.S. FTC rules."
+            }
+          },
+          {
+            tone: "tip",
+            text: {
+              ko: "💡 더 좋은 영상을 만들고 싶다면 **Part 2 · 참고 가이드**를 참고해 주세요. (선택)",
+              en: "💡 Want ideas for an even better video? Check out **Part 2 · Reference Guide** below. (Optional)"
+            }
+          }
+        ]
+      }
+    ],
+    checklist: [
+      {
+        id: "seeding-chk-1",
+        text: {
+          ko: "영상 초반에 YAMI를 언급했나요?",
+          en: "Did you mention YAMI early in the video?"
+        }
+      },
+      {
+        id: "seeding-chk-2",
+        text: {
+          ko: "YAMI 장점을 1가지 이상 이야기했나요?",
+          en: "Did you mention at least one YAMI strength?"
+        }
+      },
+      {
+        id: "seeding-chk-3",
+        text: {
+          ko: "$10 쿠폰 코드를 안내했나요?",
+          en: "Did you mention the $10 coupon code?"
+        }
+      },
+      {
+        id: "seeding-chk-4",
+        text: {
+          ko: "Yami 배송 상품으로 주문했나요?",
+          en: "Did you order items Fulfilled by Yami?"
+        }
+      },
+      {
+        id: "seeding-chk-5",
+        text: {
+          ko: "초안을 보내 확인을 받았나요?",
+          en: "Did you send your draft and get it approved?"
+        }
+      },
+      {
+        id: "seeding-chk-6",
+        text: {
+          ko: "@yamibuy_kr를 콜라보레이터로 태그할 준비가 됐나요?",
+          en: "Are you ready to tag @yamibuy_kr as a Collab?"
+        }
+      },
+      {
+        id: "seeding-chk-7",
+        text: {
+          ko: "협찬 표기를 넣었나요?",
+          en: "Did you add a disclosure (#gifted)?"
+        }
+      }
+    ],
+    checklistReadyMessage: {
+      ko: "업로드 준비 완료! 7일 후 결과 공유도 잊지 말아주세요 🙌",
+      en: "Ready to upload! Don't forget to share your results after 7 days 🙌"
+    }
+  },
+
+  /* ========================================================================
      PART 2 — COMMON GUIDE (Defined ONCE, rendered into every page: ①–⑥)
      ======================================================================== */
   common: {

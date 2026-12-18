@@ -1332,6 +1332,106 @@ button {
   width: 100%;
 }
 
+/* Seeding Page: Embedded Gallery Row, Callout Notes, Part 2 Optional Notice & Ready Banner */
+.table-wrap.is-gallery-table-wrap {
+  overflow-x: visible;
+}
+
+.guide-table.has-embedded-gallery {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.guide-table.has-embedded-gallery th:first-child,
+.guide-table.has-embedded-gallery tbody td:first-child {
+  width: 34%;
+}
+
+.guide-table.has-embedded-gallery .table-gallery-row td.table-gallery-cell {
+  width: 100%;
+  padding: 12px;
+  background: var(--surface);
+  font-weight: 400;
+}
+
+.table-gallery-cell .fby-gallery {
+  margin-top: 0;
+}
+
+.section-notes {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.section-note-box {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--border-strong);
+}
+
+.section-note-box.is-pin {
+  background: #fffbeb;
+  border-color: #fde68a;
+  border-left-color: #f59e0b;
+  color: #78350f;
+}
+
+.section-note-box.is-tip {
+  background: #f0f9ff;
+  border-color: #bae6fd;
+  border-left-color: #0284c7;
+  color: #0c4a6e;
+}
+
+.part2-optional-notice {
+  margin: 10px 0 12px;
+  padding: 13px 15px;
+  border-radius: var(--radius-md);
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-left: 4px solid #0284c7;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #0c4a6e;
+}
+
+.checklist-section.is-seeding-checklist {
+  margin-top: 18px;
+}
+
+.seeding-ready-banner {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  margin-top: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius-lg);
+  background: #ecfdf5;
+  border: 1.5px solid #86efac;
+  color: #14532d;
+  box-shadow: var(--shadow-sm);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.26s ease, transform 0.26s ease;
+}
+
+.seeding-ready-banner[hidden] {
+  display: none;
+}
+
+.seeding-ready-banner.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .img-lightbox {
   position: fixed;
   inset: 0;

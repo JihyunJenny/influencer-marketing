@@ -215,10 +215,42 @@
 
   function getCategory(id) {
     if (id === "campaign" && data.campaign) return data.campaign;
+    if (id === "seeding" && data.seeding) return data.seeding;
     for (var i = 0; i < data.categories.length; i++) {
       if (data.categories[i].id === id) return data.categories[i];
     }
     return null;
+  }
+
+  function getSharedFbyGallery() {
+    if (!data.common || !data.common.groundRule || !data.common.groundRule.blocks) return null;
+    for (var i = 0; i < data.common.groundRule.blocks.length; i++) {
+      if (data.common.groundRule.blocks[i].imageGallery) {
+        return data.common.groundRule.blocks[i].imageGallery;
+      }
+    }
+    return null;
+  }
+
+  function createFbyGallery(imageGallery) {
+    if (!imageGallery) return null;
+    var gWrap = el("div", "fby-gallery");
+    if (data.ui.tapToZoomHint) {
+      gWrap.appendChild(el("p", "fby-gallery-hint", escapeHtml(t(data.ui.tapToZoomHint))));
+    }
+    if (imageGallery.phone && imageGallery.phone.length > 0) {
+      var phoneTrack = el("div", "fby-phone-grid");
+      imageGallery.phone.forEach(function (item) {
+        phoneTrack.appendChild(createLightboxFigure(item, "fby-shot-card is-phone"));
+      });
+      gWrap.appendChild(phoneTrack);
+    }
+    if (imageGallery.desktop) {
+      var pcWrap = el("div", "fby-pc-wrap");
+      pcWrap.appendChild(createLightboxFigure(imageGallery.desktop, "fby-shot-card is-desktop"));
+      gWrap.appendChild(pcWrap);
+    }
+    return gWrap;
   }
 
   /* ---------- Render Landing Page ---------- */
@@ -597,10 +629,35 @@
       card.appendChild(sub);
     }
 
+    /* Optional Numbered Steps (e.g., Seeding 6 Must-Dos) */
+    if (sec.numberedSteps && sec.numberedSteps.length > 0) {
+      var ol = el("ol", "guide-steps");
+      sec.numberedSteps.forEach(function (step, idx) {
+        var li = el("li", "guide-step-item");
+        li.appendChild(el("span", "guide-step-num", String(idx + 1)));
+        li.appendChild(el("div", "guide-step-body", formatInline(step)));
+        ol.appendChild(li);
+      });
+      card.appendChild(ol);
+    }
+
+    /* Optional Callout Notes (e.g., FTC disclosure & Part 2 reference tip) */
+    if (sec.notes && sec.notes.length > 0) {
+      var notesWrap = el("div", "section-notes");
+      sec.notes.forEach(function (note) {
+        var toneClass = note.tone ? " is-" + note.tone : "";
+        notesWrap.appendChild(el("div", "section-note-box" + toneClass, formatInline(note.text)));
+      });
+      card.appendChild(notesWrap);
+    }
+
     /* Optional Feature Table */
     if (sec.table) {
-      var wrap = el("div", "table-wrap");
-      var table = el("table", "guide-table");
+      var hasEmbeddedGallery = sec.table.rows.some(function (row) {
+        return !Array.isArray(row) && row && row.embedFbyGallery;
+      });
+      var wrap = el("div", "table-wrap" + (hasEmbeddedGallery ? " is-gallery-table-wrap" : ""));
+      var table = el("table", "guide-table" + (hasEmbeddedGallery ? " has-embedded-gallery" : ""));
       var thead = el("thead");
       var headTr = el("tr");
       sec.table.headers.forEach(function (h) {
@@ -611,11 +668,25 @@
 
       var tbody = el("tbody");
       sec.table.rows.forEach(function (row) {
+        var cells = Array.isArray(row) ? row : (row && row.cells ? row.cells : []);
         var tr = el("tr");
-        row.forEach(function (cell) {
+        cells.forEach(function (cell) {
           tr.appendChild(el("td", "", formatInline(cell)));
         });
         tbody.appendChild(tr);
+
+        if (!Array.isArray(row) && row && row.embedFbyGallery) {
+          var sharedGal = getSharedFbyGallery();
+          if (sharedGal) {
+            var galTr = el("tr", "table-gallery-row");
+            var galTd = document.createElement("td");
+            galTd.colSpan = sec.table.headers.length;
+            galTd.className = "table-gallery-cell";
+            galTd.appendChild(createFbyGallery(sharedGal));
+            galTr.appendChild(galTd);
+            tbody.appendChild(galTr);
+          }
+        }
       });
       table.appendChild(tbody);
       wrap.appendChild(table);
@@ -692,6 +763,115 @@
     }
 
     return card;
+  }
+
+  /* ---------- Render Standalone Part 1 Checklist (Seeding Page) ---------- */
+  function renderSeedingChecklist(seedingData) {
+    var sec = el("section", "checklist-section is-seeding-checklist");
+    sec.id = "seeding-checklist";
+
+    var card = el("div", "checklist-card");
+    var items = seedingData.checklist || [];
+    var totalReq = items.length;
+
+    function countChecked() {
+      var n = 0;
+      for (var i = 0; i < items.length; i++) {
+        if (state.checks[items[i].id]) n++;
+      }
+      return n;
+    }
+
+    var head = el("div", "checklist-head");
+    head.appendChild(el("h2", "", escapeHtml(t(data.ui.checklistTitle))));
+
+    var controls = el("div", "checklist-controls");
+    var progressBadge = el("span", "checklist-progress");
+    controls.appendChild(progressBadge);
+
+    var resetBtn = el("button", "checklist-reset", escapeHtml(t(data.ui.checklistReset)));
+    resetBtn.type = "button";
+    resetBtn.addEventListener("click", function () {
+      state.checks = {};
+      saveChecks();
+      render();
+    });
+    controls.appendChild(resetBtn);
+    head.appendChild(controls);
+    card.appendChild(head);
+
+    var barTrack = el("div", "checklist-bar-track");
+    barTrack.setAttribute("role", "progressbar");
+    barTrack.setAttribute("aria-valuemin", "0");
+    barTrack.setAttribute("aria-valuemax", String(totalReq));
+    var barFill = el("div", "checklist-bar-fill");
+    barTrack.appendChild(barFill);
+    card.appendChild(barTrack);
+
+    card.appendChild(el("p", "checklist-sub", escapeHtml(t(data.ui.checklistSubtitle))));
+
+    var readyBanner = el("div", "seeding-ready-banner");
+    readyBanner.hidden = true;
+    readyBanner.appendChild(el("span", "ready-upload-icon", "&#10003;"));
+    readyBanner.appendChild(
+      el("div", "ready-upload-copy", "<strong>" + escapeHtml(t(seedingData.checklistReadyMessage)) + "</strong>")
+    );
+
+    function updateProgress() {
+      var done = countChecked();
+      var pct = totalReq > 0 ? Math.round((done / totalReq) * 100) : 0;
+      var allDone = totalReq > 0 && done === totalReq;
+
+      barFill.style.width = pct + "%";
+      barFill.classList.toggle("is-done", allDone);
+      barTrack.setAttribute("aria-valuenow", String(done));
+
+      progressBadge.classList.toggle("is-done", allDone);
+      if (allDone) {
+        progressBadge.textContent =
+          "✓ " + t(data.ui.checklistDoneLabel) + " (" + done + " / " + totalReq + ")";
+      } else {
+        progressBadge.textContent =
+          t(data.ui.checklistRequiredLabel) + " " + done + " / " + totalReq;
+      }
+
+      if (allDone) {
+        readyBanner.hidden = false;
+        window.requestAnimationFrame(function () {
+          readyBanner.classList.add("is-visible");
+        });
+      } else {
+        readyBanner.classList.remove("is-visible");
+        readyBanner.hidden = true;
+      }
+    }
+
+    var ul = el("ul", "checklist-items");
+    items.forEach(function (item) {
+      var checked = !!state.checks[item.id];
+      var li = el("li", "checklist-item" + (checked ? " is-checked" : ""));
+      var label = document.createElement("label");
+      var cb = document.createElement("input");
+      cb.type = "checkbox";
+      cb.checked = checked;
+      cb.addEventListener("change", function () {
+        state.checks[item.id] = cb.checked;
+        li.classList.toggle("is-checked", cb.checked);
+        saveChecks();
+        updateProgress();
+      });
+      label.appendChild(cb);
+      label.appendChild(el("span", "checklist-text", formatInline(item.text)));
+      li.appendChild(label);
+      ul.appendChild(li);
+    });
+    card.appendChild(ul);
+
+    updateProgress();
+
+    sec.appendChild(card);
+    sec.appendChild(readyBanner);
+    return sec;
   }
 
   /* ---------- Render Pre-Upload Checklist ---------- */
@@ -1184,7 +1364,10 @@
     var tabs = el("div", "part-tabs");
     tabs.setAttribute("role", "tablist");
 
-    var part1TabPair = category.isCampaign ? data.ui.part1CampaignTab : data.ui.part1Tab;
+    var part1TabPair = category.part1Tab
+      ? category.part1Tab
+      : (category.isCampaign ? data.ui.part1CampaignTab : data.ui.part1Tab);
+    var part2TabPair = category.part2Tab ? category.part2Tab : data.ui.part2Tab;
     var tab1 = el(
       "button",
       "part-tab" + (state.activePart === "part-1" ? " is-active" : ""),
@@ -1202,7 +1385,7 @@
     var tab2 = el(
       "button",
       "part-tab" + (state.activePart === "part-2" ? " is-active" : ""),
-      escapeHtml(t(data.ui.part2Tab))
+      escapeHtml(t(part2TabPair))
     );
     tab2.type = "button";
     tab2.setAttribute("role", "tab");
@@ -1255,16 +1438,21 @@
         part: "part-1"
       });
     }
+    if (category.isSeeding && category.checklist && category.checklist.length > 0) {
+      part1Entries.push({ id: "seeding-checklist", label: t(data.ui.checklistTitle), part: "part-1" });
+    }
     addJumpGroup(t(part1TabPair), part1Entries);
 
     var part2Entries = data.common.sections.map(function (s) {
       return { id: s.id, label: t(s.title), part: "part-2" };
     });
-    addJumpGroup(t(data.ui.part2Tab), part2Entries);
+    addJumpGroup(t(part2TabPair), part2Entries);
 
-    addJumpGroup(t(data.ui.checklistTitle), [
-      { id: "checklist", label: t(data.ui.checklistTitle), part: "part-2" }
-    ]);
+    if (!category.isSeeding) {
+      addJumpGroup(t(data.ui.checklistTitle), [
+        { id: "checklist", label: t(data.ui.checklistTitle), part: "part-2" }
+      ]);
+    }
 
     function closeJumpMenu() {
       state.jumpOpen = false;
@@ -1320,6 +1508,9 @@
         partKp.appendChild(el("p", "key-point-text", formatInline(category.keyPoint)));
         part1.appendChild(partKp);
       }
+      if (category.isSeeding && category.checklist && category.checklist.length > 0) {
+        part1.appendChild(renderSeedingChecklist(category));
+      }
     } else {
       var soonCard = el("div", "coming-soon-card");
       soonCard.appendChild(
@@ -1344,7 +1535,12 @@
 
     var p2Head = el("div", "part-header");
     p2Head.appendChild(el("span", "part-eyebrow is-part2", escapeHtml(t(data.ui.part2Label))));
-    p2Head.appendChild(el("h2", "part-title", escapeHtml(t(data.ui.part2Title))));
+    p2Head.appendChild(
+      el("h2", "part-title", escapeHtml(t(category.part2Title ? category.part2Title : data.ui.part2Title)))
+    );
+    if (category.part2Notice) {
+      p2Head.appendChild(el("div", "part2-optional-notice", formatInline(category.part2Notice)));
+    }
     p2Head.appendChild(el("p", "part-intro", formatInline(data.common.intro)));
     part2.appendChild(p2Head);
 
@@ -1394,23 +1590,7 @@
             bEl.appendChild(pTimeline);
           }
           if (blk.imageGallery) {
-            var gWrap = el("div", "fby-gallery");
-            if (data.ui.tapToZoomHint) {
-              gWrap.appendChild(el("p", "fby-gallery-hint", escapeHtml(t(data.ui.tapToZoomHint))));
-            }
-            if (blk.imageGallery.phone && blk.imageGallery.phone.length > 0) {
-              var phoneTrack = el("div", "fby-phone-grid");
-              blk.imageGallery.phone.forEach(function (item) {
-                phoneTrack.appendChild(createLightboxFigure(item, "fby-shot-card is-phone"));
-              });
-              gWrap.appendChild(phoneTrack);
-            }
-            if (blk.imageGallery.desktop) {
-              var pcWrap = el("div", "fby-pc-wrap");
-              pcWrap.appendChild(createLightboxFigure(blk.imageGallery.desktop, "fby-shot-card is-desktop"));
-              gWrap.appendChild(pcWrap);
-            }
-            bEl.appendChild(gWrap);
+            bEl.appendChild(createFbyGallery(blk.imageGallery));
           }
           gr.appendChild(bEl);
         });
@@ -1430,8 +1610,10 @@
     });
     main.appendChild(part2);
 
-    /* Pre-Upload Checklist */
-    main.appendChild(renderChecklist(category));
+    /* Pre-Upload Checklist (hidden on seeding page, which has its own Part 1 checklist) */
+    if (!category.isSeeding) {
+      main.appendChild(renderChecklist(category));
+    }
 
     frag.appendChild(main);
     frag.appendChild(createFooter());
