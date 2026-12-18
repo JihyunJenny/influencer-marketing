@@ -2175,12 +2175,20 @@ window.GUIDE_CONTENT = {
           },
           bullets: [
             {
-              ko: "영상은 **최소 30초 이상**으로 제작해 주세요.",
-              en: "Please make your video **at least 30 seconds long**."
+              ko: "영상은 **30초 이상 ~ 1분 미만**으로 제작해 주세요.",
+              en: "Keep your video **between 30 seconds and 1 minute**."
             },
             {
-              ko: "20초 미만의 짧은 영상은 제품과 YAMI의 장점을 충분히 전달하기 어려워요. 가이드의 필수 항목(언박싱, 왜 YAMI인지, 앱 & 쿠폰 안내)을 모두 담으려면 30초 이상이 필요해요.",
-              en: "Short videos under 20 seconds make it hard to fully show both the product and YAMI's strengths. You need at least 30 seconds to fit all required guide elements (unboxing, why YAMI, and the app & coupon walkthrough)."
+              ko: "20초 미만의 짧은 영상은 제품과 YAMI의 장점을 충분히 전달하기 어려워요. 필수 항목(언박싱, 왜 YAMI인지, 앱 & 쿠폰 안내)을 모두 담으려면 30초 이상이 필요해요.",
+              en: "Videos under 20 seconds make it hard to fully show both the product and YAMI's strengths. You need at least 30 seconds to fit all the required elements (unboxing, why YAMI, and the app & coupon walkthrough)."
+            },
+            {
+              ko: "반대로 1분 이상으로 길어지면 시청자가 마지막 쿠폰 코드까지 보지 않고 넘어갈 수 있어요.",
+              en: "But if it runs 1 minute or longer, viewers may drop off before the coupon code at the end."
+            },
+            {
+              ko: "⚠️ **30초를 넘는 영상은 반드시 영상 초반에 \"영상 끝까지 보면 $10 쿠폰 코드 있어요\"를 멘트나 자막으로 알려주세요.** (공통 가이드 ② 참고)",
+              en: "⚠️ **If your video is longer than 30 seconds, you must say at the start, by voice or caption, that a $10 coupon code is coming at the end (\"Watch till the end for a $10 coupon code!\").** (See common guide ②.)"
             }
           ]
         },
@@ -2527,8 +2535,8 @@ window.GUIDE_CONTENT = {
       {
         id: "common-top-1",
         text: {
-          ko: "영상 길이가 30초 이상인가요?",
-          en: "Is your video at least 30 seconds long?"
+          ko: "영상 길이가 30초 이상 ~ 1분 미만인가요? (30초를 넘으면 초반에 '끝까지 보면 $10 쿠폰' 안내를 넣었나요?)",
+          en: "Is your video between 30 seconds and 1 minute? (If it's over 30 seconds, did you add the \"watch till the end for a $10 coupon\" hook at the start?)"
         }
       },
       {
