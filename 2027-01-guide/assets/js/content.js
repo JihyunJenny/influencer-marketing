@@ -2335,8 +2335,11 @@ window.GUIDE_CONTENT = {
             en: "**At least 1 YAMI strength:** Naturally mention **at least one** of YAMI's strengths—competitive pricing, fast shipping, or our Korean product selection."
           },
           {
-            ko: "**쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**을 안내해 주세요. 쿠폰 코드는 **크리에이터마다 다르게 발급**되며, **담당자가 개별로 전달**드려요. 전달받은 **본인 코드**를 사용해 주세요.",
-            en: "**Mention the coupon code:** Tell viewers about the **$10 new-customer coupon** for their first order in the YAMI app. Each creator gets **their own code**, which **we'll send you individually**. Please use **your own code**."
+            text: {
+              ko: "**쿠폰 코드 언급:** YAMI 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**을 안내해 주세요. 쿠폰 코드는 **크리에이터마다 다르게 발급**되며, **담당자가 개별로 전달**드려요. 전달받은 **본인 코드**를 사용해 주세요.",
+              en: "**Mention the coupon code:** Tell viewers about the **$10 new-customer coupon** for their first YAMI order. Each creator gets **their own code**, which **we'll send you individually**. Please use **your own code**."
+            },
+            embedCouponConditions: true
           },
           {
             ko: "**초안 컨펌:** 업로드 전에 초안을 보내 확인을 받아주세요.",
@@ -2585,6 +2588,42 @@ window.GUIDE_CONTENT = {
         }
       ]
     },
+    couponConditions: {
+      title: {
+        ko: "🎟️ $10 신규 고객 쿠폰 사용 조건",
+        en: "🎟️ $10 new-customer coupon: conditions"
+      },
+      bullets: [
+        {
+          ko: "**대상:** YAMI에서 처음 주문하는 **신규 고객**, **첫 주문 1회**",
+          en: "**Who:** **New customers** placing their **first YAMI order** (one-time use)"
+        },
+        {
+          ko: "**사용처:** **YAMI 앱 · 웹 모두 사용 가능**",
+          en: "**Where:** Works in **both the YAMI app and on the web**"
+        },
+        {
+          ko: "**사용기한:** 쿠폰마다 다르며, **코드 발급 시 함께 안내**드려요.",
+          en: "**Valid until:** Varies by coupon; **we'll tell you when we send your code**"
+        },
+        {
+          ko: "**최소 주문 금액:** **$10 이상** 구매 시 사용 가능",
+          en: "**Minimum order:** **$10 or more**"
+        },
+        {
+          ko: "**중복 사용:** 다른 쿠폰과 **중복 사용 불가**",
+          en: "**Stacking:** **Can't be combined** with other coupons"
+        },
+        {
+          ko: "쿠폰 코드는 **크리에이터마다 다르게 발급**돼요. 담당자에게 전달받은 본인 코드를 안내해 주세요.",
+          en: "Each creator gets **their own code**. Please mention the code we sent you."
+        }
+      ],
+      brandingAddendum: {
+        ko: "※ **앱 브랜딩** 캠페인은 Part 1의 '앱 전용 쿠폰' 안내를 따라주세요.",
+        en: "※ For the **App Branding** campaign, please follow the app-only coupon guide in Part 1."
+      }
+    },
     sections: [
       {
         id: "common-unboxing",
@@ -2760,7 +2799,8 @@ window.GUIDE_CONTENT = {
             ko: "**$10 신규 쿠폰 등록 방법을 앱 화면으로 보여주세요.** 신규 고객은 쿠폰 입력 방법을 잘 몰라요. 레퍼런스처럼 쿠폰 코드를 입력하는 과정을 화면 녹화로 보여주시면 쿠폰 사용률이 크게 올라갑니다.",
             en: "**Show how to redeem the $10 new-user coupon in the app.** First-time shoppers often don't know where to enter a code. A quick screen recording of typing in the coupon code—just like in the reference—significantly boosts redemption."
           }
-        ]
+        ],
+        embedCouponConditions: true
       },
       {
         id: "common-comment-event",

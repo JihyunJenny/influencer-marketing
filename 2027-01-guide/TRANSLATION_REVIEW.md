@@ -534,7 +534,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 23 | `title` | 꼭 지켜주세요 (6가지) | 6 Must-Dos |
 | 24 | `item` | **영상 초반에 YAMI 언급:** 영상 앞부분에서 YAMI를 언급해 주세요. (예: "YAMI에서 주문한 ~") | **Mention YAMI early in the video:** Mention YAMI near the start of your video (e.g., "I ordered this from YAMI..."). |
 | 25 | `item` | **YAMI 장점 1가지 이상:** 가격 경쟁력, 빠른 배송, 한국 제품 셀렉션 중 **1가지 이상** 자연스럽게 이야기해 주세요. | **At least 1 YAMI strength:** Naturally mention **at least one** of YAMI's strengths—competitive pricing, fast shipping, or our Korean product selection. |
-| 26 | `item` | **쿠폰 코드 언급:** YAMI 앱 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**을 안내해 주세요. 쿠폰 코드는 **크리에이터마다 다르게 발급**되며, **담당자가 개별로 전달**드려요. 전달받은 **본인 코드**를 사용해 주세요. | **Mention the coupon code:** Tell viewers about the **$10 new-customer coupon** for their first order in the YAMI app. Each creator gets **their own code**, which **we'll send you individually**. Please use **your own code**. |
+| 26 | `text` | **쿠폰 코드 언급:** YAMI 첫 주문 시 사용할 수 있는 **$10 신규 고객 쿠폰**을 안내해 주세요. 쿠폰 코드는 **크리에이터마다 다르게 발급**되며, **담당자가 개별로 전달**드려요. 전달받은 **본인 코드**를 사용해 주세요. | **Mention the coupon code:** Tell viewers about the **$10 new-customer coupon** for their first YAMI order. Each creator gets **their own code**, which **we'll send you individually**. Please use **your own code**. |
 | 27 | `item` | **초안 컨펌:** 업로드 전에 초안을 보내 확인을 받아주세요. | **Draft approval:** Send your draft for approval before uploading. |
 | 28 | `item` | **콜라보 태그:** 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그해 주세요. | **Collab tag:** Tag @yamibuy_kr as a Collab (collaborator) when you upload. |
 | 29 | `item` | **7일 후 결과 공유:** 좋아요 · 조회수 · 댓글 · 저장 수를 공유해 주세요. (캡처 가능) | **Share results after 7 days:** Share your likes · views · comments · saves (screenshots are fine). |
@@ -549,7 +549,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 38 | `text` | 협찬 표기를 넣었나요? | Did you add a disclosure (#gifted)? |
 | 39 | `checklistReadyMessage` | 업로드 준비 완료! 7일 후 결과 공유도 잊지 말아주세요 🙌 | Ready to upload! Don't forget to share your results after 7 days 🙌 |
 
-## 7. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (85 strings)
+## 7. Part 2 — 공통 가이드 (Common Guide, shared on all pages) (93 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -584,58 +584,66 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 29 | `alt` | YAMI 모바일 웹 카테고리 화면에서 'Fulfilled by Yami' 토글을 켜는 위치 (유아용품 예시) | YAMI mobile web category page highlighting the 'Fulfilled by Yami' toggle (baby products example) |
 | 30 | `caption` | PC | Desktop |
 | 31 | `alt` | YAMI PC 웹 왼쪽 사이드바 'Yami Services'에서 'Fulfilled by Yami'에 체크하는 위치 | YAMI desktop web left sidebar under 'Yami Services' highlighting the 'Fulfilled by Yami' checkbox |
-| 32 | `title` | ① YAMI 언박싱 | ① YAMI Unboxing |
-| 33 | `videoNote` | 3개 레퍼런스의 언박싱 부분만 편집 | Edited unboxing segments from 3 references |
-| 34 | `item` | 구매한 제품을 **YAMI 박스에서 꺼내며** 보여주세요. | Show the products you bought **as you take them out of the YAMI box**. |
-| 35 | `item` | 영상 구성: **아주 짧은 훅(Hook)으로 시작 → 영상 시작 10초 이내에 YAMI 언박싱**. | Video structure: **Start with a super short hook → begin the YAMI unboxing within the first 10 seconds**. |
-| 36 | `item` | 레퍼런스를 참고해 YAMI 박스를 시각적으로 더 매력적으로 보여주세요. | Check the reference video for ways to make the YAMI box look visually appealing on camera. |
-| 37 | `time` | 0–3초 | 0–3s |
-| 38 | `label` | 0–3초 훅 | 0–3s Hook |
-| 39 | `time` | ~10초 | ~10s |
-| 40 | `label` | ~10초 YAMI 언박싱 시작 | ~10s YAMI unboxing starts |
-| 41 | `time` | 본론 | Main |
-| 42 | `label` | 제품 & 플랫폼 소개 | Product & platform intro |
-| 43 | `time` | 엔딩 | Ending |
-| 44 | `label` | 엔딩: 쿠폰 코드 | Ending: Coupon code |
-| 45 | `title` | ② 영상을 끝까지 보게 하는 장치 | ② Keeping Viewers Watching to the End |
-| 46 | `videoNote` | 2개 레퍼런스 | 2 references |
-| 47 | `item` | 영상 초반에 **"영상 끝까지 보면 $10 쿠폰 코드 있어요"**를 멘트나 자막으로 알려주고, **마지막에 쿠폰 코드를 공개**해 주세요. | Near the beginning of your video, say or show on screen **"Watch till the end for a $10 coupon code!"** and **reveal the coupon code at the end**. |
-| 48 | `item` | 이유: **총 시청 시간**이 영상 성과에 직접 영향을 줍니다. | Why: **Total watch time** directly impacts how well your video performs. |
-| 49 | `title` | ③ 왜 YAMI에서 사야 하나요? | ③ Why Buy on YAMI? |
-| 50 | `videoNote` | 2개 레퍼런스 | 2 references |
-| 51 | `label` | 레퍼런스 1 | Reference 1 |
-| 52 | `label` | 레퍼런스 2 | Reference 2 |
-| 53 | `lead` | 미국에는 쇼핑 플랫폼이 정말 많아요. 그중 **왜 YAMI에서 사야 하는지**를 영상 속에 자연스럽게 녹여주세요. | There are so many shopping platforms in the U.S. Naturally weave into your video **why shoppers should choose YAMI**. |
-| 54 | `item` | **가격 경쟁력:** 소개하는 제품이 Amazon 등 다른 플랫폼보다 저렴하다면 꼭 강조해 주세요. (촬영 시점에 실제 가격을 확인한 뒤 언급해 주세요.) | **Competitive pricing:** If the featured product is cheaper than on Amazon or other platforms, be sure to highlight it. (Please verify the actual price at the time of filming before mentioning it.) |
-| 55 | `item` | **빠른 배송:** 미국 전 지역 배송. 특히 **LA·NJ 인근 일부 지역은 오전 10:30 이전 주문 시 1일 배송(One-day delivery)**을 받을 수 있어요. | **Fast shipping:** Nationwide U.S. delivery—and **select areas near LA and NJ get one-day delivery on orders placed before 10:30 AM**. |
-| 56 | `item` | **다양한 셀렉션:** 배정받은 카테고리에서 YAMI만의 폭넓은 상품 구성을 보여주세요. (예: 맘 & 베이비 카테고리에는 미국에서 구하기 어려운 **한국·일본 제품**이 경쟁력 있는 가격으로 많이 있어요.) | **Wide product selection:** Showcase YAMI's broad assortment in your assigned category. (For example, the Mom & Baby category carries a huge range of hard-to-find **Korean and Japanese products** in the U.S. at competitive prices.) |
-| 57 | `heading` | 제품 vs 플랫폼의 균형 | Balancing Product vs. Platform |
-| 58 | `item` | 시청자가 제품을 사고 싶어지도록 **제품의 핵심 기능**은 꼭 보여주세요. | Definitely showcase the **product's key features** so viewers want to buy it. |
-| 59 | `item` | 하지만 **제품만 강조하지 마세요. 메인 하이라이트는 YAMI 플랫폼입니다.** | However, **don't focus only on the product—the main highlight is the YAMI platform.** |
-| 60 | `item` | 예시: 레퍼런스 영상 속 크리에이터는 아기를 위한 **깨끗한 성분**이라는 제품 특징을 보여주는 데서 그치지 않고, **YAMI에서 쇼핑하는 것을 좋아하는 이유**(경쟁력 있는 가격, 미국에서 구하기 어려운 한국 육아용품의 다양한 셀렉션)도 함께 이야기해요. | Example: The creator in the reference video doesn't stop at highlighting the product's **clean ingredients** for babies—they also share **why they love shopping on YAMI** (competitive prices and a wide product selection of Korean baby items that are hard to find in the U.S.). |
-| 61 | `title` | ④ YAMI 앱 쇼핑 경험 | ④ YAMI App Shopping Experience |
-| 62 | `videoNote` | 여러 레퍼런스 합본 | Compilation of multiple references |
-| 63 | `item` | 웹보다 **앱의 UI/UX가 훨씬 편리**해서, 다양한 상품을 더 쉽게 둘러볼 수 있어요. 첫 구매를 **YAMI 앱**으로 하도록 자연스럽게 안내해 주세요. | The **app's UI/UX is much smoother** than the website, making it far easier to browse all kinds of items. Naturally guide viewers to make their first purchase on the **YAMI app**. |
-| 64 | `item` | 앱 화면은 **영상 초반(언박싱과 함께)** 또는 **영상 마지막**에 넣어주세요. | Include the app screen clip **early in the video (alongside the unboxing)** or **at the end**. |
-| 65 | `item` | **검색 키워드를 화면에 보여주세요.** 소개한 제품을 찾을 때 실제로 사용한 검색어를 보여주거나, 추천하고 싶은 카테고리를 선택해 주요 제품을 보여주세요. (정확한 키워드를 알려주면 시청자가 제품을 훨씬 쉽게 찾을 수 있어요.) | **Show the search keywords on screen.** Display the exact search term you used to find the featured product, or open a category you want to recommend and scroll through top picks. (Giving exact keywords makes it much easier for viewers to find the item.) |
-| 66 | `item` | **$10 신규 쿠폰 등록 방법을 앱 화면으로 보여주세요.** 신규 고객은 쿠폰 입력 방법을 잘 몰라요. 레퍼런스처럼 쿠폰 코드를 입력하는 과정을 화면 녹화로 보여주시면 쿠폰 사용률이 크게 올라갑니다. | **Show how to redeem the $10 new-user coupon in the app.** First-time shoppers often don't know where to enter a code. A quick screen recording of typing in the coupon code—just like in the reference—significantly boosts redemption. |
-| 67 | `title` | ⑤ 댓글 이벤트를 하시는 경우 | ⑤ Running a Comment Event |
-| 68 | `item` | 참여(Engagement)를 높이고 싶다면, **댓글을 남기면 구매 링크를 DM으로 보내주는** 방식(Comment-to-DM 자동화)을 활용해 보세요. | If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link. |
-| 69 | `item` | 이때 DM으로 **내 크리에이터 링크**를 보내면, 그 링크로 **쿠폰 없이** 구매한 주문에서 **커미션**을 받을 수 있어요. (예: Beauty & Personal Care 신규 고객 10%, 기존 고객 4% / **$10 쿠폰을 사용한 주문은 커미션 제외**) | If you send **your creator link** in that DM, you'll earn a **commission** on orders placed through that link **without a coupon**. (For example, Beauty & Personal Care: 10% for new customers, 4% for returning customers / **orders using the $10 coupon are excluded from commission**.) |
-| 70 | `item` | 가입 방법, 커미션율, 지급 방식은 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)**에서 확인해 주세요. | Check out the 👉 **[Creator Program Sign-Up Guide](affiliate.html)** for how to join, commission rates, and payout details. |
-| 71 | `title` | ⑥ 스토리에 내 링크 공유하기 | ⑥ Share Your Link in Your Story |
-| 72 | `item` | 영상을 업로드한 뒤 **스토리에 공유하면서 링크 스티커로 내 크리에이터 링크**를 걸어주세요. **프로필 바이오링크(Link in bio)**에 걸어두는 것도 좋아요. | After uploading your video, **share it to your Story and add your creator link with a Story link sticker**. Putting it in your **link in bio** is a great idea too. |
-| 73 | `item` | **쿠폰 없이 내 링크로 구매한 주문**에서 크리에이터는 커미션을 받을 수 있어요. (영상 속 **$10 쿠폰 안내는 그대로 유지**해 주세요.) | You earn commission on **orders placed through your link without a coupon**. (Please **keep featuring the $10 coupon code in your video as usual**.) |
-| 74 | `item` | 가입은 선택이며, 원하시는 분은 **1월 31일까지** 가입을 완료해 주세요. 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)** | Joining is optional—if you'd like to participate, please complete your sign-up **by January 31**. 👉 **[Creator Program Sign-Up Guide](affiliate.html)** |
-| 75 | `text` | 영상 길이가 30초 이상 ~ 1분 미만인가요? (30초를 넘으면 초반에 '끝까지 보면 $10 쿠폰' 안내를 넣었나요?) | Is your video between 30 seconds and 1 minute? (If it's over 30 seconds, did you add the "watch till the end for a $10 coupon" hook at the start?) |
-| 76 | `text` | Yami 배송(Fulfilled by Yami) 상품으로 구매했나요? | Did you buy items Fulfilled by Yami? |
-| 77 | `text` | 담당자에게 초안을 전달하고 확인을 받았나요? | Did you send your draft and get it approved? |
-| 78 | `text` | 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag @yamibuy_kr as a Collab when you upload? |
-| 79 | `text` | 영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만) | Is all speaking in the video in Korean? (English only as EN captions) |
-| 80 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
-| 81 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
-| 82 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
-| 83 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
-| 84 | `text` | [선택] 댓글 이벤트를 한다면, DM으로 보낼 내 링크를 설정했나요? | [Optional] If you're running a comment event, did you set up your link for the DMs? |
-| 85 | `text` | [선택] 크리에이터 프로그램에 가입했다면, 스토리에 내 링크를 공유했나요? | [Optional] If you joined the Creator Program, did you share your link in your Story? |
+| 32 | `title` | 🎟️ $10 신규 고객 쿠폰 사용 조건 | 🎟️ $10 new-customer coupon: conditions |
+| 33 | `item` | **대상:** YAMI에서 처음 주문하는 **신규 고객**, **첫 주문 1회** | **Who:** **New customers** placing their **first YAMI order** (one-time use) |
+| 34 | `item` | **사용처:** **YAMI 앱 · 웹 모두 사용 가능** | **Where:** Works in **both the YAMI app and on the web** |
+| 35 | `item` | **사용기한:** 쿠폰마다 다르며, **코드 발급 시 함께 안내**드려요. | **Valid until:** Varies by coupon; **we'll tell you when we send your code** |
+| 36 | `item` | **최소 주문 금액:** **$10 이상** 구매 시 사용 가능 | **Minimum order:** **$10 or more** |
+| 37 | `item` | **중복 사용:** 다른 쿠폰과 **중복 사용 불가** | **Stacking:** **Can't be combined** with other coupons |
+| 38 | `item` | 쿠폰 코드는 **크리에이터마다 다르게 발급**돼요. 담당자에게 전달받은 본인 코드를 안내해 주세요. | Each creator gets **their own code**. Please mention the code we sent you. |
+| 39 | `brandingAddendum` | ※ **앱 브랜딩** 캠페인은 Part 1의 '앱 전용 쿠폰' 안내를 따라주세요. | ※ For the **App Branding** campaign, please follow the app-only coupon guide in Part 1. |
+| 40 | `title` | ① YAMI 언박싱 | ① YAMI Unboxing |
+| 41 | `videoNote` | 3개 레퍼런스의 언박싱 부분만 편집 | Edited unboxing segments from 3 references |
+| 42 | `item` | 구매한 제품을 **YAMI 박스에서 꺼내며** 보여주세요. | Show the products you bought **as you take them out of the YAMI box**. |
+| 43 | `item` | 영상 구성: **아주 짧은 훅(Hook)으로 시작 → 영상 시작 10초 이내에 YAMI 언박싱**. | Video structure: **Start with a super short hook → begin the YAMI unboxing within the first 10 seconds**. |
+| 44 | `item` | 레퍼런스를 참고해 YAMI 박스를 시각적으로 더 매력적으로 보여주세요. | Check the reference video for ways to make the YAMI box look visually appealing on camera. |
+| 45 | `time` | 0–3초 | 0–3s |
+| 46 | `label` | 0–3초 훅 | 0–3s Hook |
+| 47 | `time` | ~10초 | ~10s |
+| 48 | `label` | ~10초 YAMI 언박싱 시작 | ~10s YAMI unboxing starts |
+| 49 | `time` | 본론 | Main |
+| 50 | `label` | 제품 & 플랫폼 소개 | Product & platform intro |
+| 51 | `time` | 엔딩 | Ending |
+| 52 | `label` | 엔딩: 쿠폰 코드 | Ending: Coupon code |
+| 53 | `title` | ② 영상을 끝까지 보게 하는 장치 | ② Keeping Viewers Watching to the End |
+| 54 | `videoNote` | 2개 레퍼런스 | 2 references |
+| 55 | `item` | 영상 초반에 **"영상 끝까지 보면 $10 쿠폰 코드 있어요"**를 멘트나 자막으로 알려주고, **마지막에 쿠폰 코드를 공개**해 주세요. | Near the beginning of your video, say or show on screen **"Watch till the end for a $10 coupon code!"** and **reveal the coupon code at the end**. |
+| 56 | `item` | 이유: **총 시청 시간**이 영상 성과에 직접 영향을 줍니다. | Why: **Total watch time** directly impacts how well your video performs. |
+| 57 | `title` | ③ 왜 YAMI에서 사야 하나요? | ③ Why Buy on YAMI? |
+| 58 | `videoNote` | 2개 레퍼런스 | 2 references |
+| 59 | `label` | 레퍼런스 1 | Reference 1 |
+| 60 | `label` | 레퍼런스 2 | Reference 2 |
+| 61 | `lead` | 미국에는 쇼핑 플랫폼이 정말 많아요. 그중 **왜 YAMI에서 사야 하는지**를 영상 속에 자연스럽게 녹여주세요. | There are so many shopping platforms in the U.S. Naturally weave into your video **why shoppers should choose YAMI**. |
+| 62 | `item` | **가격 경쟁력:** 소개하는 제품이 Amazon 등 다른 플랫폼보다 저렴하다면 꼭 강조해 주세요. (촬영 시점에 실제 가격을 확인한 뒤 언급해 주세요.) | **Competitive pricing:** If the featured product is cheaper than on Amazon or other platforms, be sure to highlight it. (Please verify the actual price at the time of filming before mentioning it.) |
+| 63 | `item` | **빠른 배송:** 미국 전 지역 배송. 특히 **LA·NJ 인근 일부 지역은 오전 10:30 이전 주문 시 1일 배송(One-day delivery)**을 받을 수 있어요. | **Fast shipping:** Nationwide U.S. delivery—and **select areas near LA and NJ get one-day delivery on orders placed before 10:30 AM**. |
+| 64 | `item` | **다양한 셀렉션:** 배정받은 카테고리에서 YAMI만의 폭넓은 상품 구성을 보여주세요. (예: 맘 & 베이비 카테고리에는 미국에서 구하기 어려운 **한국·일본 제품**이 경쟁력 있는 가격으로 많이 있어요.) | **Wide product selection:** Showcase YAMI's broad assortment in your assigned category. (For example, the Mom & Baby category carries a huge range of hard-to-find **Korean and Japanese products** in the U.S. at competitive prices.) |
+| 65 | `heading` | 제품 vs 플랫폼의 균형 | Balancing Product vs. Platform |
+| 66 | `item` | 시청자가 제품을 사고 싶어지도록 **제품의 핵심 기능**은 꼭 보여주세요. | Definitely showcase the **product's key features** so viewers want to buy it. |
+| 67 | `item` | 하지만 **제품만 강조하지 마세요. 메인 하이라이트는 YAMI 플랫폼입니다.** | However, **don't focus only on the product—the main highlight is the YAMI platform.** |
+| 68 | `item` | 예시: 레퍼런스 영상 속 크리에이터는 아기를 위한 **깨끗한 성분**이라는 제품 특징을 보여주는 데서 그치지 않고, **YAMI에서 쇼핑하는 것을 좋아하는 이유**(경쟁력 있는 가격, 미국에서 구하기 어려운 한국 육아용품의 다양한 셀렉션)도 함께 이야기해요. | Example: The creator in the reference video doesn't stop at highlighting the product's **clean ingredients** for babies—they also share **why they love shopping on YAMI** (competitive prices and a wide product selection of Korean baby items that are hard to find in the U.S.). |
+| 69 | `title` | ④ YAMI 앱 쇼핑 경험 | ④ YAMI App Shopping Experience |
+| 70 | `videoNote` | 여러 레퍼런스 합본 | Compilation of multiple references |
+| 71 | `item` | 웹보다 **앱의 UI/UX가 훨씬 편리**해서, 다양한 상품을 더 쉽게 둘러볼 수 있어요. 첫 구매를 **YAMI 앱**으로 하도록 자연스럽게 안내해 주세요. | The **app's UI/UX is much smoother** than the website, making it far easier to browse all kinds of items. Naturally guide viewers to make their first purchase on the **YAMI app**. |
+| 72 | `item` | 앱 화면은 **영상 초반(언박싱과 함께)** 또는 **영상 마지막**에 넣어주세요. | Include the app screen clip **early in the video (alongside the unboxing)** or **at the end**. |
+| 73 | `item` | **검색 키워드를 화면에 보여주세요.** 소개한 제품을 찾을 때 실제로 사용한 검색어를 보여주거나, 추천하고 싶은 카테고리를 선택해 주요 제품을 보여주세요. (정확한 키워드를 알려주면 시청자가 제품을 훨씬 쉽게 찾을 수 있어요.) | **Show the search keywords on screen.** Display the exact search term you used to find the featured product, or open a category you want to recommend and scroll through top picks. (Giving exact keywords makes it much easier for viewers to find the item.) |
+| 74 | `item` | **$10 신규 쿠폰 등록 방법을 앱 화면으로 보여주세요.** 신규 고객은 쿠폰 입력 방법을 잘 몰라요. 레퍼런스처럼 쿠폰 코드를 입력하는 과정을 화면 녹화로 보여주시면 쿠폰 사용률이 크게 올라갑니다. | **Show how to redeem the $10 new-user coupon in the app.** First-time shoppers often don't know where to enter a code. A quick screen recording of typing in the coupon code—just like in the reference—significantly boosts redemption. |
+| 75 | `title` | ⑤ 댓글 이벤트를 하시는 경우 | ⑤ Running a Comment Event |
+| 76 | `item` | 참여(Engagement)를 높이고 싶다면, **댓글을 남기면 구매 링크를 DM으로 보내주는** 방식(Comment-to-DM 자동화)을 활용해 보세요. | If you want to boost engagement, try **Comment-to-DM automation**, where commenting triggers an automatic DM with the shopping link. |
+| 77 | `item` | 이때 DM으로 **내 크리에이터 링크**를 보내면, 그 링크로 **쿠폰 없이** 구매한 주문에서 **커미션**을 받을 수 있어요. (예: Beauty & Personal Care 신규 고객 10%, 기존 고객 4% / **$10 쿠폰을 사용한 주문은 커미션 제외**) | If you send **your creator link** in that DM, you'll earn a **commission** on orders placed through that link **without a coupon**. (For example, Beauty & Personal Care: 10% for new customers, 4% for returning customers / **orders using the $10 coupon are excluded from commission**.) |
+| 78 | `item` | 가입 방법, 커미션율, 지급 방식은 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)**에서 확인해 주세요. | Check out the 👉 **[Creator Program Sign-Up Guide](affiliate.html)** for how to join, commission rates, and payout details. |
+| 79 | `title` | ⑥ 스토리에 내 링크 공유하기 | ⑥ Share Your Link in Your Story |
+| 80 | `item` | 영상을 업로드한 뒤 **스토리에 공유하면서 링크 스티커로 내 크리에이터 링크**를 걸어주세요. **프로필 바이오링크(Link in bio)**에 걸어두는 것도 좋아요. | After uploading your video, **share it to your Story and add your creator link with a Story link sticker**. Putting it in your **link in bio** is a great idea too. |
+| 81 | `item` | **쿠폰 없이 내 링크로 구매한 주문**에서 크리에이터는 커미션을 받을 수 있어요. (영상 속 **$10 쿠폰 안내는 그대로 유지**해 주세요.) | You earn commission on **orders placed through your link without a coupon**. (Please **keep featuring the $10 coupon code in your video as usual**.) |
+| 82 | `item` | 가입은 선택이며, 원하시는 분은 **1월 31일까지** 가입을 완료해 주세요. 👉 **[크리에이터 프로그램 가입 안내](affiliate.html)** | Joining is optional—if you'd like to participate, please complete your sign-up **by January 31**. 👉 **[Creator Program Sign-Up Guide](affiliate.html)** |
+| 83 | `text` | 영상 길이가 30초 이상 ~ 1분 미만인가요? (30초를 넘으면 초반에 '끝까지 보면 $10 쿠폰' 안내를 넣었나요?) | Is your video between 30 seconds and 1 minute? (If it's over 30 seconds, did you add the "watch till the end for a $10 coupon" hook at the start?) |
+| 84 | `text` | Yami 배송(Fulfilled by Yami) 상품으로 구매했나요? | Did you buy items Fulfilled by Yami? |
+| 85 | `text` | 담당자에게 초안을 전달하고 확인을 받았나요? | Did you send your draft and get it approved? |
+| 86 | `text` | 업로드할 때 @yamibuy_kr 계정을 콜라보레이터로 태그할 준비가 됐나요? | Are you ready to tag @yamibuy_kr as a Collab when you upload? |
+| 87 | `text` | 영상 속 멘트를 모두 한국어로 진행했나요? (영어는 EN 자막으로만) | Is all speaking in the video in Korean? (English only as EN captions) |
+| 88 | `text` | [필수] 짧은 훅(0–3초) 후 영상 시작 10초 이내에 YAMI 박스 언박싱이 시작되나요? | [Required] After a short hook (0–3s), does the YAMI box unboxing start within the first 10 seconds? |
+| 89 | `text` | [필수] 초반에 "영상 끝까지 보면 $10 쿠폰 코드 있어요"를 안내하고, 마지막에 쿠폰 코드를 공개했나요? | [Required] Did you mention "Watch till the end for a $10 coupon code!" early on and reveal the code at the end? |
+| 90 | `text` | [필수] 제품 기능과 함께 왜 YAMI에서 사야 하는지(가격 경쟁력, 빠른 배송, 다양한 셀렉션)를 자연스럽게 녹였나요? | [Required] Alongside product features, did you naturally include why to buy on YAMI (pricing, fast shipping, wide product selection)? |
+| 91 | `text` | [필수] YAMI 앱 화면 녹화에 검색 키워드(또는 카테고리 탐색)와 $10 신규 쿠폰 등록 방법이 포함되었나요? | [Required] Does your YAMI app screen recording show the search keywords (or category browsing) and how to apply the $10 new-user coupon? |
+| 92 | `text` | [선택] 댓글 이벤트를 한다면, DM으로 보낼 내 링크를 설정했나요? | [Optional] If you're running a comment event, did you set up your link for the DMs? |
+| 93 | `text` | [선택] 크리에이터 프로그램에 가입했다면, 스토리에 내 링크를 공유했나요? | [Optional] If you joined the Creator Program, did you share your link in your Story? |
 

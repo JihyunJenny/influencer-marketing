@@ -255,6 +255,32 @@
     return gWrap;
   }
 
+  function createCouponConditionsBox(allowBrandingAddendum) {
+    var cc = data.common && data.common.couponConditions;
+    if (!cc) return null;
+    var box = el("div", "coupon-conditions-box");
+    if (cc.title) {
+      box.appendChild(el("h4", "coupon-conditions-title", formatInline(cc.title)));
+    }
+    if (cc.bullets && cc.bullets.length > 0) {
+      var ul = el("ul", "guide-list");
+      cc.bullets.forEach(function (b) {
+        ul.appendChild(el("li", "", formatInline(b)));
+      });
+      box.appendChild(ul);
+    }
+    if (allowBrandingAddendum && pageId === "branding" && cc.brandingAddendum) {
+      var noteP = el("p", "coupon-conditions-addendum");
+      var link = el("a", "inline-link", formatInline(cc.brandingAddendum));
+      link.href = "#br-app-coupon-box";
+      link.setAttribute("data-jump-part", "part-1");
+      link.setAttribute("data-jump-target", "br-app-coupon-box");
+      noteP.appendChild(link);
+      box.appendChild(noteP);
+    }
+    return box;
+  }
+
   /* ---------- Render Landing Page ---------- */
   function renderLanding() {
     document.title = t(data.meta.siteName);
@@ -576,6 +602,12 @@
       card.appendChild(ul);
     }
 
+    /* Optional Shared $10 Coupon Conditions Box (e.g., Common Guide ④) */
+    if (sec.embedCouponConditions) {
+      var ccBox = createCouponConditionsBox(true);
+      if (ccBox) card.appendChild(ccBox);
+    }
+
     /* Optional Reference Video Sub-Cards (each video in its own card with notes) */
     if (sec.refCards && sec.refCards.items && sec.refCards.items.length > 0) {
       if (sec.refCards.heading) {
@@ -637,7 +669,14 @@
       sec.numberedSteps.forEach(function (step, idx) {
         var li = el("li", "guide-step-item");
         li.appendChild(el("span", "guide-step-num", String(idx + 1)));
-        li.appendChild(el("div", "guide-step-body", formatInline(step)));
+        var stepText = step && step.text ? step.text : step;
+        var bodyDiv = el("div", "guide-step-body");
+        bodyDiv.appendChild(el("div", "guide-step-text", formatInline(stepText)));
+        if (step && step.embedCouponConditions) {
+          var stepCcBox = createCouponConditionsBox(false);
+          if (stepCcBox) bodyDiv.appendChild(stepCcBox);
+        }
+        li.appendChild(bodyDiv);
         ol.appendChild(li);
       });
       card.appendChild(ol);
@@ -713,6 +752,7 @@
     /* Optional Highlighted Coupon Box (e.g., Branding > App Branding app-only 1st/2nd order coupons) */
     if (sec.couponBox) {
       var cb = el("div", "coupon-highlight-box");
+      if (sec.id) cb.id = sec.id + "-coupon-box";
       if (sec.couponBox.title) {
         cb.appendChild(el("h4", "coupon-highlight-title", escapeHtml(t(sec.couponBox.title))));
       }
@@ -1771,10 +1811,11 @@
     var jumpLink = e.target && e.target.closest ? e.target.closest("a[data-jump-part]") : null;
     if (jumpLink) {
       var targetPart = jumpLink.getAttribute("data-jump-part");
+      var targetId = jumpLink.getAttribute("data-jump-target") || targetPart;
       if (targetPart) {
         e.preventDefault();
         setActivePart(targetPart);
-        scrollToId(targetPart);
+        scrollToId(targetId);
       }
       return;
     }
