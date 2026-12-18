@@ -210,6 +210,14 @@ window.GUIDE_CONTENT = {
       ko: "초기화",
       en: "Reset"
     },
+    lightboxClose: {
+      ko: "닫기",
+      en: "Close"
+    },
+    tapToZoomHint: {
+      ko: "이미지를 누르면 크게 볼 수 있어요",
+      en: "Tap any image to enlarge"
+    },
     badgeRequired: {
       ko: "[필수]",
       en: "[Required]"
@@ -2301,6 +2309,75 @@ window.GUIDE_CONTENT = {
               }
             }
           ]
+        },
+        {
+          heading: {
+            ko: "4) Yami 배송 상품으로 구매하기",
+            en: "4) Buy items Fulfilled by Yami"
+          },
+          badge: "required",
+          bullets: [
+            {
+              ko: "제품을 구매할 때 반드시 **Yami 배송(Fulfilled by Yami)** 상품을 선택해 주세요. 개인 셀러 상품은 배송이 오래 걸려 촬영 일정이 늦어질 수 있어요.",
+              en: "When you buy products, always choose items **Fulfilled by Yami**. Items from individual sellers can take much longer to arrive and may delay your shoot."
+            },
+            {
+              ko: "**앱:** 검색 결과나 브랜드 페이지에서 **'Yami 배송'**을 켜주세요.",
+              en: "**App:** turn on **'Yami 배송'** on search results or brand pages."
+            },
+            {
+              ko: "**모바일 웹:** **'Fulfilled by Yami'** 토글을 켜주세요.",
+              en: "**Mobile web:** turn on the **'Fulfilled by Yami'** toggle."
+            },
+            {
+              ko: "**PC:** 왼쪽 'Yami Services'에서 **'Fulfilled by Yami'**에 체크해 주세요.",
+              en: "**Desktop:** check **'Fulfilled by Yami'** under 'Yami Services' on the left."
+            }
+          ],
+          imageGallery: {
+            phone: [
+              {
+                src: "assets/img/fby/3_app_search.png",
+                caption: { ko: "앱", en: "App" },
+                alt: {
+                  ko: "YAMI 앱 검색 결과 화면에서 'Yami 배송' 버튼을 누르는 위치",
+                  en: "YAMI app search results screen highlighting the 'Yami 배송' button"
+                }
+              },
+              {
+                src: "assets/img/fby/4_app_brand.png",
+                caption: { ko: "앱", en: "App" },
+                alt: {
+                  ko: "YAMI 앱 브랜드 페이지에서 'Yami 배송' 토글을 켜는 위치",
+                  en: "YAMI app brand page highlighting the 'Yami 배송' toggle"
+                }
+              },
+              {
+                src: "assets/img/fby/1_web_hetras.png",
+                caption: { ko: "모바일 웹", en: "Mobile web" },
+                alt: {
+                  ko: "YAMI 모바일 웹 상품 목록에서 'Fulfilled by Yami' 토글을 켜는 위치 (헤트라스 예시)",
+                  en: "YAMI mobile web product list highlighting the 'Fulfilled by Yami' toggle (Hetras example)"
+                }
+              },
+              {
+                src: "assets/img/fby/2_web_baby.png",
+                caption: { ko: "모바일 웹", en: "Mobile web" },
+                alt: {
+                  ko: "YAMI 모바일 웹 카테고리 화면에서 'Fulfilled by Yami' 토글을 켜는 위치 (유아용품 예시)",
+                  en: "YAMI mobile web category page highlighting the 'Fulfilled by Yami' toggle (baby products example)"
+                }
+              }
+            ],
+            desktop: {
+              src: "assets/img/fby/5_pc_web.png",
+              caption: { ko: "PC", en: "Desktop" },
+              alt: {
+                ko: "YAMI PC 웹 왼쪽 사이드바 'Yami Services'에서 'Fulfilled by Yami'에 체크하는 위치",
+                en: "YAMI desktop web left sidebar under 'Yami Services' highlighting the 'Fulfilled by Yami' checkbox"
+              }
+            }
+          }
         }
       ]
     },
@@ -2537,6 +2614,13 @@ window.GUIDE_CONTENT = {
         text: {
           ko: "영상 길이가 30초 이상 ~ 1분 미만인가요? (30초를 넘으면 초반에 '끝까지 보면 $10 쿠폰' 안내를 넣었나요?)",
           en: "Is your video between 30 seconds and 1 minute? (If it's over 30 seconds, did you add the \"watch till the end for a $10 coupon\" hook at the start?)"
+        }
+      },
+      {
+        id: "common-top-fby",
+        text: {
+          ko: "Yami 배송(Fulfilled by Yami) 상품으로 구매했나요?",
+          en: "Did you buy items Fulfilled by Yami?"
         }
       },
       {
