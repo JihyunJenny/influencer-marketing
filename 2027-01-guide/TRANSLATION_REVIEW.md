@@ -21,7 +21,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 11 | `landingTip` | 모든 카테고리 페이지는 **Part 1 (카테고리 가이드)**과 **Part 2 (공통 가이드)**로 구성되어 있습니다. **카테고리 가이드**에는 해당 카테고리별 추가 요청 사항과 필수 레퍼런스가 담겨 있으며, **공통 가이드**에는 카테고리와 관계없이 모든 콘텐츠에 들어가야 하는 필수 요소를 안내하고 있습니다. | Every category page has two parts: **Part 1 (Category guide)** and **Part 2 (Common guide)**. The **Category guide** covers category-specific requests and required references, while the **Common guide** outlines the must-have elements for every video regardless of category. |
 | 12 | `footer` | 문의: jenny.seo@yamibuy.com | Contact: jenny.seo@yamibuy.com |
 
-## 2. UI Labels & Controls (46 strings)
+## 2. UI Labels & Controls (49 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -65,12 +65,15 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 38 | `checklistReset` | 초기화 | Reset |
 | 39 | `lightboxClose` | 닫기 | Close |
 | 40 | `tapToZoomHint` | 이미지를 누르면 크게 볼 수 있어요 | Tap any image to enlarge |
-| 41 | `badgeRequired` | [필수] | [Required] |
-| 42 | `badgeOptional` | [선택] | [Optional] |
-| 43 | `badgePromo` | [프로모션] | [Promo] |
-| 44 | `langToggleAria` | 언어 전환 (한국어 / 영어) | Switch language (Korean / English) |
-| 45 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
-| 46 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
+| 41 | `giftFilterAll` | 전체 | All |
+| 42 | `giftViewProduct` | 제품 보기 | View product |
+| 43 | `checklistCampaignFirstGroup` | 캠페인 필수 확인 (구매 전 공유 · 할인 안내) | Campaign required first (Pre-purchase approval · Discount) |
+| 44 | `badgeRequired` | [필수] | [Required] |
+| 45 | `badgeOptional` | [선택] | [Optional] |
+| 46 | `badgePromo` | [프로모션] | [Promo] |
+| 47 | `langToggleAria` | 언어 전환 (한국어 / 영어) | Switch language (Korean / English) |
+| 48 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
+| 49 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
 ## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (264 strings)
 
@@ -341,7 +344,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 263 | `text` | 저칼로리·저당 제품을 함께 활용했나요? | Did you include low-calorie or low-sugar products? |
 | 264 | `text` | 비교·대결 같은 재미 요소가 있나요? | Is there a fun element, like a comparison or face-off? |
 
-## 4. Promotional Campaigns (campaign.html — 프로모션 캠페인) (17 strings)
+## 4. Promotional Campaigns (campaign.html — 프로모션 캠페인) (46 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -349,19 +352,48 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 2 | `part1Heading` | 프로모션 캠페인 (예: 설날, 블랙프라이데이) | Promotional Campaigns (e.g., Lunar New Year (Seollal), Black Friday) |
 | 3 | `summary` | 설날, 블랙프라이데이 등 캠페인에 배정된 경우 | If you're assigned to a campaign like Lunar New Year or Black Friday |
 | 4 | `intro` | 설날, 블랙프라이데이처럼 특정 프로모션 캠페인에 배정되셨다면, 영상의 목표는 **"지금 YAMI에서 사야 하는 이유"**를 만들어 캠페인 페이지로 트래픽을 보내는 것이에요. 배정받은 캠페인의 기간과 혜택은 개별 브리프에서 꼭 확인해 주세요. | If you're assigned to a specific promotional campaign like Lunar New Year (Seollal) or Black Friday, the goal of your video is to create a clear **"why buy on YAMI right now"** moment that drives traffic to the campaign page. Be sure to check your individual brief for your assigned campaign's dates and offers. |
-| 5 | `videoNote` | 3개 레퍼런스를 편집 없이 합본 | 3 full references compiled without cuts |
-| 6 | `title` | 1. 프로모션 기간을 정확하게 | 1. State the Promotion Period Clearly |
-| 7 | `item` | 프로모션의 **정확한 기간**(시작일~종료일)을 멘트와 자막으로 명확하게 알려주세요. | Clearly state the **exact promotion period** (start date to end date) both verbally and in on-screen captions. |
-| 8 | `item` | "지금 사야 하는 이유"가 분명해지도록, 기간 한정이라는 점을 강조해 주세요. | Emphasize that it's a limited-time offer so the "reason to buy right now" is unmistakable. |
-| 9 | `title` | 2. 그 시점의 가격으로 쇼핑한 경험 | 2. Your Shopping Experience at Promotional Prices |
-| 10 | `item` | 프로모션 기간의 **경쟁력 있는 가격**으로 구매한 제품과 실제 쇼핑 경험을 보여주세요. | Show the products you bought at **competitive prices** during the promotion period along with your real shopping experience. |
-| 11 | `item` | 앱에서 할인된 가격이 보이는 화면을 함께 보여주면 더 효과적이에요. (공통 가이드 ④) | It's even more effective if you include an app screen clip showing the discounted prices. (Common guide ④) |
-| 12 | `title` | 3. 프로모션 + 제품 + YAMI의 강점 연결 | 3. Connect the Promotion + Product + YAMI's Strengths |
-| 13 | `item` | 프로모션 혜택, 소개하는 제품의 매력, YAMI의 강점(가격 경쟁력, 빠른 배송, 다양한 셀렉션)을 함께 엮어 주세요. (공통 가이드 ③) | Tie together the promotional offer, what makes the product appealing, and YAMI's strengths (competitive pricing, fast shipping, and wide product selection). (Common guide ③) |
-| 14 | `keyPoint` | 정확한 기간 → 그 시점의 가격으로 구매한 경험 → "지금 YAMI에서 사야 하는 이유". | Exact promotion period → shopping experience at those prices → "why buy on YAMI right now." |
-| 15 | `text` | 프로모션의 정확한 기간(시작일~종료일)과 기간 한정 혜택을 멘트와 자막으로 명확히 안내했나요? | Did you clearly state the exact promotion period (start–end dates) and limited-time offer both verbally and in captions? |
-| 16 | `text` | 프로모션 기간의 경쟁력 있는 가격(가능하면 앱 할인 가격 화면 포함)과 실제 쇼핑 경험을 보여줬나요? | Did you show the competitive prices during the promotion period (ideally with an app screen clip of the discounted price) and your shopping experience? |
-| 17 | `text` | 프로모션 혜택 + 제품 매력 + YAMI의 강점(가격, 배송, 셀렉션)을 연결해 "지금 YAMI에서 사야 하는 이유"를 만들었나요? | Did you connect the promotion + product appeal + YAMI's strengths (pricing, shipping, product selection) to create a "why buy on YAMI right now" moment? |
+| 5 | `title` | 🎁 추천 제품 (이 중 1개 선택) | 🎁 Recommended products (pick 1) |
+| 6 | `intro` | 프로모션 캠페인에 배정되셨다면, 아래 **더후 · 오휘 · 설화수 선물 세트**와 **YSL · 프라다 쿠션** 중 **1개를 선택**해 소개해 주세요. 제품을 누르면 YAMI 상세 페이지로 이동해요. | If you're assigned to a promotional campaign, please **choose 1** of the **THE WHOO · O HUI · Sulwhasoo gift sets** or **YSL · PRADA cushions** below to feature. Tap a product to open its YAMI product page. |
+| 7 | `text` | ⚠️ **[필수] 구매 전, 소개할 제품을 반드시 담당자에게 먼저 공유해 주세요.** 담당자 확인 후에 구매를 진행해 주세요. | ⚠️ **[Required] Before you buy, you must tell us which product you'll feature.** Please purchase only after we confirm. |
+| 8 | `title` | 💰 캠페인 기간 할인 안내 | 💰 Campaign discount |
+| 9 | `item` | 추천 제품은 **모두 캠페인 기간 동안 할인**돼요. | **All recommended products will be discounted** during the campaign period. |
+| 10 | `item` | 정확한 할인율은 **캠페인 랜딩 페이지를 전달드릴 때 함께 안내**드려요. | **We'll share the exact discount when we send you the campaign landing page.** |
+| 11 | `item` | 영상에서 **할인 혜택을 꼭 언급**해 주세요. 할인율과 기간은 **담당자가 안내한 내용 그대로** 전달해 주세요. (안내 전에는 임의로 할인율을 말하지 말아주세요.) | **Be sure to mention the discount in your video.** Use the exact discount and dates we give you. (Please don't state a discount before we confirm it.) |
+| 12 | `brand` | 더후 | THE WHOO |
+| 13 | `title` | 비첩 스페셜 에센스 세트 (비첩 얼티메이트 리커버리 유스 세럼) | Bichup Special Essence Set (Ultimate Recovery Youth Serum) |
+| 14 | `title` | 천기단 스페셜 세트 (5종 + 7종) | Cheongidan 5pcs + 7pcs Special Set |
+| 15 | `title` | 비첩 트리트먼트 에센스 스페셜 세트 (단하 에디션) | Bichup Treatment Essence Special Set (Danha Limited Edition) |
+| 16 | `title` | 환유 임페리얼 유스 퍼스트 세럼 세트 | Hwanyu Imperial Youth First Serum Set |
+| 17 | `brand` | 오휘 | O HUI |
+| 18 | `title` | 더 퍼스트 제니춰 3종 스페셜 세트 | The First Geniture 3pcs Special Set |
+| 19 | `title` | 프라임 어드밴서 앰플 세럼 세트 | PRIME ADVANCER Ampoule Serum Set |
+| 20 | `title` | 미라클 모이스처 핑크 배리어 3종 세트 | MIRACLE MOISTURE Pink Barrier 3pcs Set |
+| 21 | `brand` | 설화수 | Sulwhasoo |
+| 22 | `title` | 에센셜 컴포트 데일리 루틴 세트 | Essential Comfort Daily Routine Set |
+| 23 | `title` | 에센셜 퍼스트 케어 7종 스페셜 세트 | Essential First Care 7pcs Special Set |
+| 24 | `title` | 에센셜 퍼밍 크림 EX 세트 | Essential Firming Cream EX Set |
+| 25 | `title` | 자음생 리뉴잉 아이 크림 세트 | Concentrated Ginseng Renewing Eye Cream Set |
+| 26 | `brand` | YSL · 프라다 쿠션 | YSL · PRADA Cushions |
+| 27 | `chipLabel` | YSL·프라다 | YSL·PRADA |
+| 28 | `brand` | 입생로랑 YSL | Yves Saint Laurent (YSL) |
+| 29 | `title` | 투쉬 에클라 글로우 팩트 쿠션 #B10 포슬린 | Touche Eclat Glow-Pact Cushion #B10 Porcelain |
+| 30 | `brand` | 프라다 | PRADA |
+| 31 | `title` | 리빌 메쉬 나일론 쿠션 파운데이션 #LN10 | Reveal Mesh Nylon Cushion Foundation #LN10 |
+| 32 | `videoNote` | 3개 레퍼런스를 편집 없이 합본 | 3 full references compiled without cuts |
+| 33 | `title` | 1. 프로모션 기간을 정확하게 | 1. State the Promotion Period Clearly |
+| 34 | `item` | 프로모션의 **정확한 기간**(시작일~종료일)을 멘트와 자막으로 명확하게 알려주세요. | Clearly state the **exact promotion period** (start date to end date) both verbally and in on-screen captions. |
+| 35 | `item` | "지금 사야 하는 이유"가 분명해지도록, 기간 한정이라는 점을 강조해 주세요. | Emphasize that it's a limited-time offer so the "reason to buy right now" is unmistakable. |
+| 36 | `title` | 2. 그 시점의 가격으로 쇼핑한 경험 | 2. Your Shopping Experience at Promotional Prices |
+| 37 | `item` | 프로모션 기간의 **경쟁력 있는 가격**으로 구매한 제품과 실제 쇼핑 경험을 보여주세요. | Show the products you bought at **competitive prices** during the promotion period along with your real shopping experience. |
+| 38 | `item` | 앱에서 할인된 가격이 보이는 화면을 함께 보여주면 더 효과적이에요. (공통 가이드 ④) | It's even more effective if you include an app screen clip showing the discounted prices. (Common guide ④) |
+| 39 | `title` | 3. 프로모션 + 제품 + YAMI의 강점 연결 | 3. Connect the Promotion + Product + YAMI's Strengths |
+| 40 | `item` | 프로모션 혜택, 소개하는 제품의 매력, YAMI의 강점(가격 경쟁력, 빠른 배송, 다양한 셀렉션)을 함께 엮어 주세요. (공통 가이드 ③) | Tie together the promotional offer, what makes the product appealing, and YAMI's strengths (competitive pricing, fast shipping, and wide product selection). (Common guide ③) |
+| 41 | `keyPoint` | 정확한 기간 → 그 시점의 가격으로 구매한 경험 → "지금 YAMI에서 사야 하는 이유". | Exact promotion period → shopping experience at those prices → "why buy on YAMI right now." |
+| 42 | `text` | 구매 전에 소개할 제품을 담당자에게 공유하고 확인을 받았나요? | Before buying, did you share which product you'll feature and get our confirmation? |
+| 43 | `text` | 담당자가 안내한 캠페인 할인 혜택(할인율·기간)을 영상에서 언급했나요? | Did you mention the campaign discount (rate and dates) we shared in your video? |
+| 44 | `text` | 프로모션의 정확한 기간(시작일~종료일)과 기간 한정 혜택을 멘트와 자막으로 명확히 안내했나요? | Did you clearly state the exact promotion period (start–end dates) and limited-time offer both verbally and in captions? |
+| 45 | `text` | 프로모션 기간의 경쟁력 있는 가격(가능하면 앱 할인 가격 화면 포함)과 실제 쇼핑 경험을 보여줬나요? | Did you show the competitive prices during the promotion period (ideally with an app screen clip of the discounted price) and your shopping experience? |
+| 46 | `text` | 프로모션 혜택 + 제품 매력 + YAMI의 강점(가격, 배송, 셀렉션)을 연결해 "지금 YAMI에서 사야 하는 이유"를 만들었나요? | Did you connect the promotion + product appeal + YAMI's strengths (pricing, shipping, product selection) to create a "why buy on YAMI right now" moment? |
 
 ## 5. Creator Program Sign-Up Guide (affiliate.html — YAMI 크리에이터 프로그램 가입 안내) (137 strings)
 

@@ -218,6 +218,18 @@ window.GUIDE_CONTENT = {
       ko: "이미지를 누르면 크게 볼 수 있어요",
       en: "Tap any image to enlarge"
     },
+    giftFilterAll: {
+      ko: "전체",
+      en: "All"
+    },
+    giftViewProduct: {
+      ko: "제품 보기",
+      en: "View product"
+    },
+    checklistCampaignFirstGroup: {
+      ko: "캠페인 필수 확인 (구매 전 공유 · 할인 안내)",
+      en: "Campaign required first (Pre-purchase approval · Discount)"
+    },
     badgeRequired: {
       ko: "[필수]",
       en: "[Required]"
@@ -1597,6 +1609,189 @@ window.GUIDE_CONTENT = {
       ko: "설날, 블랙프라이데이처럼 특정 프로모션 캠페인에 배정되셨다면, 영상의 목표는 **\"지금 YAMI에서 사야 하는 이유\"**를 만들어 캠페인 페이지로 트래픽을 보내는 것이에요. 배정받은 캠페인의 기간과 혜택은 개별 브리프에서 꼭 확인해 주세요.",
       en: "If you're assigned to a specific promotional campaign like Lunar New Year (Seollal) or Black Friday, the goal of your video is to create a clear **\"why buy on YAMI right now\"** moment that drives traffic to the campaign page. Be sure to check your individual brief for your assigned campaign's dates and offers."
     },
+    giftSets: {
+      id: "camp-gift-sets",
+      title: {
+        ko: "🎁 추천 제품 (이 중 1개 선택)",
+        en: "🎁 Recommended products (pick 1)"
+      },
+      intro: {
+        ko: "프로모션 캠페인에 배정되셨다면, 아래 **더후 · 오휘 · 설화수 선물 세트**와 **YSL · 프라다 쿠션** 중 **1개를 선택**해 소개해 주세요. 제품을 누르면 YAMI 상세 페이지로 이동해요.",
+        en: "If you're assigned to a promotional campaign, please **choose 1** of the **THE WHOO · O HUI · Sulwhasoo gift sets** or **YSL · PRADA cushions** below to feature. Tap a product to open its YAMI product page."
+      },
+      requiredCallout: {
+        text: {
+          ko: "⚠️ **[필수] 구매 전, 소개할 제품을 반드시 담당자에게 먼저 공유해 주세요.** 담당자 확인 후에 구매를 진행해 주세요.",
+          en: "⚠️ **[Required] Before you buy, you must tell us which product you'll feature.** Please purchase only after we confirm."
+        }
+      },
+      discountCallout: {
+        title: {
+          ko: "💰 캠페인 기간 할인 안내",
+          en: "💰 Campaign discount"
+        },
+        bullets: [
+          {
+            ko: "추천 제품은 **모두 캠페인 기간 동안 할인**돼요.",
+            en: "**All recommended products will be discounted** during the campaign period."
+          },
+          {
+            ko: "정확한 할인율은 **캠페인 랜딩 페이지를 전달드릴 때 함께 안내**드려요.",
+            en: "**We'll share the exact discount when we send you the campaign landing page.**"
+          },
+          {
+            ko: "영상에서 **할인 혜택을 꼭 언급**해 주세요. 할인율과 기간은 **담당자가 안내한 내용 그대로** 전달해 주세요. (안내 전에는 임의로 할인율을 말하지 말아주세요.)",
+            en: "**Be sure to mention the discount in your video.** Use the exact discount and dates we give you. (Please don't state a discount before we confirm it.)"
+          }
+        ]
+      },
+      groups: [
+        {
+          id: "the-whoo",
+          brand: { ko: "더후", en: "THE WHOO" },
+          items: [
+            {
+              id: "1022496421",
+              slug: "bichup-special-essence-set-2024",
+              img: "assets/img/campaign/1022496421.webp",
+              title: {
+                ko: "비첩 스페셜 에센스 세트 (비첩 얼티메이트 리커버리 유스 세럼)",
+                en: "Bichup Special Essence Set (Ultimate Recovery Youth Serum)"
+              }
+            },
+            {
+              id: "1022633731",
+              slug: "cheongidan-queen-s-set",
+              img: "assets/img/campaign/1022633731.webp",
+              title: {
+                ko: "천기단 스페셜 세트 (5종 + 7종)",
+                en: "Cheongidan 5pcs + 7pcs Special Set"
+              }
+            },
+            {
+              id: "1022685281",
+              slug: "the-whoo-bichup-treatment-essense-special-set",
+              img: "assets/img/campaign/1022685281.webp",
+              title: {
+                ko: "비첩 트리트먼트 에센스 스페셜 세트 (단하 에디션)",
+                en: "Bichup Treatment Essence Special Set (Danha Limited Edition)"
+              }
+            },
+            {
+              id: "1022942651",
+              slug: "hwanyu-imperial-youth-first-serum-75ml-pack",
+              img: "assets/img/campaign/1022942651.webp",
+              title: {
+                ko: "환유 임페리얼 유스 퍼스트 세럼 세트",
+                en: "Hwanyu Imperial Youth First Serum Set"
+              }
+            }
+          ]
+        },
+        {
+          id: "o-hui",
+          brand: { ko: "오휘", en: "O HUI" },
+          items: [
+            {
+              id: "1022942441",
+              slug: "the-first-geniture-3pcs-special-set",
+              img: "assets/img/campaign/1022942441.webp",
+              title: {
+                ko: "더 퍼스트 제니춰 3종 스페셜 세트",
+                en: "The First Geniture 3pcs Special Set"
+              }
+            },
+            {
+              id: "1127232391",
+              slug: "age-recovery-wrapping-mask-duo-special-set",
+              img: "assets/img/campaign/1127232391.webp",
+              title: {
+                ko: "프라임 어드밴서 앰플 세럼 세트",
+                en: "PRIME ADVANCER Ampoule Serum Set"
+              }
+            },
+            {
+              id: "1022942481",
+              slug: "the-first-geniture-for-men-all-in-one-serum-special-set",
+              img: "assets/img/campaign/1022942481.webp",
+              title: {
+                ko: "미라클 모이스처 핑크 배리어 3종 세트",
+                en: "MIRACLE MOISTURE Pink Barrier 3pcs Set"
+              }
+            }
+          ]
+        },
+        {
+          id: "sulwhasoo",
+          brand: { ko: "설화수", en: "Sulwhasoo" },
+          items: [
+            {
+              id: "1022565451",
+              slug: "essential-balancing-daily-routine-set",
+              img: "assets/img/campaign/1022565451.webp",
+              title: {
+                ko: "에센셜 컴포트 데일리 루틴 세트",
+                en: "Essential Comfort Daily Routine Set"
+              }
+            },
+            {
+              id: "1022632671",
+              slug: "sulwhasoo-first-care-activating-serum-essential-revitalizing-water-ex-essential-revitalizing-emulsion-set",
+              img: "assets/img/campaign/1022632671.webp",
+              title: {
+                ko: "에센셜 퍼스트 케어 7종 스페셜 세트",
+                en: "Essential First Care 7pcs Special Set"
+              }
+            },
+            {
+              id: "1022632681",
+              slug: "sulwhasoo-essential-firming-cream-ex-75ml-set",
+              img: "assets/img/campaign/1022632681.webp",
+              title: {
+                ko: "에센셜 퍼밍 크림 EX 세트",
+                en: "Essential Firming Cream EX Set"
+              }
+            },
+            {
+              id: "1196072511",
+              slug: "concentrated-ginseng-renewing-eye-cream-set",
+              img: "assets/img/campaign/1196072511.webp",
+              title: {
+                ko: "자음생 리뉴잉 아이 크림 세트",
+                en: "Concentrated Ginseng Renewing Eye Cream Set"
+              }
+            }
+          ]
+        },
+        {
+          id: "ysl-prada",
+          brand: { ko: "YSL · 프라다 쿠션", en: "YSL · PRADA Cushions" },
+          chipLabel: { ko: "YSL·프라다", en: "YSL·PRADA" },
+          items: [
+            {
+              id: "1023438571",
+              slug: "touche-eclat-glow-pact-cushion-b10",
+              img: "assets/img/campaign/1023438571.webp",
+              brand: { ko: "입생로랑 YSL", en: "Yves Saint Laurent (YSL)" },
+              title: {
+                ko: "투쉬 에클라 글로우 팩트 쿠션 #B10 포슬린",
+                en: "Touche Eclat Glow-Pact Cushion #B10 Porcelain"
+              }
+            },
+            {
+              id: "1023595221",
+              slug: "prada-reveal-mesh-cushion-foundation-ln10-12g",
+              img: "assets/img/campaign/1023595221.webp",
+              brand: { ko: "프라다", en: "PRADA" },
+              title: {
+                ko: "리빌 메쉬 나일론 쿠션 파운데이션 #LN10",
+                en: "Reveal Mesh Nylon Cushion Foundation #LN10"
+              }
+            }
+          ]
+        }
+      ]
+    },
     videoNote: {
       ko: "3개 레퍼런스를 편집 없이 합본",
       en: "3 full references compiled without cuts"
@@ -1659,6 +1854,22 @@ window.GUIDE_CONTENT = {
       ko: "정확한 기간 → 그 시점의 가격으로 구매한 경험 → \"지금 YAMI에서 사야 하는 이유\".",
       en: "Exact promotion period → shopping experience at those prices → \"why buy on YAMI right now.\""
     },
+    topChecklist: [
+      {
+        id: "camp-chk-share-product",
+        text: {
+          ko: "구매 전에 소개할 제품을 담당자에게 공유하고 확인을 받았나요?",
+          en: "Before buying, did you share which product you'll feature and get our confirmation?"
+        }
+      },
+      {
+        id: "camp-chk-discount",
+        text: {
+          ko: "담당자가 안내한 캠페인 할인 혜택(할인율·기간)을 영상에서 언급했나요?",
+          en: "Did you mention the campaign discount (rate and dates) we shared in your video?"
+        }
+      }
+    ],
     checklist: [
       {
         id: "camp-chk-1",

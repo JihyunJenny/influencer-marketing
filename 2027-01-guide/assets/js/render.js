@@ -8,6 +8,7 @@
 
   var STORAGE_LANG_KEY = "yami_2027_01_guide_lang";
   var STORAGE_CHECK_PREFIX = "yami_2027_01_guide_checks_";
+  var SESSION_GIFT_RETURN_KEY = "yami_2027_01_guide_gift_return";
 
   var data = window.GUIDE_CONTENT;
   if (!data) return;
@@ -19,7 +20,8 @@
     lang: "ko",
     activePart: "part-1",
     jumpOpen: false,
-    checks: {}
+    checks: {},
+    giftBrandFilter: "all"
   };
 
   /* Cache video elements by src so language toggling does not interrupt playback */
@@ -40,6 +42,85 @@
     } catch (e) {
       /* ignore storage errors (private mode / restricted file://) */
     }
+  }
+
+  function saveGiftReturnState() {
+    try {
+      var payload = {
+        page: pageId,
+        scrollY: window.scrollY || window.pageYOffset || 0,
+        brand: state.giftBrandFilter || "all",
+        lang: state.lang || "ko"
+      };
+      window.sessionStorage.setItem(SESSION_GIFT_RETURN_KEY, JSON.stringify(payload));
+    } catch (e) {
+      /* ignore sessionStorage errors */
+    }
+  }
+
+  function readGiftReturnState() {
+    try {
+      var raw = window.sessionStorage.getItem(SESSION_GIFT_RETURN_KEY);
+      if (!raw) return null;
+      var parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== "object" || parsed.page !== pageId) return null;
+      return parsed;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function clearGiftReturnState() {
+    try {
+      window.sessionStorage.removeItem(SESSION_GIFT_RETURN_KEY);
+    } catch (e) {
+      /* ignore */
+    }
+  }
+
+  function setScrollRestoration(mode) {
+    try {
+      if ("scrollRestoration" in window.history) {
+        window.history.scrollRestoration = mode;
+      }
+    } catch (e) {
+      /* ignore */
+    }
+  }
+
+  function restoreGiftReturnState(fromBfcache) {
+    var saved = readGiftReturnState();
+    if (!saved) return;
+
+    setScrollRestoration("manual");
+
+    var desiredLang = getUrlLang() || (saved.lang === "en" || saved.lang === "ko" ? saved.lang : state.lang);
+    var desiredBrand = saved.brand || "all";
+    var needsRender = false;
+
+    if (desiredLang !== state.lang) {
+      state.lang = desiredLang;
+      document.documentElement.lang = desiredLang;
+      safeSet(STORAGE_LANG_KEY, desiredLang);
+      needsRender = true;
+    }
+    if (desiredBrand !== state.giftBrandFilter) {
+      state.giftBrandFilter = desiredBrand;
+      needsRender = true;
+    }
+    if (needsRender || fromBfcache) {
+      if (needsRender) render();
+    }
+
+    var targetY = typeof saved.scrollY === "number" && saved.scrollY >= 0 ? saved.scrollY : 0;
+    window.requestAnimationFrame(function () {
+      window.scrollTo(0, targetY);
+      window.setTimeout(function () {
+        window.scrollTo(0, targetY);
+        clearGiftReturnState();
+        setScrollRestoration("auto");
+      }, 60);
+    });
   }
 
   /* ---------- Language resolution ---------- */
@@ -929,8 +1010,10 @@
 
     var card = el("div", "checklist-card");
 
+    var pageTopReqItems = category.topChecklist || [];
     var topReqItems = data.common.topChecklist || [];
-    var requiredItems = topReqItems
+    var requiredItems = pageTopReqItems
+      .concat(topReqItems)
       .concat(category.checklist || [])
       .concat(data.common.checklist || []);
     var optionalItems = data.common.optionalChecklist || [];
@@ -1071,6 +1154,9 @@
     var part1GroupTitle = category.isCampaign
       ? data.ui.checklistCampaignGroup
       : data.ui.checklistPart1Group;
+    if (pageTopReqItems.length > 0) {
+      renderGroup(data.ui.checklistCampaignFirstGroup, pageTopReqItems, false);
+    }
     renderGroup(data.ui.checklistTopRequiredGroup, topReqItems, false);
     renderGroup(part1GroupTitle, category.checklist, false);
     renderGroup(data.ui.checklistPart2Group, data.common.checklist, false);
@@ -1380,6 +1466,129 @@
     appEl.appendChild(frag);
   }
 
+  /* ---------- Render Campaign Recommended Gift Sets (campaign.html ONLY) ---------- */
+  function renderGiftSetsSection(giftSets) {
+    var card = el("article", "guide-card gift-sets-section");
+    card.id = giftSets.id || "camp-gift-sets";
+
+    var head = el("div", "card-header");
+    head.appendChild(el("h3", "card-title", escapeHtml(t(giftSets.title))));
+    card.appendChild(head);
+
+    if (giftSets.intro) {
+      card.appendChild(el("p", "card-lead", formatInline(giftSets.intro)));
+    }
+
+    /* Highlighted required pre-purchase callout */
+    if (giftSets.requiredCallout && giftSets.requiredCallout.text) {
+      var reqBox = el("div", "gift-required-callout");
+      reqBox.appendChild(
+        el("span", "step-badge is-required gift-required-pill", escapeHtml(t(data.ui.badgeRequiredPill)))
+      );
+      reqBox.appendChild(el("p", "gift-required-text", formatInline(giftSets.requiredCallout.text)));
+      card.appendChild(reqBox);
+    }
+
+    /* Campaign discount info callout */
+    if (giftSets.discountCallout) {
+      var dcBox = el("div", "gift-discount-callout");
+      if (giftSets.discountCallout.title) {
+        dcBox.appendChild(el("h4", "gift-discount-title", escapeHtml(t(giftSets.discountCallout.title))));
+      }
+      if (giftSets.discountCallout.bullets && giftSets.discountCallout.bullets.length > 0) {
+        var dcUl = el("ul", "guide-list");
+        giftSets.discountCallout.bullets.forEach(function (b) {
+          dcUl.appendChild(el("li", "", formatInline(b)));
+        });
+        dcBox.appendChild(dcUl);
+      }
+      card.appendChild(dcBox);
+    }
+
+    /* Mobile Brand Filter Chips */
+    var filterBar = el("div", "gift-filter-chips");
+    filterBar.setAttribute("role", "group");
+    filterBar.setAttribute("aria-label", t(giftSets.title));
+
+    var groupsContainer = el("div", "gift-groups");
+    var groupNodes = [];
+    var chipButtons = [];
+
+    function applyFilter(brandId) {
+      state.giftBrandFilter = brandId;
+      chipButtons.forEach(function (btn) {
+        var active = btn.getAttribute("data-brand") === brandId;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      groupNodes.forEach(function (gNode) {
+        var show = brandId === "all" || gNode.getAttribute("data-brand") === brandId;
+        gNode.hidden = !show;
+      });
+    }
+
+    var allChip = el("button", "gift-chip", escapeHtml(t(data.ui.giftFilterAll)));
+    allChip.type = "button";
+    allChip.setAttribute("data-brand", "all");
+    allChip.addEventListener("click", function () {
+      applyFilter("all");
+    });
+    filterBar.appendChild(allChip);
+    chipButtons.push(allChip);
+
+    var pdpLang = state.lang === "en" ? "en" : "ko";
+
+    (giftSets.groups || []).forEach(function (grp) {
+      var chip = el("button", "gift-chip", escapeHtml(t(grp.chipLabel || grp.brand)));
+      chip.type = "button";
+      chip.setAttribute("data-brand", grp.id);
+      chip.addEventListener("click", function () {
+        applyFilter(grp.id);
+      });
+      filterBar.appendChild(chip);
+      chipButtons.push(chip);
+
+      var gSec = el("div", "gift-brand-group");
+      gSec.setAttribute("data-brand", grp.id);
+      gSec.appendChild(el("h4", "gift-brand-heading", escapeHtml(t(grp.brand))));
+
+      var grid = el("div", "gift-cards-grid");
+      (grp.items || []).forEach(function (item) {
+        var a = el("a", "gift-card");
+        a.href = "https://www.yami.com/us/" + pdpLang + "/p/" + item.slug + "/" + item.id;
+        a.addEventListener("click", saveGiftReturnState);
+
+        var imgWrap = el("div", "gift-card-img-wrap");
+        var img = document.createElement("img");
+        img.src = item.img;
+        img.alt = t(item.title);
+        img.loading = "lazy";
+        imgWrap.appendChild(img);
+        a.appendChild(imgWrap);
+
+        var body = el("div", "gift-card-body");
+        body.appendChild(el("span", "gift-card-brand", escapeHtml(t(item.brand || grp.brand))));
+        body.appendChild(el("div", "gift-card-title", escapeHtml(t(item.title))));
+        body.appendChild(
+          el("span", "gift-card-cta", escapeHtml(t(data.ui.giftViewProduct)) + " &rarr;")
+        );
+        a.appendChild(body);
+
+        grid.appendChild(a);
+      });
+
+      gSec.appendChild(grid);
+      groupsContainer.appendChild(gSec);
+      groupNodes.push(gSec);
+    });
+
+    card.appendChild(filterBar);
+    card.appendChild(groupsContainer);
+
+    applyFilter(state.giftBrandFilter || "all");
+    return card;
+  }
+
   /* ---------- Render Category Page ---------- */
   function renderCategoryPage(category) {
     document.title = t(category.title) + " · " + t(data.meta.siteName);
@@ -1475,6 +1684,13 @@
     }
 
     var part1Entries = [];
+    if (category.giftSets) {
+      part1Entries.push({
+        id: category.giftSets.id || "camp-gift-sets",
+        label: t(category.giftSets.title),
+        part: "part-1"
+      });
+    }
     if (category.sections && category.sections.length > 0) {
       category.sections.forEach(function (s) {
         part1Entries.push({ id: s.id, label: t(s.title), part: "part-1" });
@@ -1542,6 +1758,9 @@
     part1.appendChild(p1Head);
 
     if (category.status === "ready" && category.sections && category.sections.length > 0) {
+      if (category.giftSets) {
+        part1.appendChild(renderGiftSetsSection(category.giftSets));
+      }
       if (category.videos && category.videos.length > 0) {
         var vCard = el("div", "guide-card part-video-card");
         vCard.appendChild(createVideoBlock(category.videos, category.videoNote));
@@ -1853,9 +2072,22 @@
   });
 
   window.addEventListener("scroll", onScrollSync, { passive: true });
+  window.addEventListener("pageshow", function (ev) {
+    restoreGiftReturnState(!!(ev && ev.persisted));
+  });
 
   /* Boot */
+  var pendingReturn = readGiftReturnState();
+  if (pendingReturn) {
+    setScrollRestoration("manual");
+    if (pendingReturn.brand) {
+      state.giftBrandFilter = pendingReturn.brand;
+    }
+  }
   state.lang = resolveInitialLang();
+  if (pendingReturn && !getUrlLang() && (pendingReturn.lang === "ko" || pendingReturn.lang === "en")) {
+    state.lang = pendingReturn.lang;
+  }
   state.checks = loadChecks();
   render();
 })();
