@@ -1632,8 +1632,8 @@ window.GUIDE_CONTENT = {
         en: "🎁 Recommended products (pick 1)"
       },
       intro: {
-        ko: "프로모션 캠페인에 배정되셨다면, 아래 **더후 · 오휘 · 설화수 선물 세트**와 **YSL · 프라다 쿠션** 중 **1개를 선택**해 소개해 주세요. 제품을 누르면 YAMI 상세 페이지로 이동해요.",
-        en: "If you're assigned to a promotional campaign, please **choose 1** of the **THE WHOO · O HUI · Sulwhasoo gift sets** or **YSL · PRADA cushions** below to feature. Tap a product to open its YAMI product page."
+        ko: "프로모션 캠페인에 배정되셨다면, 아래 **더후 · 오휘 · 설화수 선물 세트**, **YSL · 프라다 쿠션**, **닥터하우스 멀티쿠커** 중 **1개를 선택**해 소개해 주세요. 제품을 누르면 YAMI 상세 페이지로 이동해요.",
+        en: "If you're assigned to a promotional campaign, please **choose 1** of the **THE WHOO · O HUI · Sulwhasoo gift sets**, **YSL · PRADA cushions**, or the **Dr.Hows multi cooker** below to feature. Tap a product to open its YAMI product page."
       },
       starLegend: {
         ko: "⭐ 표시된 제품은 **요즘 인기 있는 제품과 베스트 제품**이에요. **가능하면 ⭐ 제품 중에서 선택**해 주세요.",
@@ -1844,6 +1844,24 @@ window.GUIDE_CONTENT = {
               title: {
                 ko: "리빌 메쉬 나일론 쿠션 파운데이션 #LN10",
                 en: "Reveal Mesh Nylon Cushion Foundation #LN10"
+              }
+            }
+          ]
+        },
+        {
+          id: "dr-hows",
+          brand: { ko: "닥터하우스 주방가전", en: "Dr.Hows Kitchen Appliance" },
+          chipLabel: { ko: "닥터하우스", en: "Dr.Hows" },
+          items: [
+            {
+              id: "1029091041",
+              slug: "dr-hows-doran-doran-multicooker-lead-yellow",
+              img: "assets/img/campaign/1029091041.webp",
+              brand: { ko: "닥터하우스", en: "Dr.Hows" },
+              salePrice: 109.99,
+              title: {
+                ko: "도란도란 3 in 1 멀티쿠커 (옐로우)",
+                en: "Doran Doran 3-in-1 Multi Cooker (Yellow)"
               }
             }
           ]
