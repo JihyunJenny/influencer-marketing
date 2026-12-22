@@ -222,6 +222,22 @@ window.GUIDE_CONTENT = {
       ko: "전체",
       en: "All"
     },
+    giftFilterStarred: {
+      ko: "⭐ 추천만",
+      en: "⭐ Top picks"
+    },
+    giftStarTrending: {
+      ko: "⭐ 요즘 인기",
+      en: "⭐ Trending"
+    },
+    giftStarBest: {
+      ko: "⭐ 베스트",
+      en: "⭐ Best seller"
+    },
+    giftPricePendingNote: {
+      ko: "할인가는 캠페인 랜딩 페이지에서 안내",
+      en: "Sale price shared with the campaign landing page"
+    },
     giftViewProduct: {
       ko: "제품 보기",
       en: "View product"
@@ -1619,6 +1635,10 @@ window.GUIDE_CONTENT = {
         ko: "프로모션 캠페인에 배정되셨다면, 아래 **더후 · 오휘 · 설화수 선물 세트**와 **YSL · 프라다 쿠션** 중 **1개를 선택**해 소개해 주세요. 제품을 누르면 YAMI 상세 페이지로 이동해요.",
         en: "If you're assigned to a promotional campaign, please **choose 1** of the **THE WHOO · O HUI · Sulwhasoo gift sets** or **YSL · PRADA cushions** below to feature. Tap a product to open its YAMI product page."
       },
+      starLegend: {
+        ko: "⭐ 표시된 제품은 **요즘 인기 있는 제품과 베스트 제품**이에요. **가능하면 ⭐ 제품 중에서 선택**해 주세요.",
+        en: "⭐ marks **trending and best-selling products**. **If you can, please choose one of the ⭐ products.**"
+      },
       requiredCallout: {
         text: {
           ko: "⚠️ **[필수] 구매 전, 소개할 제품을 반드시 담당자에게 먼저 공유해 주세요.** 담당자 확인 후에 구매를 진행해 주세요.",
@@ -1627,21 +1647,21 @@ window.GUIDE_CONTENT = {
       },
       discountCallout: {
         title: {
-          ko: "💰 캠페인 기간 할인 안내",
-          en: "💰 Campaign discount"
+          ko: "💰 설날 캠페인 할인가 안내",
+          en: "💰 Lunar New Year campaign prices"
         },
         bullets: [
           {
-            ko: "추천 제품은 **모두 캠페인 기간 동안 할인**돼요.",
-            en: "**All recommended products will be discounted** during the campaign period."
+            ko: "각 제품에 표시된 가격은 **캠페인 기간 할인가(최종 판매가)**예요. **영상에서 할인가를 꼭 언급**해 주세요.",
+            en: "The price on each product is the **campaign sale price (final price)**. **Be sure to mention it in your video.**"
           },
           {
-            ko: "정확한 할인율은 **캠페인 랜딩 페이지를 전달드릴 때 함께 안내**드려요.",
-            en: "**We'll share the exact discount when we send you the campaign landing page.**"
+            ko: "할인가는 **설날 캠페인 기간(2027년 1월 28일 ~ 2월 9일)**에만 적용돼요. 캠페인 랜딩 페이지는 준비되는 대로 전달드릴게요.",
+            en: "Sale prices apply **only during the Lunar New Year campaign period (Jan 28 – Feb 9, 2027)**. We'll send you the campaign landing page as soon as it's ready."
           },
           {
-            ko: "영상에서 **할인 혜택을 꼭 언급**해 주세요. 할인율과 기간은 **담당자가 안내한 내용 그대로** 전달해 주세요. (안내 전에는 임의로 할인율을 말하지 말아주세요.)",
-            en: "**Be sure to mention the discount in your video.** Use the exact discount and dates we give you. (Please don't state a discount before we confirm it.)"
+            ko: "표시된 가격은 **쿠폰 적용 전** 기준이에요.",
+            en: "Prices shown are **before coupons**."
           }
         ]
       },
@@ -1654,6 +1674,10 @@ window.GUIDE_CONTENT = {
               id: "1022496421",
               slug: "bichup-special-essence-set-2024",
               img: "assets/img/campaign/1022496421.webp",
+              priority: "best",
+              msrp: 89.99,
+              salePrice: 81.99,
+              discountPct: 9,
               title: {
                 ko: "비첩 스페셜 에센스 세트 (비첩 얼티메이트 리커버리 유스 세럼)",
                 en: "Bichup Special Essence Set (Ultimate Recovery Youth Serum)"
@@ -1663,6 +1687,9 @@ window.GUIDE_CONTENT = {
               id: "1022633731",
               slug: "cheongidan-queen-s-set",
               img: "assets/img/campaign/1022633731.webp",
+              msrp: 299.99,
+              salePrice: 259.99,
+              discountPct: 13,
               title: {
                 ko: "천기단 스페셜 세트 (5종 + 7종)",
                 en: "Cheongidan 5pcs + 7pcs Special Set"
@@ -1672,18 +1699,24 @@ window.GUIDE_CONTENT = {
               id: "1022685281",
               slug: "the-whoo-bichup-treatment-essense-special-set",
               img: "assets/img/campaign/1022685281.webp",
+              msrp: 68.99,
+              salePrice: 59.99,
+              discountPct: 13,
               title: {
                 ko: "비첩 트리트먼트 에센스 스페셜 세트 (단하 에디션)",
                 en: "Bichup Treatment Essence Special Set (Danha Limited Edition)"
               }
             },
             {
-              id: "1022942651",
-              slug: "hwanyu-imperial-youth-first-serum-75ml-pack",
-              img: "assets/img/campaign/1022942651.webp",
+              id: "1022364291",
+              slug: "hwanyu-imperial-youth-special-gift-kit",
+              img: "assets/img/campaign/1022364291.webp",
+              msrp: 46.99,
+              salePrice: 37.99,
+              discountPct: 19,
               title: {
-                ko: "환유 임페리얼 유스 퍼스트 세럼 세트",
-                en: "Hwanyu Imperial Youth First Serum Set"
+                ko: "환유 임페리얼 유스 스페셜 샘플 기프트 키트",
+                en: "Hwanyu Imperial Youth Special Sample Gift Kit"
               }
             }
           ]
@@ -1696,27 +1729,38 @@ window.GUIDE_CONTENT = {
               id: "1022942441",
               slug: "the-first-geniture-3pcs-special-set",
               img: "assets/img/campaign/1022942441.webp",
+              priority: "trending",
+              msrp: 149.99,
+              salePrice: 116.99,
+              discountPct: 22,
               title: {
                 ko: "더 퍼스트 제니춰 3종 스페셜 세트",
                 en: "The First Geniture 3pcs Special Set"
               }
             },
             {
-              id: "1127232391",
-              slug: "age-recovery-wrapping-mask-duo-special-set",
-              img: "assets/img/campaign/1127232391.webp",
-              title: {
-                ko: "프라임 어드밴서 앰플 세럼 세트",
-                en: "PRIME ADVANCER Ampoule Serum Set"
-              }
-            },
-            {
               id: "1022942481",
               slug: "the-first-geniture-for-men-all-in-one-serum-special-set",
               img: "assets/img/campaign/1022942481.webp",
+              priority: "trending",
+              msrp: 89.99,
+              salePrice: 59.99,
+              discountPct: 33,
               title: {
                 ko: "미라클 모이스처 핑크 배리어 3종 세트",
                 en: "MIRACLE MOISTURE Pink Barrier 3pcs Set"
+              }
+            },
+            {
+              id: "1127232391",
+              slug: "age-recovery-wrapping-mask-duo-special-set",
+              img: "assets/img/campaign/1127232391.webp",
+              msrp: 99.99,
+              salePrice: 73.99,
+              discountPct: 26,
+              title: {
+                ko: "프라임 어드밴서 앰플 세럼 세트",
+                en: "PRIME ADVANCER Ampoule Serum Set"
               }
             }
           ]
@@ -1729,6 +1773,9 @@ window.GUIDE_CONTENT = {
               id: "1022565451",
               slug: "essential-balancing-daily-routine-set",
               img: "assets/img/campaign/1022565451.webp",
+              msrp: 144.99,
+              salePrice: 109.99,
+              discountPct: 24,
               title: {
                 ko: "에센셜 컴포트 데일리 루틴 세트",
                 en: "Essential Comfort Daily Routine Set"
@@ -1738,6 +1785,9 @@ window.GUIDE_CONTENT = {
               id: "1022632671",
               slug: "sulwhasoo-first-care-activating-serum-essential-revitalizing-water-ex-essential-revitalizing-emulsion-set",
               img: "assets/img/campaign/1022632671.webp",
+              msrp: 235.00,
+              salePrice: 145.99,
+              discountPct: 38,
               title: {
                 ko: "에센셜 퍼스트 케어 7종 스페셜 세트",
                 en: "Essential First Care 7pcs Special Set"
@@ -1747,6 +1797,9 @@ window.GUIDE_CONTENT = {
               id: "1022632681",
               slug: "sulwhasoo-essential-firming-cream-ex-75ml-set",
               img: "assets/img/campaign/1022632681.webp",
+              msrp: 155.99,
+              salePrice: 89.99,
+              discountPct: 42,
               title: {
                 ko: "에센셜 퍼밍 크림 EX 세트",
                 en: "Essential Firming Cream EX Set"
@@ -1756,6 +1809,9 @@ window.GUIDE_CONTENT = {
               id: "1196072511",
               slug: "concentrated-ginseng-renewing-eye-cream-set",
               img: "assets/img/campaign/1196072511.webp",
+              msrp: 99.99,
+              salePrice: 85.99,
+              discountPct: 14,
               title: {
                 ko: "자음생 리뉴잉 아이 크림 세트",
                 en: "Concentrated Ginseng Renewing Eye Cream Set"
@@ -1865,8 +1921,8 @@ window.GUIDE_CONTENT = {
       {
         id: "camp-chk-discount",
         text: {
-          ko: "담당자가 안내한 캠페인 할인 혜택(할인율·기간)을 영상에서 언급했나요?",
-          en: "Did you mention the campaign discount (rate and dates) we shared in your video?"
+          ko: "영상에서 제품의 캠페인 할인가와 기간(2027년 1/28~2/9)을 언급했나요?",
+          en: "Did you mention the product's campaign sale price and dates (Jan 28 – Feb 9, 2027) in your video?"
         }
       }
     ],

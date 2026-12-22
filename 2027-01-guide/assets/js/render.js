@@ -108,18 +108,19 @@
       state.giftBrandFilter = desiredBrand;
       needsRender = true;
     }
-    if (needsRender || fromBfcache) {
-      if (needsRender) render();
+    if (needsRender) {
+      render();
     }
 
     var targetY = typeof saved.scrollY === "number" && saved.scrollY >= 0 ? saved.scrollY : 0;
+    window.scrollTo(0, targetY);
     window.requestAnimationFrame(function () {
       window.scrollTo(0, targetY);
       window.setTimeout(function () {
         window.scrollTo(0, targetY);
         clearGiftReturnState();
         setScrollRestoration("auto");
-      }, 60);
+      }, 120);
     });
   }
 
@@ -1466,7 +1467,11 @@
     appEl.appendChild(frag);
   }
 
-  /* ---------- Render Campaign Recommended Gift Sets (campaign.html ONLY) ---------- */
+  /* ---------- Render Campaign Recommended Products (campaign.html ONLY) ---------- */
+  function formatUsd(num) {
+    return "$" + Number(num).toFixed(2);
+  }
+
   function renderGiftSetsSection(giftSets) {
     var card = el("article", "guide-card gift-sets-section");
     card.id = giftSets.id || "camp-gift-sets";
@@ -1477,6 +1482,11 @@
 
     if (giftSets.intro) {
       card.appendChild(el("p", "card-lead", formatInline(giftSets.intro)));
+    }
+
+    /* Priority legend line directly under intro */
+    if (giftSets.starLegend) {
+      card.appendChild(el("p", "gift-star-legend", formatInline(giftSets.starLegend)));
     }
 
     /* Highlighted required pre-purchase callout */
@@ -1505,25 +1515,38 @@
       card.appendChild(dcBox);
     }
 
-    /* Mobile Brand Filter Chips */
+    /* Filter Chips (All, Top picks, plus brand groups — desktop & mobile) */
     var filterBar = el("div", "gift-filter-chips");
     filterBar.setAttribute("role", "group");
     filterBar.setAttribute("aria-label", t(giftSets.title));
 
     var groupsContainer = el("div", "gift-groups");
-    var groupNodes = [];
+    var groupEntries = [];
     var chipButtons = [];
 
-    function applyFilter(brandId) {
-      state.giftBrandFilter = brandId;
+    function applyFilter(filterKey) {
+      state.giftBrandFilter = filterKey;
       chipButtons.forEach(function (btn) {
-        var active = btn.getAttribute("data-brand") === brandId;
+        var active = btn.getAttribute("data-brand") === filterKey;
         btn.classList.toggle("is-active", active);
         btn.setAttribute("aria-pressed", active ? "true" : "false");
       });
-      groupNodes.forEach(function (gNode) {
-        var show = brandId === "all" || gNode.getAttribute("data-brand") === brandId;
-        gNode.hidden = !show;
+      groupEntries.forEach(function (entry) {
+        if (filterKey === "starred") {
+          var visibleCount = 0;
+          entry.cards.forEach(function (cInfo) {
+            var showCard = !!cInfo.isPriority;
+            cInfo.node.hidden = !showCard;
+            if (showCard) visibleCount++;
+          });
+          entry.node.hidden = visibleCount === 0;
+        } else {
+          var showGroup = filterKey === "all" || entry.id === filterKey;
+          entry.node.hidden = !showGroup;
+          entry.cards.forEach(function (cInfo) {
+            cInfo.node.hidden = false;
+          });
+        }
       });
     }
 
@@ -1535,6 +1558,15 @@
     });
     filterBar.appendChild(allChip);
     chipButtons.push(allChip);
+
+    var starChip = el("button", "gift-chip is-star-chip", escapeHtml(t(data.ui.giftFilterStarred)));
+    starChip.type = "button";
+    starChip.setAttribute("data-brand", "starred");
+    starChip.addEventListener("click", function () {
+      applyFilter("starred");
+    });
+    filterBar.appendChild(starChip);
+    chipButtons.push(starChip);
 
     var pdpLang = state.lang === "en" ? "en" : "ko";
 
@@ -1553,12 +1585,27 @@
       gSec.appendChild(el("h4", "gift-brand-heading", escapeHtml(t(grp.brand))));
 
       var grid = el("div", "gift-cards-grid");
-      (grp.items || []).forEach(function (item) {
-        var a = el("a", "gift-card");
+      var cardInfos = [];
+
+      /* Show starred items first within each brand group */
+      var sortedItems = (grp.items || []).slice().sort(function (x, y) {
+        return (y.priority ? 1 : 0) - (x.priority ? 1 : 0);
+      });
+
+      sortedItems.forEach(function (item) {
+        var isPriority = !!item.priority;
+        var a = el("a", "gift-card" + (isPriority ? " is-priority" : ""));
         a.href = "https://www.yami.com/us/" + pdpLang + "/p/" + item.slug + "/" + item.id;
+        a.setAttribute("data-product-id", item.id);
+        if (isPriority) a.setAttribute("data-priority", item.priority);
         a.addEventListener("click", saveGiftReturnState);
 
         var imgWrap = el("div", "gift-card-img-wrap");
+        if (isPriority) {
+          var badgePair =
+            item.priority === "best" ? data.ui.giftStarBest : data.ui.giftStarTrending;
+          imgWrap.appendChild(el("span", "gift-star-badge", escapeHtml(t(badgePair))));
+        }
         var img = document.createElement("img");
         img.src = item.img;
         img.alt = t(item.title);
@@ -1569,17 +1616,37 @@
         var body = el("div", "gift-card-body");
         body.appendChild(el("span", "gift-card-brand", escapeHtml(t(item.brand || grp.brand))));
         body.appendChild(el("div", "gift-card-title", escapeHtml(t(item.title))));
+
+        if (typeof item.salePrice === "number" && typeof item.msrp === "number") {
+          var priceBlock = el("div", "gift-card-price");
+          var priceRow = el("div", "gift-price-row");
+          priceRow.appendChild(el("span", "gift-sale-price", escapeHtml(formatUsd(item.salePrice))));
+          priceRow.appendChild(el("span", "gift-msrp", escapeHtml(formatUsd(item.msrp))));
+          var pct =
+            typeof item.discountPct === "number"
+              ? item.discountPct
+              : Math.round(((item.msrp - item.salePrice) / item.msrp) * 100);
+          priceRow.appendChild(el("span", "gift-discount-badge", "-" + pct + "%"));
+          priceBlock.appendChild(priceRow);
+          body.appendChild(priceBlock);
+        } else {
+          body.appendChild(
+            el("div", "gift-price-note", escapeHtml(t(data.ui.giftPricePendingNote)))
+          );
+        }
+
         body.appendChild(
           el("span", "gift-card-cta", escapeHtml(t(data.ui.giftViewProduct)) + " &rarr;")
         );
         a.appendChild(body);
 
         grid.appendChild(a);
+        cardInfos.push({ node: a, isPriority: isPriority });
       });
 
       gSec.appendChild(grid);
       groupsContainer.appendChild(gSec);
-      groupNodes.push(gSec);
+      groupEntries.push({ id: grp.id, node: gSec, cards: cardInfos });
     });
 
     card.appendChild(filterBar);
@@ -2090,4 +2157,11 @@
   }
   state.checks = loadChecks();
   render();
+  if (pendingReturn && typeof pendingReturn.scrollY === "number" && pendingReturn.scrollY > 0) {
+    var bootY = pendingReturn.scrollY;
+    window.scrollTo(0, bootY);
+    window.requestAnimationFrame(function () {
+      window.scrollTo(0, bootY);
+    });
+  }
 })();
