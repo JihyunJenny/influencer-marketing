@@ -1617,22 +1617,25 @@
         body.appendChild(el("span", "gift-card-brand", escapeHtml(t(item.brand || grp.brand))));
         body.appendChild(el("div", "gift-card-title", escapeHtml(t(item.title))));
 
-        if (typeof item.salePrice === "number" && typeof item.msrp === "number") {
+        if (typeof item.salePrice === "number") {
           var priceBlock = el("div", "gift-card-price");
           var priceRow = el("div", "gift-price-row");
           priceRow.appendChild(el("span", "gift-sale-price", escapeHtml(formatUsd(item.salePrice))));
-          priceRow.appendChild(el("span", "gift-msrp", escapeHtml(formatUsd(item.msrp))));
-          var pct =
-            typeof item.discountPct === "number"
-              ? item.discountPct
-              : Math.round(((item.msrp - item.salePrice) / item.msrp) * 100);
-          priceRow.appendChild(el("span", "gift-discount-badge", "-" + pct + "%"));
-          priceBlock.appendChild(priceRow);
+          if (typeof item.msrp === "number") {
+            priceRow.appendChild(el("span", "gift-msrp", escapeHtml(formatUsd(item.msrp))));
+            var pct =
+              typeof item.discountPct === "number"
+                ? item.discountPct
+                : Math.round(((item.msrp - item.salePrice) / item.msrp) * 100);
+            priceRow.appendChild(el("span", "gift-discount-badge", "-" + pct + "%"));
+            priceBlock.appendChild(priceRow);
+          } else {
+            priceBlock.appendChild(priceRow);
+            priceBlock.appendChild(
+              el("span", "gift-price-sublabel", escapeHtml(t(data.ui.giftCampaignPriceLabel)))
+            );
+          }
           body.appendChild(priceBlock);
-        } else {
-          body.appendChild(
-            el("div", "gift-price-note", escapeHtml(t(data.ui.giftPricePendingNote)))
-          );
         }
 
         body.appendChild(

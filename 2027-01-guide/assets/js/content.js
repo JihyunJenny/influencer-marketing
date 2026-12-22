@@ -234,9 +234,9 @@ window.GUIDE_CONTENT = {
       ko: "⭐ 베스트",
       en: "⭐ Best seller"
     },
-    giftPricePendingNote: {
-      ko: "할인가는 캠페인 랜딩 페이지에서 안내",
-      en: "Sale price shared with the campaign landing page"
+    giftCampaignPriceLabel: {
+      ko: "캠페인 할인가",
+      en: "Campaign price"
     },
     giftViewProduct: {
       ko: "제품 보기",
@@ -1829,6 +1829,7 @@ window.GUIDE_CONTENT = {
               slug: "touche-eclat-glow-pact-cushion-b10",
               img: "assets/img/campaign/1023438571.webp",
               brand: { ko: "입생로랑 YSL", en: "Yves Saint Laurent (YSL)" },
+              salePrice: 76.99,
               title: {
                 ko: "투쉬 에클라 글로우 팩트 쿠션 #B10 포슬린",
                 en: "Touche Eclat Glow-Pact Cushion #B10 Porcelain"
@@ -1839,6 +1840,7 @@ window.GUIDE_CONTENT = {
               slug: "prada-reveal-mesh-cushion-foundation-ln10-12g",
               img: "assets/img/campaign/1023595221.webp",
               brand: { ko: "프라다", en: "PRADA" },
+              salePrice: 92.99,
               title: {
                 ko: "리빌 메쉬 나일론 쿠션 파운데이션 #LN10",
                 en: "Reveal Mesh Nylon Cushion Foundation #LN10"

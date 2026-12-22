@@ -69,7 +69,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 42 | `giftFilterStarred` | ⭐ 추천만 | ⭐ Top picks |
 | 43 | `giftStarTrending` | ⭐ 요즘 인기 | ⭐ Trending |
 | 44 | `giftStarBest` | ⭐ 베스트 | ⭐ Best seller |
-| 45 | `giftPricePendingNote` | 할인가는 캠페인 랜딩 페이지에서 안내 | Sale price shared with the campaign landing page |
+| 45 | `giftCampaignPriceLabel` | 캠페인 할인가 | Campaign price |
 | 46 | `giftViewProduct` | 제품 보기 | View product |
 | 47 | `checklistCampaignFirstGroup` | 캠페인 필수 확인 (구매 전 공유 · 할인 안내) | Campaign required first (Pre-purchase approval · Discount) |
 | 48 | `badgeRequired` | [필수] | [Required] |
