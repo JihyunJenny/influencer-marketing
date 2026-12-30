@@ -79,7 +79,7 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 52 | `timelineLabel` | 권장 영상 구성 | Recommended video flow |
 | 53 | `videoUnsupported` | 이 브라우저에서는 동영상을 재생할 수 없습니다. | Your browser does not support video playback. |
 
-## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (289 strings)
+## 3. Categories (Part 1 — 홈 & 주방가전, 맘 & 베이비, 기타) (287 strings)
 
 | # | Field | Korean (Source) | English (Translation) |
 |---|---|---|---|
@@ -113,265 +113,263 @@ Generated directly from `assets/js/content.js`. Every bilingual `{ ko, en }` str
 | 28 | `keyPoint` | 요리 영상이 아니라, 요리하는 과정에서 해당 제품의 기능들이 잘 드러나도록 보여주세요. | Rather than a regular cooking video, make sure the product's features stand out clearly as you cook. |
 | 29 | `title` | 1-3. 밀폐진공용기 & 식기 | 1-3. Vacuum-Seal Airtight Containers & Dishware |
 | 30 | `badge` | ⭐ 베스트 샘플 영상 | ⭐ Best sample video |
-| 31 | `fallbackCta` | 📺 인스타그램에서 영상 보기 | 📺 Watch on Instagram |
-| 32 | `heading` | ⭐ 베스트 샘플 영상: 이렇게 찍어주세요 | ⭐ Best sample video: shoot it like this |
-| 33 | `intro` | 리빙크리에이터(Living Creator) 제품의 장점을 **눈에 보이게** 잘 보여준 베스트 예시예요. 촬영 전 꼭 참고해 주세요. | A best-practice example of showing Living Creator's product benefits **visually**. Please watch it before you shoot. |
-| 34 | `item` | **소재:** 브랜드가 사용하는 **소재의 장점**을 클로즈업으로 보여줘요. | **Material:** Close-ups that show the advantages of the **material** the brand uses. |
-| 35 | `item` | **전자레인지 사용 가능:** 용기째 전자레인지에 데우는 장면을 보여줘요. | **Microwave-safe:** Heating food in the container directly in the microwave. |
-| 36 | `item` | **분리 세척:** 겉 용기에서 **스테인리스 용기를 분리**해 간편하게 세척하는 과정을 보여줘요. | **Detachable for easy washing:** **Removing the stainless steel container** from the outer case and washing it easily. |
-| 37 | `item` | **도시락 활용:** **김밥이 딱 맞게 들어가는 사이즈**처럼, 도시락으로 활용하기 좋은 실제 사용 장면을 보여줘요. | **Lunch-box ready:** Real use, like a **container that fits gimbap perfectly**, perfect for a lunch box. |
-| 38 | `item` | 기능을 말로만 설명하지 않고, **하나하나 직접 시연**하는 것이 포인트예요. | The key is to **demonstrate each feature**, not just talk about it. |
-| 39 | `heading` | 네오플램(Neoflam) 전용 밀폐용기: 제품 특징 | Neoflam Dedicated Airtight Containers: Product Features |
-| 40 | `item` | 전용 펌프를 활용한 진공 밀봉 기술로 용기 내부의 공기를 효과적으로 제거하여 식재료의 신선함을 오래 유지합니다. | Vacuum-seal technology using a dedicated vacuum pump effectively removes air inside the container to keep ingredients fresh longer. |
-| 41 | `item` | 고품질 내열 유리 소재로 제작되어 전자레인지에 직접 데울 수 있어 일상적인 조리 및 가온 니즈를 충족합니다. | Made with high-quality heat-resistant glass, it can go straight into the microwave for everyday cooking and reheating needs. |
-| 42 | `item` | 밀봉 링과 튼튼한 잠금 장치 설계로 뒤집어도 국물이 새지 않아 안심하고 휴대할 수 있습니다. | Designed with a sealing ring and sturdy locking clips so liquids won't leak even when flipped upside down, making it safe to carry anywhere. |
-| 43 | `item` | 매끄러운 유리 표면은 기름때가 잘 끼지 않아 세척이 간편하고 냄새 배임이 적습니다. | The smooth glass surface resists grease buildup, making it easy to clean and less prone to lingering odors. |
-| 44 | `item` | 심플하고 깔끔한 투명 디자인으로 냉장고 내부를 한눈에 알아보기 쉽게 정돈할 수 있습니다. | The simple, clean transparent design keeps your fridge neatly organized so you can see everything at a glance. |
-| 45 | `note` | **레퍼런스 영상을 참고해, 위 특징을 말로만 설명하지 말고 모두 화면으로 보여주세요.** 촬영 방법은 아래 표를 참고해 주세요. | **Check the reference video and visually show every feature above on screen instead of only talking about them.** Refer to the table below for how to film each one. |
-| 46 | `item` | 단순히 음식을 담는 장면이 아니라, **일반 용기·식기와 비교했을 때 어떤 불편함을 해결해 주는지** 보여주세요. | Don't just show food going into a container—show **what everyday frustrations it solves compared to regular containers and dishware**. |
-| 47 | `item` | **말로만 설명하지 말고, 눈에 보이게 시연해 주세요.** 레퍼런스 영상을 참고해 각 기능이 실제로 눈에 띄도록 촬영해 주세요. | **Don't just explain it—demonstrate it visually.** Check the reference video and film each feature so it clearly stands out on screen. |
-| 48 | `item` | 기능 | Feature |
-| 49 | `item` | 이렇게 보여주세요 | How to show it |
-| 50 | `item` | 밀봉·진공 기술 | Vacuum-seal technology |
-| 51 | `item` | **김 봉지를 넣고 전용 펌프로 공기를 빼면** 봉지가 쪼그라드는 장면 → 공기를 완벽하게 빼서 신선 식품을 더 오래 보관 | **Place a seaweed snack pack inside and pump out the air with the dedicated vacuum pump** so the pack shrinks → removes air completely to keep fresh food fresher longer |
-| 52 | `item` | 신선함 유지 | Freshness retention |
-| 53 | `item` | (가능하면) 같은 재료를 **이 용기 vs 일반 용기**에 넣고 며칠 뒤 상태를 비교하는 Before & After | (If possible) A before-and-after comparing the same ingredient stored in **this container vs. a regular container** after a few days |
-| 54 | `item` | 밀폐력 | Leakproof seal |
-| 55 | `item` | **물을 넣고 흔들어도** 새지 않는 장면 | **Filling it with water and shaking it** to show zero leaks |
-| 56 | `item` | 전면 유리 (뚜껑 포함) | Full glass body (including lid) |
-| 57 | `item` | 밖에서도 내용물이 잘 보이는 장면 | A clear view of what's inside from the outside |
-| 58 | `item` | 전자레인지 사용 가능 | Microwave safe |
-| 59 | `item` | 용기째 그대로 전자레인지에 돌리는 장면 | Putting the container straight into the microwave |
-| 60 | `item` | 식기세척기 사용 가능 | Dishwasher safe |
-| 61 | `item` | 용기와 식기를 식기세척기에 넣는 장면 | Loading the containers and dishware into the dishwasher |
-| 62 | `item` | 다양한 사이즈 | Multiple sizes |
-| 63 | `item` | 사이즈별로 나란히 놓거나 겹쳐 쌓은 장면 | Lining up the different sizes side by side or stacking them neatly |
-| 64 | `item` | 심플한 구조 = 쉬운 세척 | Simple design = easy to wash |
-| 65 | `item` | 분리하고 세척하는 간단한 과정 | A quick clip of taking the parts apart and washing them effortlessly |
-| 66 | `keyPoint` | 제품의 장점을 직접 시연해 주세요. 시청자가 일반 제품과 비교해 어떤 점이 더 좋은지 한눈에 이해하고 구매 욕구를 느낄 수 있도록 담아주세요. | Demonstrate the product's strengths directly on screen so viewers can immediately see how it outperforms regular products and feel inspired to buy. |
-| 67 | `text` | [헤트라스] 언박싱 후 실제 사용 공간에 배치하고, 패키지 디자인이 인테리어 소품처럼 보이게 촬영했나요? | [Hetras] After unboxing, did you place each item in its real-life space so the packaging shines as decor? |
-| 68 | `text` | [주방가전] 단순 요리 영상이 아니라 핵심 기능(온도 조절, 열 보존, 분리형 케이블, 팬 2종 등)이 눈에 띄게 시연되었나요? | [Kitchen Appliances] Are the core features (temperature control, heat retention, detachable cord, both pans, etc.) clearly demonstrated rather than just cooking steps? |
-| 69 | `text` | [밀폐진공용기 & 식기] 말로만 설명하지 않고 제품의 장점을 직접 시연해 일반 제품보다 좋은 점이 한눈에 드러나게 보여줬나요? | [Vacuum-Seal Airtight Containers & Dishware] Did you visually demonstrate the product's strengths so viewers can clearly see how it beats regular products? |
-| 70 | `text` | 네오플램 제품 특징 5가지를 모두 화면으로 보여줬나요? | Did you show all 5 Neoflam product features visually on screen? |
-| 71 | `text` | [해당 시] 밀폐용기·식기 제품이라면 베스트 샘플 영상을 참고했나요? | [If applicable] For containers and dishware, did you watch the best sample video? |
-| 72 | `title` | 맘 & 베이비 | Mom & Baby |
-| 73 | `summary` | 전체 제품 프리뷰 · 자녀와 실제 사용 · 강조 포인트 | Full product preview · Real-life use with your child · Key highlights |
-| 74 | `intro` | 맘 & 베이비 영상이 좋은 성과를 내는 데에는 공통된 이유가 있어요. 성과가 좋았던 영상들은 **구매한 제품을 처음에 한 번에 보여주고**, 이어서 **자녀와 함께 실제로 사용하는 모습**을 보여줍니다. 시청자가 *"우리 아이에게도 똑같은 제품을 사주고 싶다"*고 느끼게 만드는 것이 목표예요. | Top-performing Mom & Baby videos share a clear formula. The best videos **show all the purchased products together right at the start**, then follow up with **real-life scenes using them with your child**. The goal is to make viewers think, *"I want to buy this exact same product for my child too."* |
-| 75 | `videoNote` | 여러 레퍼런스 중 자녀와 함께 제품을 실제로 사용하는 장면만 모아 편집 | Edited compilation of real-life product-use scenes with children from multiple references |
-| 76 | `title` | 1. 오프닝: 구매한 제품 전체 프리뷰 = 훅 | 1. Opening: Full Product Preview = Hook |
-| 77 | `item` | 영상 초반에 이번 영상에서 소개할 **제품을 한 번에 모두 보여주세요.** 어떤 제품이 나올지 미리 보여주는 것 자체가 훅이 됩니다. | At the beginning of the video, **show all the products you'll feature at once.** Previewing what's coming up acts as the hook itself. |
-| 78 | `item` | 이 프리뷰는 **YAMI 박스 언박싱과 함께** 보여주세요. (공통 가이드 ① 언박싱: 영상 시작 10초 이내) | Show this preview **alongside your YAMI box unboxing**. (Common guide ① Unboxing: within the first 10 seconds) |
-| 79 | `title` | 2. 자녀와 함께 실제로 사용하기 | 2. Real-Life Use With Your Child |
-| 80 | `item` | 제품을 나열하는 데서 끝내지 말고, **자녀와 함께 직접 사용하는 장면**을 보여주세요. (이유식 먹이기, 간식 주기, 목욕·스킨케어 등) | Don't stop at lining up the products—show **scenes actually using them with your child** (feeding baby food, giving snacks, bath time, skincare, etc.). |
-| 81 | `item` | 아이의 반응과 엄마·아빠가 느끼는 편리함이 자연스럽게 담기도록 촬영해 주세요. | Film naturally so both your child's reactions and how convenient the product is for parents come through. |
-| 82 | `title` | 3. 이렇게 강조해 주세요 | 3. Key Points to Highlight |
-| 83 | `item` | 강조 포인트 | What to highlight |
-| 84 | `item` | 이렇게 보여주세요 (예시) | How to show it (examples) |
-| 85 | `item` | 미국에서 믿을 수 있는 한국 육아용품 구하기가 어렵다 | Hard to find trustworthy Korean baby products in the U.S. |
-| 86 | `item` | "미국에서는 믿고 먹일 한국 이유식/육아템 찾기가 정말 어려운데, YAMI에는 다 있어요"처럼 실제 경험을 이야기하기 | Share your real experience—e.g., "It's so hard to find Korean baby food and baby essentials you can trust in the U.S., and YAMI has everything." |
-| 87 | `item` | 깨끗한 성분 | Clean ingredients |
-| 88 | `item` | 이유식·간식의 **성분표를 클로즈업**하고, 어떤 점이 안심되는지 설명하기 | Get a **close-up of the ingredient label** on the baby food or snacks and explain what gives you peace of mind |
-| 89 | `item` | 실제로 얻는 베네핏 | Real-life benefits |
-| 90 | `item` | 아이가 잘 먹는 모습, 육아가 편해지는 순간 등 자녀와 함께하는 장면 속에서 보여주기 | Show it right inside moments with your child—like your child happily eating or moments when parenting gets easier |
-| 91 | `item` | 왜 YAMI인가 | Why YAMI |
-| 92 | `item` | 미국에서 구하기 어려운 한국·일본 육아용품의 다양한 셀렉션 + 경쟁력 있는 가격 (공통 가이드 ③) | Wide product selection of hard-to-find Korean & Japanese baby products in the U.S. + competitive pricing (Common guide ③) |
-| 93 | `keyPoint` | 전체 제품 프리뷰(훅) → 자녀와 실제 사용 → "우리 아이에게도 사주고 싶다". 제품의 장점과 함께 'YAMI에서 사야 하는 이유'를 꼭 연결해 주세요. | Full product preview (hook) → real-life use with your child → "I want to buy this for my child too." Always connect the product's strengths to why shoppers should buy on YAMI. |
-| 94 | `text` | 영상 초반(10초 이내) YAMI 박스 언박싱과 함께 구매한 제품 전체 프리뷰를 훅으로 보여줬나요? | Did you open with a full product preview as your hook alongside the YAMI box unboxing (within the first 10 seconds)? |
-| 95 | `text` | 자녀와 함께 실제로 사용하는 장면(반응·편리함)을 자연스럽게 담았나요? | Did you naturally film real-life use with your child (reactions and convenience)? |
-| 96 | `text` | 이유식·간식의 성분표 클로즈업, 실제 베네핏, 그리고 YAMI에서 사야 하는 이유(한국·일본 육아용품 셀렉션 & 가격)를 함께 연결했나요? | Did you include a close-up of the ingredient label, real-life benefits, and why to buy on YAMI (Korean & Japanese baby product selection and pricing)? |
-| 97 | `title` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
-| 98 | `summary` | 뷰티 · 퍼스널케어: 헤어·두피 케어 | Beauty · Personal Care: Hair & Scalp Care |
-| 99 | `title` | 뷰티 | Beauty |
-| 100 | `lead` | 뷰티는 경쟁이 치열한 카테고리예요. 제품을 '소개'하는 것만으로는 부족해요. **직접 발라서 보여주는 눈에 보이는 차이**, 그리고 **왜 이 제품을 YAMI에서 사야 하는지**가 핵심입니다. | Beauty is a fiercely competitive category. Simply introducing a product isn't enough—what matters most is **showing a visible difference by applying it yourself** and **explaining why shoppers should buy it on YAMI**. |
-| 101 | `bulletsHeading` | 뷰티 촬영 기본 원칙 | Beauty Filming Ground Rules |
-| 102 | `item` | **한 영상에 너무 많은 제품을 담지 마세요.** 메인 제품 **2~3개**만 골라 그 제품에 집중해 주세요. | **Don't pack too many products into one video.** Pick just **2–3 main products** and stay focused on them. |
-| 103 | `item` | 제품을 **직접 얼굴에 바르는 장면**을 꼭 보여주세요. | Always include clips of yourself **applying the products directly onto your face**. |
-| 104 | `item` | 사용 후 피부가 어떻게 좋아졌는지 **사용 전·후(Before & After)**로 시각적으로 보여주세요. | Visually show how your skin improved afterward with a clear **before & after**. |
-| 105 | `item` | 제품마다 **베네핏, 즉 왜 이 제품을 선택했는지**를 함께 이야기해 주세요. | For each product, share its **benefits—and why you chose it**. |
-| 106 | `item` | **메이크업 제품**이라면 직접 착용하고, 기존에 쓰던 제품이나 미국 제품과 비교해 **얼마나 편리한지, 시간이 지나도 얼마나 유지되는지** 보여주세요. | For **makeup products**, wear them yourself and show **how much more convenient they are and how well their staying power holds up over time** compared to your usual products or U.S. alternatives. |
-| 107 | `heading` | 레퍼런스 영상별 참고 포인트 | Reference Videos & Key Takeaways |
-| 108 | `title` | 레퍼런스 1: 선크림 (미국 vs 일본 선크림 비교) | Reference 1: Sunscreen (U.S. vs. Japanese Sunscreen Comparison) |
-| 109 | `item` | 미국 선크림과 일본 선크림을 비교하며, 일본 제품이 **발림성, 텍스처** 등에서 얼마나 좋은지 시각적으로 보여줘요. | Compares a U.S. sunscreen with a Japanese sunscreen, visually showing how much better the Japanese formula is in **how it spreads / application and texture**. |
-| 110 | `item` | **굉장히 얇게 발리지만, 실제로 바른 부분은 검게 보호되고 있는 사진**(예: UV 카메라)을 보여줘요. | Shows **a shot proving that even though it applies super thin, the applied area is solidly protected in dark coverage** (e.g., a UV camera). |
-| 111 | `item` | **바르지 않은 얼굴 vs 바른 얼굴**을 비교해 제품이 실제로 효과가 있다는 것을 보여줘요. | Compares **bare skin vs. sunscreen-applied skin** to prove the product actually works. |
-| 112 | `title` | 레퍼런스 2: 민감성 피부 (동아제약) | Reference 2: Sensitive Skin (Dong-A Pharmaceutical) |
-| 113 | `item` | 여드름 등 **민감성 피부 고민이 있는 쇼퍼**를 타깃으로, 동아제약 제품 사용 후 **사용 전·후 변화**를 시각적으로 보여줘요. | Targets **shoppers with sensitive skin concerns** such as acne, visually showing the **before & after results** from using Dong-A Pharmaceutical products. |
-| 114 | `item` | **한국 약국 화장품은 미국에서, 아마존에서도 구하기 어렵다**는 점을 강조해 **YAMI에서 사야 할 이유**를 만들어요. | Emphasizes that **Korean pharmacy skincare is hard to find in the U.S.—even on Amazon**, creating a compelling **reason to buy on YAMI**. |
-| 115 | `item` | **YAMI는 정품만 취급하기 때문에 가품 걱정이 없다**는 점도 강조해요. | Also highlights that **YAMI only carries authentic products, so there's zero worry about counterfeit products**. |
-| 116 | `title` | 레퍼런스 3: 메인 제품 2개에 집중 | Reference 3: Focusing on Just 2 Main Products |
-| 117 | `item` | 제품을 **2개만** 골라 집중해요. | Narrows the spotlight to **just 2 products**. |
-| 118 | `item` | 제품을 **직접 얼굴에 바르고**, 사용 후 피부가 어떻게 좋아졌는지 **사용 전·후**로 보여주며, 제품별 베네핏(왜 이 제품을 선택했는지)을 함께 전달해요. | Shows **applying each product directly to the face**, proves how the skin improved with a **before & after**, and shares each product's benefits (why they chose it). |
-| 119 | `title` | 레퍼런스 4: 메이크업 | Reference 4: Makeup |
-| 120 | `item` | 메이크업 제품을 **직접 착용**하고, 기존에 쓰던 제품이나 미국 제품과 비교해 **얼마나 편리한지** 전달해요. | Shows **wearing the makeup product directly** and highlights **how much more convenient it is** compared to their usual go-to or U.S. products. |
-| 121 | `item` | **편리한 디자인**을 강조하고, **8시간 후에도 처음 그대로 유지된 모습**을 보여줘요. | Highlights the **convenient design** and shows **staying power that still looks freshly applied 8 hours later**. |
-| 122 | `item` | 제품의 **핵심 베네핏**과 함께 '이 정도로 다르다'는 점을 보여줘서, 시청자가 **쓰던 제품에서 갈아타고 싶게** 만들어요. | Pairs the product's **core benefits** with a clear "here's how different it is" moment so viewers **want to switch from what they currently use**. |
-| 123 | `keyPoint` | 메인 제품 2~3개 → 직접 발라서 Before & After → 제품별 선택 이유 → 'YAMI에서 사야 하는 이유'(구하기 어려운 제품, 정품 보장, 가격). | 2–3 main products → apply directly for before & after → why you chose each product → "why buy on YAMI" (hard-to-find products, authentic products guaranteed, great pricing). |
-| 124 | `title` | 퍼스널케어: 헤어·두피 케어 (예: EPAIS) | Personal Care: Hair & Scalp Care (e.g., EPAIS) |
-| 125 | `item` | 🛒 **제품 구매 전 꼭 확인해 주세요! (EPAIS 배정 크리에이터)** | 🛒 **Please read before you buy! (Creators assigned EPAIS)** |
-| 126 | `item` | EPAIS 제품을 배정받으셨다면, **반드시 아래 링크에 있는 제품 중 하나를 선택해 구매해 주세요.** 아래 제품은 **미국 야미 창고에서 직접 배송**됩니다. | If you've been assigned EPAIS, **you must choose one of the products at the link below.** These **ship directly from Yami's U.S. warehouse.** |
-| 127 | `item` | ⚠️ 다른 EPAIS 상품을 구매하시면 셀러가 한국에서 배송하는 제품일 수 있어, 받기까지 시간이 오래 걸릴 수 있어요. | ⚠️ Other EPAIS listings may ship from a seller in Korea and can take much longer to arrive. |
-| 128 | `buttonLabel` | 미국 배송 EPAIS 제품 보기 | Shop U.S.-shipped EPAIS products |
-| 129 | `badge` | ⭐ 베스트 샘플 영상 | ⭐ Best sample video |
-| 130 | `fallbackCta` | 📺 인스타그램에서 영상 보기 | 📺 Watch on Instagram |
-| 131 | `heading` | ⭐ 베스트 샘플 영상: 이렇게 찍어주세요 | ⭐ Best sample video: shoot it like this |
-| 132 | `intro` | 이 영상은 **제품의 장점을 눈에 보이게** 잘 보여준 베스트 예시예요. 촬영 전 꼭 참고해 주세요. | This video is a best-practice example of **showing the product's benefits visually**. Please watch it before you shoot. |
-| 133 | `item` | **사용감:** 바를 때 어떤 느낌인지(쿨링감, 제형, 떡지지 않는 마무리)를 실제 사용 장면으로 보여줘요. | **How it feels:** Shows what it's like to apply (cooling feel, texture, non-greasy finish) through real use. |
-| 134 | `item` | **베네핏:** 꾸준히 사용했을 때 얻을 수 있는 변화(**풍성해 보이는 볼륨, 뿌리 볼륨, 두피 영양**)를 사용 전·후로 보여줘요. | **Benefits:** Shows the change you can see with regular use (**fuller-looking volume, root lift, scalp nourishment**) with a before & after. |
-| 135 | `item` | **가격 경쟁력:** **Amazon과 비교했을 때 YAMI가 더 저렴하다**는 점을 강조해요. | **Price advantage:** Highlights that **YAMI is cheaper than Amazon**. |
-| 136 | `title` | 💡 Amazon과 가격을 비교할 때는 '묶음 가격'끼리 비교해 주세요 | 💡 When comparing with Amazon, compare bundle prices |
-| 137 | `leadBullet` | EPAIS는 **묶음(번들) 상품의 가격 혜택이 더 커요.** 단품끼리 비교하지 말고, **3개 묶음 가격끼리** 비교해 주세요. | EPAIS bundles offer **bigger savings**. Don't compare single items; compare the **3-pack prices**. |
-| 138 | `compareHeading` | 비교 기준 상품: | Products to compare: |
-| 139 | `label` | EPAIS 두피 강화 앰플 5.07 fl oz × 3개 세트 | EPAIS Scalp Boosting Ampoule 5.07 fl oz × 3 |
-| 140 | `label` | EPAIS PDRN Scalp Serum, pack of 3 | EPAIS PDRN Scalp Serum, pack of 3 |
-| 141 | `closingBullet` | 가격은 바뀔 수 있으니, **촬영 당일 두 사이트의 실제 가격을 확인**한 뒤 언급해 주세요. | Prices change, so **check both sites' actual prices on the day you shoot** before mentioning them. |
-| 142 | `label` | 레퍼런스 영상 1 | Reference video 1 |
-| 143 | `label` | 레퍼런스 영상 2 | Reference video 2 |
-| 144 | `videoAlert` | ⚠️ **두 레퍼런스 영상 모두 이 구성을 잘 표현하고 있어요. 촬영 전 반드시 두 영상을 처음부터 끝까지 전체 다 참고해 주세요!** | ⚠️ **Both reference videos demonstrate this flow really well. Before filming, be sure to watch both videos all the way through from start to finish!** |
-| 145 | `heading` | 영상 구성 흐름 | Video Flow |
-| 146 | `item` | 순서 | Step |
-| 147 | `item` | 이렇게 보여주세요 | How to show it |
-| 148 | `item` | ① 두피 고민 | ① Scalp concerns |
-| 149 | `item` | 나의 **두피 고민을 시각적으로** 보여주세요. | Show your **scalp concerns visually** on camera. |
-| 150 | `item` | ② Before & After | ② Before & After |
-| 151 | `item` | 관리 방법을 공유하기 전에, **좋아진 두피 상태를 사용 전·후(Before & After)** 형식으로 먼저 보여주세요. | Before sharing your routine, show the **improved scalp condition first in a before & after** format. |
-| 152 | `item` | ③ 관리 방법 + 베네핏 | ③ Routine + benefits |
-| 153 | `item` | 실제 관리 방법을 공유하면서 제품의 베네핏을 강조해 주세요. (아래 핵심 장면 참고) | Highlight the product's benefits while sharing your actual routine. (See the key scenes below) |
-| 154 | `bulletsHeading` | 꼭 담아야 할 핵심 장면 (EPAIS 예시) | Must-Include Key Scenes (EPAIS Example) |
-| 155 | `item` | **앰플 제형:** 돌려서 오픈한 뒤 누르면 **앰플이 엄청나게 나오는 장면**을 시각적으로 강조해 주세요. 그런데도 **떡지지 않아요.** | **Ampoule texture:** Twist open, press down, and visually highlight **how generously the ampoule dispenses**—yet it **won't leave hair greasy or flat.** |
-| 156 | `item` | **두피 특화 엑소좀:** **모공보다 3008배 작은 두피 특화 엑소좀**이 들어있다는 점을 강조해 주세요. | **Scalp-specific exosome:** Highlight that it contains **scalp-specific exosomes 3,008x smaller than pores**. |
-| 157 | `item` | **실제 사용 장면:** 실제로 **머리를 감고 바르는 장면**을 연출해 주세요. | **Real-life use:** Film yourself actually **washing your hair and applying the product**. |
-| 158 | `item` | **뿌리볼륨:** **젖은 머리에 바른 뒤 말리면 뿌리볼륨이 산다**는 점을 보여주세요. | **Root volume:** Show how **applying it to wet hair and drying it boosts your root volume**. |
-| 159 | `item` | **리프팅 효과는 덤:** **빗질을 하면서 두피 자극**까지 할 수 있어 리프팅 효과는 덤이에요. | **Bonus lifting effect:** **Brushing while stimulating the scalp** gives you a lifting effect as a bonus. |
-| 160 | `item` | 🚫 **절대로 제품만 보여주고 설명하지 말아주세요.** | 🚫 **Never just show the product and talk about it.** |
-| 161 | `item` | 실제로 사용하는 장면을 연출하고, **사용 전과 후의 차이를 시각적으로** 보여주세요. 그 과정 속에서 제품의 특장점을 자연스럽게 언급해 주시면 됩니다. | Film yourself actually using it and **visually show the before & after difference**. Naturally mention the product's key benefits as you go through that process. |
-| 162 | `keyPoint` | 두피 고민 → Before & After → 실제 사용(감고 → 바르고 → 말리고 → 빗질)하며 특장점 전달. | Scalp concerns → before & after → deliver key benefits while actually using it (wash → apply → dry → brush). |
-| 163 | `text` | 메인 제품을 2~3개로 좁혔나요? | Did you narrow it down to 2–3 main products? |
-| 164 | `text` | 직접 얼굴에 바르고 사용 전·후 차이를 화면으로 보여줬나요? | Did you apply them on your face and show the before & after on screen? |
-| 165 | `text` | (메이크업) 직접 착용하고 시간이 지난 뒤의 지속력을 보여줬나요? | (Makeup) Did you wear it and show how it holds up hours later? |
-| 166 | `text` | 사용 전·후(Before & After) 두피 변화를 화면으로 보여줬나요? | Did you show the before & after scalp change on screen? |
-| 167 | `text` | 제품을 실제로 사용하는 장면(감고 → 바르고 → 말리고 → 빗질)을 담았나요? | Did you film yourself actually using it (wash → apply → dry → brush)? |
-| 168 | `text` | 베스트 샘플 영상을 참고했나요? | Did you watch the best sample video? |
-| 169 | `text` | [해당 시] (Amazon 가격 비교 시) 3개 묶음 가격끼리 비교했나요? | [If applicable] (If comparing with Amazon) Did you compare 3-pack prices? |
-| 170 | `title` | 브랜딩 | Branding |
-| 171 | `summary` | 일반 브랜딩 (플랫폼 소개) · 앱 브랜딩 (앱 신규 유저 유입) | General Branding (Platform intro) · App Branding (App user acquisition) |
-| 172 | `intro` | 브랜딩 카테고리는 2가지 유형으로 나뉩니다: **YAMI 플랫폼 자체를 소개하는 일반 브랜딩**과 **YAMI 앱을 통한 신규 고객 유입에 집중하는 앱 브랜딩**이에요. 배정받은 유형의 가이드를 확인해 주세요. | The Branding category is divided into 2 types: **General Branding** (introducing the YAMI platform itself) and **App Branding** (focused on acquiring new users through the YAMI app). Please check the guide that matches your assignment. |
-| 173 | `title` | 1. 일반 브랜딩 (YAMI 플랫폼 소개) | 1. General Branding (Introducing the YAMI Platform) |
-| 174 | `lead` | 일반 브랜딩 영상의 핵심은 시청자가 **YAMI 플랫폼의 강점**을 자연스럽고 흥미롭게 이해하고, *"나도 한번 써보고 싶다"*고 느끼게 만드는 것이에요. | The goal of a General Branding video is to help viewers understand **YAMI's core strengths** in an engaging, relatable way so they feel inspired to try the platform themselves. |
-| 175 | `title` | 제품 선택 (카테고리를 배정받지 않은 경우) | Product selection (if no category is assigned) |
-| 176 | `body` | 브랜딩 영상은 제품을 자유롭게 고를 수 있어요. 구매 전에 아래 내용을 담당자에게 먼저 공유해 주세요. | For branding videos, you're free to choose your products. Before purchasing, please share the following with your Yami contact: |
-| 177 | `item` | 구매 예정 제품 목록 (제품명 또는 링크) | Your planned purchase list (product names or links) |
-| 178 | `item` | 촬영할 카테고리 (예: 식품, 뷰티, 생활용품) | The category you'll feature (e.g., food, beauty, home) |
-| 179 | `closing` | 담당자의 확인을 받은 뒤 구매하고 촬영해 주세요. | Please wait for our confirmation before purchasing and filming. |
-| 180 | `bulletsHeading` | 제품 선택 가이드 | Product Selection Guide |
-| 181 | `item` | 브랜딩 영상에서는 **소개할 제품을 자유롭게 선택**하실 수 있어요. 단, **YAMI의 강점(가격, 관세 부담 없음, 정품 보장, 빠른 배송 등)을 가장 효과적으로 보여줄 수 있는 제품**을 골라주세요. | For branding videos, you can **choose the featured products yourself**—just be sure to pick items that **highlight YAMI's strengths (pricing, no tariffs, authentic products, fast shipping, etc.) most effectively**. |
-| 182 | `item` | 특히 **가격 비교**를 활용하신다면, Amazon 등 미국 내 신뢰할 수 있는 다른 플랫폼보다 **YAMI 가격이 더 경쟁력 있는 제품**을 선택해 주세요. | If you plan to use a **price-comparison angle**, choose products where **YAMI offers better prices than other reliable U.S. platforms** (such as Amazon). |
-| 183 | `heading` | 레퍼런스 영상별 참고 포인트 | Reference Videos & Key Takeaways |
-| 184 | `title` | 레퍼런스 1: Q&A 포맷 (AI 보이스 인터뷰) | Reference 1: Q&A Format (AI Voice Interview) |
-| 185 | `item` | **AI 보이스가 미국 생활에 대해 질문하고 크리에이터가 답하는 Q&A 형식**으로, 지루하지 않고 몰입감 있게 플랫폼을 소개해요. | Uses an engaging **Q&A format where an AI voice asks about life in the U.S.** and the creator answers. |
-| 186 | `item` | 답변 속에 **YAMI의 강점**, 본인이 **YAMI를 이용하는 개인적인 이유**, 그리고 YAMI 덕분에 **미국 생활이 얼마나 편해졌는지**를 자연스럽게 녹여냈어요. | Naturally weaves in **YAMI's strengths**, her **personal reasons for using YAMI**, and **how much more convenient her life in the U.S. became** after using the platform. |
-| 187 | `title` | 레퍼런스 2: 가격 경쟁력 & 핵심 강점 비교 | Reference 2: Competitive Pricing & Core Strengths |
-| 188 | `item` | **경쟁력 있는 가격**, 고객에게 **추가 관세 부담이 없다는 점**, **정품 보장**, **빠른 배송** 등 YAMI의 핵심 강점을 명확하게 강조해요. | Clearly highlights YAMI's core strengths: **competitive pricing**, **no tariffs passed on to customers**, **authentic products**, and **fast shipping**. |
-| 189 | `item` | **실제 가격을 비교**하며, 일부 제품은 **한국 현지 가격보다도 YAMI가 더 저렴하다**는 점을 효과적으로 보여줘요. 단, 영상에서 **특정 리테일러나 매장 이름은 언급하지 말아주세요.** | Shows YAMI's pricing advantage by **comparing real prices**, highlighting that **some products are even cheaper on YAMI than in Korea**. Please **don't name any specific retailer or store** in your video. |
-| 190 | `title` | 레퍼런스 3: 1인 2역 대화 포맷 (신규 고객의 궁금증 해소) | Reference 3: Conversational Format (Answering New-Customer Doubts) |
-| 191 | `item` | **대화형(1인 2역) 포맷**으로 YAMI라는 새로운 플랫폼을 처음 알게 된 여정을 흥미롭게 풀어내요. | Uses a **conversational (dual-role) format** to walk through the creator's journey of discovering YAMI. |
-| 192 | `item` | Amazon보다 훨씬 저렴해서 **신규 고객이 가질 수 있는 의심이나 궁금증**을 또 다른 자아가 질문하고 답하는 방식으로 해소해, 시청자가 플랫폼을 정확히 이해하고 직접 써보고 싶게 만들어요. | Her other self asks the exact **questions and doubts new shoppers might have** (especially since prices are way cheaper than Amazon), educating viewers and motivating them to try YAMI. |
-| 193 | `item` | 실제로 구매한 **뷰티 제품들을 자연스럽게 함께 소개**해 신뢰감과 설득력을 높였어요. | Naturally integrates **beauty products she actually purchased** to build trust and make the video feel authentic. |
-| 194 | `keyPoint` | 흥미로운 포맷(Q&A·대화형·가격 비교) × YAMI 핵심 강점(가격, 관세 부담 없음, 정품 보장, 빠른 배송) × 강점을 잘 보여주는 제품 선택. | Engaging format (Q&A, conversational, price comparison) × YAMI's core strengths (pricing, no tariffs, authentic products, fast shipping) × products that highlight those strengths best. |
-| 195 | `title` | 2. 앱 브랜딩 (YAMI 앱 신규 유저 유입) | 2. App Branding (Acquiring New Users via the App) |
-| 196 | `videoNote` | 3개 레퍼런스 — 앱 다운로드 랜딩 페이지 & 앱 전용 혜택 소개 | 3 references — app download landing page & app-exclusive benefits |
-| 197 | `label` | 레퍼런스 1 | Reference 1 |
-| 198 | `label` | 레퍼런스 2 | Reference 2 |
-| 199 | `label` | 레퍼런스 3 | Reference 3 |
-| 200 | `lead` | 앱 브랜딩 홍보 시 전용 랜딩 페이지 **[미국 최대 아시안 마켓 Yami 앱 다운로드](https://www.yami.com/us/ko/app-download)**를 활용해 주세요. 웹보다 **YAMI 앱의 UI/UX가 훨씬 편리**하고, 실제로 신규 한국 고객은 웹보다 **앱 전환율이 훨씬 높으며 첫 구매부터 앱을 선택**하는 경우가 많아요. 전환율이 높은 앱으로 신규 고객 트래픽을 직접 안내하는 것이 목표입니다. | When promoting the app, please use our dedicated landing page: **[Download the Yami App — America's Largest Asian Market](https://www.yami.com/us/ko/app-download)**. YAMI's **app UI/UX is much smoother than the web**, and among new Korean customers, **app conversion is significantly higher**—many already choose the app even for their first purchase. The goal is to drive new user traffic directly to the higher-converting app. |
-| 201 | `bulletsHeading` | 앱 다운로드 페이지 & 촬영 포인트 | App Download Page & Filming Guidelines |
-| 202 | `item` | **랜딩 페이지 워크스루:** 앱을 다운로드해 첫 구매할 때 받을 수 있는 **앱 전용 쿠폰 혜택**을 중심으로 [미국 최대 아시안 마켓 Yami 앱 다운로드](https://www.yami.com/us/ko/app-download) 페이지를 소개해 주세요. | **Walk through the landing page:** Guide viewers through the [Download the Yami App — America's Largest Asian Market](https://www.yami.com/us/ko/app-download) page, focusing on the **app-exclusive coupon benefits** they unlock when downloading the app for their first purchase. |
-| 203 | `item` | **2번째 섹션 선정 상품 활용:** 랜딩 페이지 2번째 섹션에 뷰티, 주방가전, 홈 & 리빙 등 앱 전용 혜택 상품이 엄선되어 있어요. **선정 상품들을 화면으로 보여주고 그중 하나를 직접 구매**해 소개해 주세요. | **Feature the Section 2 curated picks:** The second section highlights curated app-exclusive products across beauty, kitchen appliances, and home & living. **Show these selected products on screen and purchase one of them** to include in your video. |
-| 204 | `item` | **제품보다 앱 혜택에 집중:** 구매한 제품을 자연스럽게 녹이되, **제품 자체보다 'YAMI 앱 혜택과 앱 사용 경험' 소개에 초점**을 맞춰 주세요. | **Focus on app benefits over the product:** Integrate the product you purchased naturally, but **keep the main spotlight on YAMI's app benefits rather than the product itself**. |
-| 205 | `item` | **레퍼런스 참고:** 위 3개 레퍼런스 영상 모두 이 앱 다운로드 페이지를 소개하고 있어요. 구매한 제품과 앱 전용 혜택을 어떻게 자연스럽게 함께 풀어내는지 참고해 주세요. | **Check the references:** All 3 reference videos above introduce this exact landing page—watch how each creator blends the app introduction, app-exclusive perks, and the products they bought. |
-| 206 | `item` | 꼭 소개해야 할 혜택 / 섹션 | Must-Highlight Benefit / Section |
-| 207 | `item` | 이렇게 안내해 주세요 | What to Share |
-| 208 | `item` | 신규 고객 첫 구매 중복 쿠폰 | Stackable First-Purchase Coupons |
-| 209 | `item` | **$10 할인 쿠폰(KOREA)** + 랜딩 페이지 내 **영상 속에 숨겨진 10% 쿠폰(WELCOME)** → **$10 KOREA + 10% WELCOME 중복 적용 가능!** | **$10 off coupon (KOREA)** stacked with the **10% off coupon (WELCOME) hidden in the landing page video** → **$10 KOREA + 10% WELCOME are stackable!** |
-| 210 | `item` | 할인 금액 계산기 (Calculator) | Discount Calculator Section |
-| 211 | `item` | 랜딩 페이지 내 **계산기 섹션**을 보여주며, 시청자가 본인의 **총 예상 할인 금액**을 직접 확인해 볼 수 있다는 점을 알려주세요. | Point out the **calculator section** on the landing page where shoppers can estimate their **total discount amount**. |
-| 212 | `item` | 재구매 고객 혜택 (2번째 섹션) | Returning Customer Benefit (Section 2) |
-| 213 | `item` | **10% 쿠폰(WELCOME26)**은 **첫 번째 구매를 완료한 뒤 다시 돌아온 재구매 고객**을 위해 설계된 2번째 혜택이에요. 고객이 다시 돌아올 수 있도록, **첫 구매 이후 두 번째 구매 시** 2번째 섹션의 앱 전용 혜택 선정 상품(뷰티, 주방가전, 홈 & 리빙 등)에서 이 혜택을 받을 수 있다는 점을 알려주세요. 해당 쿠폰 역시 **앱에서만 사용 가능**합니다. *(※ 레퍼런스 영상에서는 '기존 고객 혜택'으로 소개하고 있지만, 본래 목적은 첫 구매를 마치고 다시 YAMI를 찾는 재방문 고객을 위한 혜택이므로 이에 맞게 홍보해 주세요.)* | The **10% WELCOME26 coupon** is a second-order perk designed specifically for **returning customers who come back after completing their first purchase**. To encourage repeat visits, let viewers know they can use it on their **second purchase after their first order** across the curated Section 2 app-exclusive products (beauty, kitchen appliances, home & living). This coupon is also **app-only**. *(Note: While the reference videos refer to it as an "existing customer" perk, the real goal is to reward customers returning to YAMI after their first purchase—please promote it that way.)* |
-| 214 | `item` | 앱 전용 쿠폰 유의사항 | App-Only Coupon Note |
-| 215 | `item` | **모든 쿠폰은 YAMI 앱에서만 사용 가능**하다는 점을 꼭 명확하게 안내해 주세요. | Make sure viewers clearly know that **all coupons can only be redeemed through the YAMI app**. |
-| 216 | `title` | 🎟️ 앱 전용 쿠폰, 이렇게 안내해 주세요 | 🎟️ How to Explain App-Only Coupons |
-| 217 | `lead` | 쿠폰은 모두 **YAMI 앱에서만** 사용할 수 있어요. (웹에서는 사용 불가) 시청자가 헷갈리지 않도록 **첫 주문**과 **두 번째 주문** 혜택을 나눠서 안내해 주세요. | All coupons are **app-only**—they can only be used in the **YAMI app** (not on the web). To keep things clear for viewers, break down the **1st order** and **2nd order** benefits separately. |
-| 218 | `item` |  |  |
-| 219 | `item` | 1차 주문 (신규 고객) | 1st Order (New Customer) |
-| 220 | `item` | 2차 주문 (재구매 고객) | 2nd Order (Repeat Purchase) |
-| 221 | `item` | 사용 가능 | Availability |
-| 222 | `item` | YAMI 앱 전용 | YAMI app-only |
-| 223 | `item` | YAMI 앱 전용 | YAMI app-only |
-| 224 | `item` | 쿠폰 | Coupon |
-| 225 | `item` | **$10 신규 고객 쿠폰** (내 쿠폰 코드 또는 **KOREA**) **+ WELCOME 10%**, **중복 사용 가능** | **$10 new-customer coupon** (your coupon code or **KOREA**) **+ WELCOME 10%**, **can be stacked / used together** |
-| 226 | `item` | **WELCOME26** 10% 할인 | **WELCOME26** 10% off |
-| 227 | `item` | 적용 상품 | Eligible items |
-| 228 | `item` | 첫 구매 | First purchase |
-| 229 | `item` | **앱 전용 혜택 상품** (카테고리별로 선정된 상품) | **App-exclusive deal items** (selected items by category) |
-| 230 | `item` | 확인 방법 | How to check |
-| 231 | `item` | 결제 단계에서 두 쿠폰이 모두 적용됐는지 확인 | Confirm both coupons are applied at checkout |
-| 232 | `item` | 앱 랜딩 페이지에서 앱 전용 혜택 상품 확인 | Check the app-exclusive deal items on the app landing page |
-| 233 | `item` | 영상에서는 **1차 주문 혜택**을 중심으로, 쿠폰 코드를 입력하는 **앱 화면**을 보여주세요. ($10 쿠폰 + WELCOME 10% 중복 적용 장면) | In your video, focus on the **1st order benefit** and show the **app screen** where you enter the coupon codes (showing the $10 coupon + WELCOME 10% stacked together). |
-| 234 | `item` | 여유가 있다면 **2차 주문 혜택(WELCOME26)**도 한 줄로 덧붙여 주세요. 재구매까지 이어지게 하는 데 도움이 돼요. | If you have time, add a quick mention of the **2nd order benefit (WELCOME26)** too—it helps encourage repeat purchases. |
-| 235 | `item` | 💬 **멘트 예시:** "YAMI 앱에서 첫 주문하면 **$10 쿠폰에 WELCOME 10%까지 중복 할인**! 두 번째 주문도 앱에서 **WELCOME26**으로 10% 할인받을 수 있어요." | 💬 **Sample script:** "Get **$10 off plus 10% off with WELCOME—stacked together**—on your first order in the YAMI app! And on your second order, you can also get 10% off in the app with **WELCOME26**." |
-| 236 | `item` | ⚠️ 쿠폰을 사용한 주문은 크리에이터 프로그램 커미션 대상이 아니에요. (자세한 내용은 [크리에이터 프로그램 가입 안내](affiliate.html)) | ⚠️ Orders using a coupon are not eligible for Creator Program commissions. (See the [Creator Program Sign-Up Guide](affiliate.html) for details.) |
-| 237 | `keyPoint` | 앱 다운로드 전용 페이지 워크스루 → 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME) & 할인 계산기 → 첫 구매 후 재방문·재구매 고객용 10% WELCOME26(앱 전용) → 제품보다 'YAMI 앱 혜택' 중심 소개. | Walk through the app download page → stackable first-order coupons ($10 KOREA + hidden 10% WELCOME) & discount calculator → 10% WELCOME26 for returning customers on their second purchase (app-only) → spotlight YAMI app benefits over the product itself. |
-| 238 | `text` | [일반 브랜딩] YAMI의 강점(가격 경쟁력, 관세 부담 없음, 정품 보장, 빠른 배송 등)을 잘 보여줄 수 있는 제품을 선택했나요? | [General Branding] Did you choose products that effectively highlight YAMI's strengths (competitive pricing, no tariffs, authentic products, fast shipping, etc.)? |
-| 239 | `text` | [일반 브랜딩] 가격 비교를 활용하는 경우, 미국 내 다른 신뢰할 수 있는 플랫폼보다 YAMI 가격이 더 좋은 제품을 선정했나요? | [General Branding] If using a price-comparison angle, did you pick products with better prices on YAMI than on other reliable U.S. platforms? |
-| 240 | `text` | [일반 브랜딩] Q&A, 대화형, 가격 비교 등 흥미로운 포맷으로 신규 고객의 궁금증을 해소하고 YAMI를 써보고 싶게 만들었나요? | [General Branding] Did you use an engaging format (Q&A, conversational, price comparison, etc.) to answer new shoppers' doubts and inspire them to try YAMI? |
-| 241 | `text` | [앱 브랜딩] 앱 다운로드 랜딩 페이지의 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME), 할인 계산기, 그리고 첫 구매 후 두 번째 구매(재방문 고객)용 10% WELCOME26(모두 앱 전용)을 안내했나요? | [App Branding] Did you walk through the app download landing page's stackable first-purchase coupons ($10 KOREA + hidden 10% WELCOME), discount calculator, and the 10% WELCOME26 coupon for returning customers on their second purchase (all app-only)? |
-| 242 | `text` | [앱 브랜딩] 2번째 섹션 선정 상품들을 보여주고 그중 하나를 구매해 소개하되, 제품 자체보다 YAMI 앱 혜택 소개에 집중했나요? | [App Branding] Did you show the Section 2 curated picks and feature one you purchased while keeping the focus on YAMI app benefits rather than the product itself? |
-| 243 | `title` | 푸드 | Food |
-| 244 | `summary` | 간단하고 맛있는 레시피 · 동원 고추참치 · 저칼로리 | Easy, tasty recipes · Dongwon Spicy Tuna · Low-calorie |
-| 245 | `intro` | 푸드 레퍼런스 영상들의 공통점은 YAMI 식료품으로 만드는 **간단하지만 먹음직스러운 레시피**예요. 복잡한 요리보다는 **누구나 쉽게 따라 할 수 있는 레시피**로, 시청자가 *"나도 이거 사서 만들어 보고 싶다"*고 느끼게 해주세요. | What all great Food reference videos have in common is a **simple yet mouthwatering recipe** made with YAMI groceries. Skip complicated cooking—focus on **easy recipes anyone can follow** so viewers think, *"I want to buy this and make it myself."* |
-| 246 | `videoNote` | 레퍼런스 영상 1–5 | Reference videos 1–5 |
-| 247 | `label` | 레퍼런스 1 · 고추참치 (레시피 중심) | Reference 1 · Dongwon Spicy Tuna (Recipe-Focused) |
-| 248 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on an appetizing recipe and weaves in the YAMI introduction at the end |
-| 249 | `label` | 레퍼런스 2 · 킬로리 (저칼로리 면) | Reference 2 · KILLORIE (Low-Calorie Noodles) |
-| 250 | `caption` | 저칼로리·저당 면 브랜드 킬로리 활용 | Features KILLORIE low-calorie, low-sugar noodles |
-| 251 | `label` | 레퍼런스 3 · 열라면 vs 비빔면 | Reference 3 · Yeul Ramen vs. Paldo Bibim-myeon |
-| 252 | `caption` | 이열치열 vs 이냉치냉 비교·대결 구도로 재미 추가 | Adds fun with a "fighting heat with heat" vs. "fighting cold with cold" face-off |
-| 253 | `label` | 레퍼런스 4 · 물비빔국수 (레시피 중심) | Reference 4 · Mul-Bibim-Guksu (Recipe-Focused) |
-| 254 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on a crave-worthy cold spicy noodle recipe and introduces YAMI at the end |
-| 255 | `label` | 레퍼런스 5 · 고추참치 (저당·저칼로리) | Reference 5 · Dongwon Spicy Tuna (Low-Sugar) |
-| 256 | `caption` | 설탕 대신 저칼로리 알룰로스·저당 양념을 활용한 고추참치 레시피 | Spicy tuna recipe using low-calorie allulose and low-sugar seasonings instead of sugar |
-| 257 | `title` | 1. 추천 제품: 동원 고추참치 ⭐ | 1. Recommended Product: Dongwon Spicy Tuna (고추참치) ⭐ |
-| 258 | `item` | **동원 고추참치**는 현재 YAMI에서 **가장 잘 팔리는 제품 중 하나**예요. 푸드 콘텐츠를 요청받으셨다면 이 제품을 우선 추천드려요. | **Dongwon Spicy Tuna (고추참치)** is currently **one of the top-selling products on YAMI**. If you've been assigned a Food video, we recommend starting with this item first. |
-| 259 | `item` | **동원 일반참치**도 꾸준히 잘 팔리는 베스트셀러예요. | **Dongwon Original Tuna** is also a steady best seller. |
-| 260 | `item` | 예: **고추참치비빔밥**처럼 참치 하나로 뚝딱 만드는 한 끼 레시피 | Example: A quick one-bowl meal like **spicy tuna bibimbap** made effortlessly with a single can of tuna |
-| 261 | `title` | 2. 저칼로리·저당 제품 함께 활용하기 | 2. Pair With Low-Calorie & Low-Sugar Products |
-| 262 | `item` | YAMI의 타깃 시청자는 **체중 관리에 관심이 많아요.** 레시피에 **저칼로리·저당 제품**을 함께 활용해 주세요. | YAMI's target audience cares deeply about **weight management**. Try incorporating **low-calorie and low-sugar products** into your recipe. |
-| 263 | `item` | 예: 고추참치비빔밥을 만들 때 설탕 대신 **저칼로리 알룰로스**와 저칼로리 양념을 사용했어요. | Example: When making spicy tuna bibimbap, the creator used **low-calorie allulose** and low-calorie seasonings instead of sugar. |
-| 264 | `item` | **KILLORIE(킬로리)**: 저칼로리 면 브랜드로, YAMI에서 좋은 성과를 냈어요. (한국 쿠팡 저당 제품 베스트셀러, 짜왕을 만든 개발자가 만든 브랜드) | **KILLORIE**: A low-calorie noodle brand that has performed strongly on YAMI (a low-sugar best seller on Coupang in Korea, created by the developer behind Zhawang). |
-| 265 | `item` | 제품 패키지의 **칼로리·당 정보를 클로즈업**하면 저칼로리 포인트가 한눈에 전달돼요. | Getting a **close-up of the calorie and sugar info on the package** makes the low-calorie benefit immediately clear. |
-| 266 | `title` | 3. 재미 요소 넣기 | 3. Add a Fun Element |
-| 267 | `item` | 단순히 조리 과정만 보여주기보다 **재미있는 포인트**를 넣어주세요. | Go beyond just filming cooking steps—add a **fun twist or angle**. |
-| 268 | `item` | 예: 팔도비빔면 영상에서는 **비빔면 vs 열라면**을 비교하며 **이냉치냉 vs 이열치열** 대결 구도로 재미를 더했어요. | Example: The Paldo Bibim-myeon video compared **Paldo Bibim-myeon (spicy cold noodles) vs. Yeul Ramen (spicy hot ramen)** in a fun **"fighting cold with cold" (이냉치냉) vs. "fighting heat with heat" (이열치열)** face-off. |
-| 269 | `item` | 비교, 대결, 의외의 조합처럼 시청자가 끝까지 보고 싶어지는 장치를 활용해 보세요. | Try comparisons, face-offs, or unexpected combos—anything that makes viewers want to keep watching until the end. |
-| 270 | `title` | 4. 레시피 영상 구성 (예시) | 4. Recipe Video Flow (Example) |
-| 271 | `item` | 순서 | Step |
-| 272 | `item` | 이렇게 보여주세요 | How to show it |
-| 273 | `item` | ① 훅 | ① Hook |
-| 274 | `item` | 먹음직스러운 **완성샷** 또는 재미있는 비교 구도로 시작 | Open with an appetizing **finished-dish shot** or a fun comparison setup |
-| 275 | `item` | ② YAMI 언박싱 | ② YAMI unboxing |
-| 276 | `item` | 구매한 식료품을 YAMI 박스에서 꺼내기 (공통 가이드 ①) | Take the groceries you bought out of the YAMI box (Common guide ①) |
-| 277 | `item` | ③ 재료 소개 | ③ Ingredients |
-| 278 | `item` | 사용할 제품을 클로즈업 (베스트셀러, 저칼로리 포인트) | Close-up of the featured products (best seller, low-calorie callouts) |
-| 279 | `item` | ④ 간단 조리 | ④ Quick cooking |
-| 280 | `item` | 누구나 따라 할 수 있게 짧고 쉽게 | Keep it short and simple enough for anyone to follow |
-| 281 | `item` | ⑤ 먹방·리액션 | ⑤ Taste test & reaction |
-| 282 | `item` | 맛있게 먹는 모습과 솔직한 반응 | Enjoying a bite on camera with a genuine reaction |
-| 283 | `item` | ⑥ 앱 & 쿠폰 | ⑥ App & coupon |
-| 284 | `item` | 제품을 찾는 검색 키워드와 $10 쿠폰 등록 (공통 가이드 ②, ④) | Search keywords to find the products and how to apply the $10 coupon (Common guide ②, ④) |
-| 285 | `keyPoint` | 베스트셀러(동원 고추참치) × 간단한 레시피 × 저칼로리 제품 × 재미 요소. 그리고 'YAMI에서 사야 하는 이유'(가격, 빠른 배송, 한국 식료품 셀렉션)를 꼭 연결해 주세요. | Best seller (Dongwon Spicy Tuna (고추참치)) × simple recipe × low-calorie products × fun twist—and always connect it back to why to buy on YAMI (pricing, fast shipping, Korean grocery product selection). |
-| 286 | `text` | 추천 제품(동원 고추참치 등 베스트셀러)을 활용했나요? | Did you feature a recommended best seller (e.g. Dongwon Spicy Tuna)? |
-| 287 | `text` | 누구나 따라 할 수 있는 간단한 레시피인가요? | Is the recipe simple enough for anyone to follow? |
-| 288 | `text` | 저칼로리·저당 제품을 함께 활용했나요? | Did you include low-calorie or low-sugar products? |
-| 289 | `text` | 비교·대결 같은 재미 요소가 있나요? | Is there a fun element, like a comparison or face-off? |
+| 31 | `heading` | ⭐ 베스트 샘플 영상: 이렇게 찍어주세요 | ⭐ Best sample video: shoot it like this |
+| 32 | `intro` | 리빙크리에이터(Living Creator) 제품의 장점을 **눈에 보이게** 잘 보여준 베스트 예시예요. 촬영 전 꼭 참고해 주세요. | A best-practice example of showing Living Creator's product benefits **visually**. Please watch it before you shoot. |
+| 33 | `item` | **소재:** 브랜드가 사용하는 **소재의 장점**을 클로즈업으로 보여줘요. | **Material:** Close-ups that show the advantages of the **material** the brand uses. |
+| 34 | `item` | **전자레인지 사용 가능:** 용기째 전자레인지에 데우는 장면을 보여줘요. | **Microwave-safe:** Heating food in the container directly in the microwave. |
+| 35 | `item` | **분리 세척:** 겉 용기에서 **스테인리스 용기를 분리**해 간편하게 세척하는 과정을 보여줘요. | **Detachable for easy washing:** **Removing the stainless steel container** from the outer case and washing it easily. |
+| 36 | `item` | **도시락 활용:** **김밥이 딱 맞게 들어가는 사이즈**처럼, 도시락으로 활용하기 좋은 실제 사용 장면을 보여줘요. | **Lunch-box ready:** Real use, like a **container that fits gimbap perfectly**, perfect for a lunch box. |
+| 37 | `item` | 기능을 말로만 설명하지 않고, **하나하나 직접 시연**하는 것이 포인트예요. | The key is to **demonstrate each feature**, not just talk about it. |
+| 38 | `heading` | 네오플램(Neoflam) 전용 밀폐용기: 제품 특징 | Neoflam Dedicated Airtight Containers: Product Features |
+| 39 | `item` | 전용 펌프를 활용한 진공 밀봉 기술로 용기 내부의 공기를 효과적으로 제거하여 식재료의 신선함을 오래 유지합니다. | Vacuum-seal technology using a dedicated vacuum pump effectively removes air inside the container to keep ingredients fresh longer. |
+| 40 | `item` | 고품질 내열 유리 소재로 제작되어 전자레인지에 직접 데울 수 있어 일상적인 조리 및 가온 니즈를 충족합니다. | Made with high-quality heat-resistant glass, it can go straight into the microwave for everyday cooking and reheating needs. |
+| 41 | `item` | 밀봉 링과 튼튼한 잠금 장치 설계로 뒤집어도 국물이 새지 않아 안심하고 휴대할 수 있습니다. | Designed with a sealing ring and sturdy locking clips so liquids won't leak even when flipped upside down, making it safe to carry anywhere. |
+| 42 | `item` | 매끄러운 유리 표면은 기름때가 잘 끼지 않아 세척이 간편하고 냄새 배임이 적습니다. | The smooth glass surface resists grease buildup, making it easy to clean and less prone to lingering odors. |
+| 43 | `item` | 심플하고 깔끔한 투명 디자인으로 냉장고 내부를 한눈에 알아보기 쉽게 정돈할 수 있습니다. | The simple, clean transparent design keeps your fridge neatly organized so you can see everything at a glance. |
+| 44 | `note` | **레퍼런스 영상을 참고해, 위 특징을 말로만 설명하지 말고 모두 화면으로 보여주세요.** 촬영 방법은 아래 표를 참고해 주세요. | **Check the reference video and visually show every feature above on screen instead of only talking about them.** Refer to the table below for how to film each one. |
+| 45 | `item` | 단순히 음식을 담는 장면이 아니라, **일반 용기·식기와 비교했을 때 어떤 불편함을 해결해 주는지** 보여주세요. | Don't just show food going into a container—show **what everyday frustrations it solves compared to regular containers and dishware**. |
+| 46 | `item` | **말로만 설명하지 말고, 눈에 보이게 시연해 주세요.** 레퍼런스 영상을 참고해 각 기능이 실제로 눈에 띄도록 촬영해 주세요. | **Don't just explain it—demonstrate it visually.** Check the reference video and film each feature so it clearly stands out on screen. |
+| 47 | `item` | 기능 | Feature |
+| 48 | `item` | 이렇게 보여주세요 | How to show it |
+| 49 | `item` | 밀봉·진공 기술 | Vacuum-seal technology |
+| 50 | `item` | **김 봉지를 넣고 전용 펌프로 공기를 빼면** 봉지가 쪼그라드는 장면 → 공기를 완벽하게 빼서 신선 식품을 더 오래 보관 | **Place a seaweed snack pack inside and pump out the air with the dedicated vacuum pump** so the pack shrinks → removes air completely to keep fresh food fresher longer |
+| 51 | `item` | 신선함 유지 | Freshness retention |
+| 52 | `item` | (가능하면) 같은 재료를 **이 용기 vs 일반 용기**에 넣고 며칠 뒤 상태를 비교하는 Before & After | (If possible) A before-and-after comparing the same ingredient stored in **this container vs. a regular container** after a few days |
+| 53 | `item` | 밀폐력 | Leakproof seal |
+| 54 | `item` | **물을 넣고 흔들어도** 새지 않는 장면 | **Filling it with water and shaking it** to show zero leaks |
+| 55 | `item` | 전면 유리 (뚜껑 포함) | Full glass body (including lid) |
+| 56 | `item` | 밖에서도 내용물이 잘 보이는 장면 | A clear view of what's inside from the outside |
+| 57 | `item` | 전자레인지 사용 가능 | Microwave safe |
+| 58 | `item` | 용기째 그대로 전자레인지에 돌리는 장면 | Putting the container straight into the microwave |
+| 59 | `item` | 식기세척기 사용 가능 | Dishwasher safe |
+| 60 | `item` | 용기와 식기를 식기세척기에 넣는 장면 | Loading the containers and dishware into the dishwasher |
+| 61 | `item` | 다양한 사이즈 | Multiple sizes |
+| 62 | `item` | 사이즈별로 나란히 놓거나 겹쳐 쌓은 장면 | Lining up the different sizes side by side or stacking them neatly |
+| 63 | `item` | 심플한 구조 = 쉬운 세척 | Simple design = easy to wash |
+| 64 | `item` | 분리하고 세척하는 간단한 과정 | A quick clip of taking the parts apart and washing them effortlessly |
+| 65 | `keyPoint` | 제품의 장점을 직접 시연해 주세요. 시청자가 일반 제품과 비교해 어떤 점이 더 좋은지 한눈에 이해하고 구매 욕구를 느낄 수 있도록 담아주세요. | Demonstrate the product's strengths directly on screen so viewers can immediately see how it outperforms regular products and feel inspired to buy. |
+| 66 | `text` | [헤트라스] 언박싱 후 실제 사용 공간에 배치하고, 패키지 디자인이 인테리어 소품처럼 보이게 촬영했나요? | [Hetras] After unboxing, did you place each item in its real-life space so the packaging shines as decor? |
+| 67 | `text` | [주방가전] 단순 요리 영상이 아니라 핵심 기능(온도 조절, 열 보존, 분리형 케이블, 팬 2종 등)이 눈에 띄게 시연되었나요? | [Kitchen Appliances] Are the core features (temperature control, heat retention, detachable cord, both pans, etc.) clearly demonstrated rather than just cooking steps? |
+| 68 | `text` | [밀폐진공용기 & 식기] 말로만 설명하지 않고 제품의 장점을 직접 시연해 일반 제품보다 좋은 점이 한눈에 드러나게 보여줬나요? | [Vacuum-Seal Airtight Containers & Dishware] Did you visually demonstrate the product's strengths so viewers can clearly see how it beats regular products? |
+| 69 | `text` | 네오플램 제품 특징 5가지를 모두 화면으로 보여줬나요? | Did you show all 5 Neoflam product features visually on screen? |
+| 70 | `text` | [해당 시] 밀폐용기·식기 제품이라면 베스트 샘플 영상을 참고했나요? | [If applicable] For containers and dishware, did you watch the best sample video? |
+| 71 | `title` | 맘 & 베이비 | Mom & Baby |
+| 72 | `summary` | 전체 제품 프리뷰 · 자녀와 실제 사용 · 강조 포인트 | Full product preview · Real-life use with your child · Key highlights |
+| 73 | `intro` | 맘 & 베이비 영상이 좋은 성과를 내는 데에는 공통된 이유가 있어요. 성과가 좋았던 영상들은 **구매한 제품을 처음에 한 번에 보여주고**, 이어서 **자녀와 함께 실제로 사용하는 모습**을 보여줍니다. 시청자가 *"우리 아이에게도 똑같은 제품을 사주고 싶다"*고 느끼게 만드는 것이 목표예요. | Top-performing Mom & Baby videos share a clear formula. The best videos **show all the purchased products together right at the start**, then follow up with **real-life scenes using them with your child**. The goal is to make viewers think, *"I want to buy this exact same product for my child too."* |
+| 74 | `videoNote` | 여러 레퍼런스 중 자녀와 함께 제품을 실제로 사용하는 장면만 모아 편집 | Edited compilation of real-life product-use scenes with children from multiple references |
+| 75 | `title` | 1. 오프닝: 구매한 제품 전체 프리뷰 = 훅 | 1. Opening: Full Product Preview = Hook |
+| 76 | `item` | 영상 초반에 이번 영상에서 소개할 **제품을 한 번에 모두 보여주세요.** 어떤 제품이 나올지 미리 보여주는 것 자체가 훅이 됩니다. | At the beginning of the video, **show all the products you'll feature at once.** Previewing what's coming up acts as the hook itself. |
+| 77 | `item` | 이 프리뷰는 **YAMI 박스 언박싱과 함께** 보여주세요. (공통 가이드 ① 언박싱: 영상 시작 10초 이내) | Show this preview **alongside your YAMI box unboxing**. (Common guide ① Unboxing: within the first 10 seconds) |
+| 78 | `title` | 2. 자녀와 함께 실제로 사용하기 | 2. Real-Life Use With Your Child |
+| 79 | `item` | 제품을 나열하는 데서 끝내지 말고, **자녀와 함께 직접 사용하는 장면**을 보여주세요. (이유식 먹이기, 간식 주기, 목욕·스킨케어 등) | Don't stop at lining up the products—show **scenes actually using them with your child** (feeding baby food, giving snacks, bath time, skincare, etc.). |
+| 80 | `item` | 아이의 반응과 엄마·아빠가 느끼는 편리함이 자연스럽게 담기도록 촬영해 주세요. | Film naturally so both your child's reactions and how convenient the product is for parents come through. |
+| 81 | `title` | 3. 이렇게 강조해 주세요 | 3. Key Points to Highlight |
+| 82 | `item` | 강조 포인트 | What to highlight |
+| 83 | `item` | 이렇게 보여주세요 (예시) | How to show it (examples) |
+| 84 | `item` | 미국에서 믿을 수 있는 한국 육아용품 구하기가 어렵다 | Hard to find trustworthy Korean baby products in the U.S. |
+| 85 | `item` | "미국에서는 믿고 먹일 한국 이유식/육아템 찾기가 정말 어려운데, YAMI에는 다 있어요"처럼 실제 경험을 이야기하기 | Share your real experience—e.g., "It's so hard to find Korean baby food and baby essentials you can trust in the U.S., and YAMI has everything." |
+| 86 | `item` | 깨끗한 성분 | Clean ingredients |
+| 87 | `item` | 이유식·간식의 **성분표를 클로즈업**하고, 어떤 점이 안심되는지 설명하기 | Get a **close-up of the ingredient label** on the baby food or snacks and explain what gives you peace of mind |
+| 88 | `item` | 실제로 얻는 베네핏 | Real-life benefits |
+| 89 | `item` | 아이가 잘 먹는 모습, 육아가 편해지는 순간 등 자녀와 함께하는 장면 속에서 보여주기 | Show it right inside moments with your child—like your child happily eating or moments when parenting gets easier |
+| 90 | `item` | 왜 YAMI인가 | Why YAMI |
+| 91 | `item` | 미국에서 구하기 어려운 한국·일본 육아용품의 다양한 셀렉션 + 경쟁력 있는 가격 (공통 가이드 ③) | Wide product selection of hard-to-find Korean & Japanese baby products in the U.S. + competitive pricing (Common guide ③) |
+| 92 | `keyPoint` | 전체 제품 프리뷰(훅) → 자녀와 실제 사용 → "우리 아이에게도 사주고 싶다". 제품의 장점과 함께 'YAMI에서 사야 하는 이유'를 꼭 연결해 주세요. | Full product preview (hook) → real-life use with your child → "I want to buy this for my child too." Always connect the product's strengths to why shoppers should buy on YAMI. |
+| 93 | `text` | 영상 초반(10초 이내) YAMI 박스 언박싱과 함께 구매한 제품 전체 프리뷰를 훅으로 보여줬나요? | Did you open with a full product preview as your hook alongside the YAMI box unboxing (within the first 10 seconds)? |
+| 94 | `text` | 자녀와 함께 실제로 사용하는 장면(반응·편리함)을 자연스럽게 담았나요? | Did you naturally film real-life use with your child (reactions and convenience)? |
+| 95 | `text` | 이유식·간식의 성분표 클로즈업, 실제 베네핏, 그리고 YAMI에서 사야 하는 이유(한국·일본 육아용품 셀렉션 & 가격)를 함께 연결했나요? | Did you include a close-up of the ingredient label, real-life benefits, and why to buy on YAMI (Korean & Japanese baby product selection and pricing)? |
+| 96 | `title` | 뷰티 & 퍼스널케어 | Beauty & Personal Care |
+| 97 | `summary` | 뷰티 · 퍼스널케어: 헤어·두피 케어 | Beauty · Personal Care: Hair & Scalp Care |
+| 98 | `title` | 뷰티 | Beauty |
+| 99 | `lead` | 뷰티는 경쟁이 치열한 카테고리예요. 제품을 '소개'하는 것만으로는 부족해요. **직접 발라서 보여주는 눈에 보이는 차이**, 그리고 **왜 이 제품을 YAMI에서 사야 하는지**가 핵심입니다. | Beauty is a fiercely competitive category. Simply introducing a product isn't enough—what matters most is **showing a visible difference by applying it yourself** and **explaining why shoppers should buy it on YAMI**. |
+| 100 | `bulletsHeading` | 뷰티 촬영 기본 원칙 | Beauty Filming Ground Rules |
+| 101 | `item` | **한 영상에 너무 많은 제품을 담지 마세요.** 메인 제품 **2~3개**만 골라 그 제품에 집중해 주세요. | **Don't pack too many products into one video.** Pick just **2–3 main products** and stay focused on them. |
+| 102 | `item` | 제품을 **직접 얼굴에 바르는 장면**을 꼭 보여주세요. | Always include clips of yourself **applying the products directly onto your face**. |
+| 103 | `item` | 사용 후 피부가 어떻게 좋아졌는지 **사용 전·후(Before & After)**로 시각적으로 보여주세요. | Visually show how your skin improved afterward with a clear **before & after**. |
+| 104 | `item` | 제품마다 **베네핏, 즉 왜 이 제품을 선택했는지**를 함께 이야기해 주세요. | For each product, share its **benefits—and why you chose it**. |
+| 105 | `item` | **메이크업 제품**이라면 직접 착용하고, 기존에 쓰던 제품이나 미국 제품과 비교해 **얼마나 편리한지, 시간이 지나도 얼마나 유지되는지** 보여주세요. | For **makeup products**, wear them yourself and show **how much more convenient they are and how well their staying power holds up over time** compared to your usual products or U.S. alternatives. |
+| 106 | `heading` | 레퍼런스 영상별 참고 포인트 | Reference Videos & Key Takeaways |
+| 107 | `title` | 레퍼런스 1: 선크림 (미국 vs 일본 선크림 비교) | Reference 1: Sunscreen (U.S. vs. Japanese Sunscreen Comparison) |
+| 108 | `item` | 미국 선크림과 일본 선크림을 비교하며, 일본 제품이 **발림성, 텍스처** 등에서 얼마나 좋은지 시각적으로 보여줘요. | Compares a U.S. sunscreen with a Japanese sunscreen, visually showing how much better the Japanese formula is in **how it spreads / application and texture**. |
+| 109 | `item` | **굉장히 얇게 발리지만, 실제로 바른 부분은 검게 보호되고 있는 사진**(예: UV 카메라)을 보여줘요. | Shows **a shot proving that even though it applies super thin, the applied area is solidly protected in dark coverage** (e.g., a UV camera). |
+| 110 | `item` | **바르지 않은 얼굴 vs 바른 얼굴**을 비교해 제품이 실제로 효과가 있다는 것을 보여줘요. | Compares **bare skin vs. sunscreen-applied skin** to prove the product actually works. |
+| 111 | `title` | 레퍼런스 2: 민감성 피부 (동아제약) | Reference 2: Sensitive Skin (Dong-A Pharmaceutical) |
+| 112 | `item` | 여드름 등 **민감성 피부 고민이 있는 쇼퍼**를 타깃으로, 동아제약 제품 사용 후 **사용 전·후 변화**를 시각적으로 보여줘요. | Targets **shoppers with sensitive skin concerns** such as acne, visually showing the **before & after results** from using Dong-A Pharmaceutical products. |
+| 113 | `item` | **한국 약국 화장품은 미국에서, 아마존에서도 구하기 어렵다**는 점을 강조해 **YAMI에서 사야 할 이유**를 만들어요. | Emphasizes that **Korean pharmacy skincare is hard to find in the U.S.—even on Amazon**, creating a compelling **reason to buy on YAMI**. |
+| 114 | `item` | **YAMI는 정품만 취급하기 때문에 가품 걱정이 없다**는 점도 강조해요. | Also highlights that **YAMI only carries authentic products, so there's zero worry about counterfeit products**. |
+| 115 | `title` | 레퍼런스 3: 메인 제품 2개에 집중 | Reference 3: Focusing on Just 2 Main Products |
+| 116 | `item` | 제품을 **2개만** 골라 집중해요. | Narrows the spotlight to **just 2 products**. |
+| 117 | `item` | 제품을 **직접 얼굴에 바르고**, 사용 후 피부가 어떻게 좋아졌는지 **사용 전·후**로 보여주며, 제품별 베네핏(왜 이 제품을 선택했는지)을 함께 전달해요. | Shows **applying each product directly to the face**, proves how the skin improved with a **before & after**, and shares each product's benefits (why they chose it). |
+| 118 | `title` | 레퍼런스 4: 메이크업 | Reference 4: Makeup |
+| 119 | `item` | 메이크업 제품을 **직접 착용**하고, 기존에 쓰던 제품이나 미국 제품과 비교해 **얼마나 편리한지** 전달해요. | Shows **wearing the makeup product directly** and highlights **how much more convenient it is** compared to their usual go-to or U.S. products. |
+| 120 | `item` | **편리한 디자인**을 강조하고, **8시간 후에도 처음 그대로 유지된 모습**을 보여줘요. | Highlights the **convenient design** and shows **staying power that still looks freshly applied 8 hours later**. |
+| 121 | `item` | 제품의 **핵심 베네핏**과 함께 '이 정도로 다르다'는 점을 보여줘서, 시청자가 **쓰던 제품에서 갈아타고 싶게** 만들어요. | Pairs the product's **core benefits** with a clear "here's how different it is" moment so viewers **want to switch from what they currently use**. |
+| 122 | `keyPoint` | 메인 제품 2~3개 → 직접 발라서 Before & After → 제품별 선택 이유 → 'YAMI에서 사야 하는 이유'(구하기 어려운 제품, 정품 보장, 가격). | 2–3 main products → apply directly for before & after → why you chose each product → "why buy on YAMI" (hard-to-find products, authentic products guaranteed, great pricing). |
+| 123 | `title` | 퍼스널케어: 헤어·두피 케어 (예: EPAIS) | Personal Care: Hair & Scalp Care (e.g., EPAIS) |
+| 124 | `item` | 🛒 **제품 구매 전 꼭 확인해 주세요! (EPAIS 배정 크리에이터)** | 🛒 **Please read before you buy! (Creators assigned EPAIS)** |
+| 125 | `item` | EPAIS 제품을 배정받으셨다면, **반드시 아래 링크에 있는 제품 중 하나를 선택해 구매해 주세요.** 아래 제품은 **미국 야미 창고에서 직접 배송**됩니다. | If you've been assigned EPAIS, **you must choose one of the products at the link below.** These **ship directly from Yami's U.S. warehouse.** |
+| 126 | `item` | ⚠️ 다른 EPAIS 상품을 구매하시면 셀러가 한국에서 배송하는 제품일 수 있어, 받기까지 시간이 오래 걸릴 수 있어요. | ⚠️ Other EPAIS listings may ship from a seller in Korea and can take much longer to arrive. |
+| 127 | `buttonLabel` | 미국 배송 EPAIS 제품 보기 | Shop U.S.-shipped EPAIS products |
+| 128 | `badge` | ⭐ 베스트 샘플 영상 | ⭐ Best sample video |
+| 129 | `heading` | ⭐ 베스트 샘플 영상: 이렇게 찍어주세요 | ⭐ Best sample video: shoot it like this |
+| 130 | `intro` | 이 영상은 **제품의 장점을 눈에 보이게** 잘 보여준 베스트 예시예요. 촬영 전 꼭 참고해 주세요. | This video is a best-practice example of **showing the product's benefits visually**. Please watch it before you shoot. |
+| 131 | `item` | **사용감:** 바를 때 어떤 느낌인지(쿨링감, 제형, 떡지지 않는 마무리)를 실제 사용 장면으로 보여줘요. | **How it feels:** Shows what it's like to apply (cooling feel, texture, non-greasy finish) through real use. |
+| 132 | `item` | **베네핏:** 꾸준히 사용했을 때 얻을 수 있는 변화(**풍성해 보이는 볼륨, 뿌리 볼륨, 두피 영양**)를 사용 전·후로 보여줘요. | **Benefits:** Shows the change you can see with regular use (**fuller-looking volume, root lift, scalp nourishment**) with a before & after. |
+| 133 | `item` | **가격 경쟁력:** **Amazon과 비교했을 때 YAMI가 더 저렴하다**는 점을 강조해요. | **Price advantage:** Highlights that **YAMI is cheaper than Amazon**. |
+| 134 | `title` | 💡 Amazon과 가격을 비교할 때는 '묶음 가격'끼리 비교해 주세요 | 💡 When comparing with Amazon, compare bundle prices |
+| 135 | `leadBullet` | EPAIS는 **묶음(번들) 상품의 가격 혜택이 더 커요.** 단품끼리 비교하지 말고, **3개 묶음 가격끼리** 비교해 주세요. | EPAIS bundles offer **bigger savings**. Don't compare single items; compare the **3-pack prices**. |
+| 136 | `compareHeading` | 비교 기준 상품: | Products to compare: |
+| 137 | `label` | EPAIS 두피 강화 앰플 5.07 fl oz × 3개 세트 | EPAIS Scalp Boosting Ampoule 5.07 fl oz × 3 |
+| 138 | `label` | EPAIS PDRN Scalp Serum, pack of 3 | EPAIS PDRN Scalp Serum, pack of 3 |
+| 139 | `closingBullet` | 가격은 바뀔 수 있으니, **촬영 당일 두 사이트의 실제 가격을 확인**한 뒤 언급해 주세요. | Prices change, so **check both sites' actual prices on the day you shoot** before mentioning them. |
+| 140 | `label` | 레퍼런스 영상 1 | Reference video 1 |
+| 141 | `label` | 레퍼런스 영상 2 | Reference video 2 |
+| 142 | `videoAlert` | ⚠️ **두 레퍼런스 영상 모두 이 구성을 잘 표현하고 있어요. 촬영 전 반드시 두 영상을 처음부터 끝까지 전체 다 참고해 주세요!** | ⚠️ **Both reference videos demonstrate this flow really well. Before filming, be sure to watch both videos all the way through from start to finish!** |
+| 143 | `heading` | 영상 구성 흐름 | Video Flow |
+| 144 | `item` | 순서 | Step |
+| 145 | `item` | 이렇게 보여주세요 | How to show it |
+| 146 | `item` | ① 두피 고민 | ① Scalp concerns |
+| 147 | `item` | 나의 **두피 고민을 시각적으로** 보여주세요. | Show your **scalp concerns visually** on camera. |
+| 148 | `item` | ② Before & After | ② Before & After |
+| 149 | `item` | 관리 방법을 공유하기 전에, **좋아진 두피 상태를 사용 전·후(Before & After)** 형식으로 먼저 보여주세요. | Before sharing your routine, show the **improved scalp condition first in a before & after** format. |
+| 150 | `item` | ③ 관리 방법 + 베네핏 | ③ Routine + benefits |
+| 151 | `item` | 실제 관리 방법을 공유하면서 제품의 베네핏을 강조해 주세요. (아래 핵심 장면 참고) | Highlight the product's benefits while sharing your actual routine. (See the key scenes below) |
+| 152 | `bulletsHeading` | 꼭 담아야 할 핵심 장면 (EPAIS 예시) | Must-Include Key Scenes (EPAIS Example) |
+| 153 | `item` | **앰플 제형:** 돌려서 오픈한 뒤 누르면 **앰플이 엄청나게 나오는 장면**을 시각적으로 강조해 주세요. 그런데도 **떡지지 않아요.** | **Ampoule texture:** Twist open, press down, and visually highlight **how generously the ampoule dispenses**—yet it **won't leave hair greasy or flat.** |
+| 154 | `item` | **두피 특화 엑소좀:** **모공보다 3008배 작은 두피 특화 엑소좀**이 들어있다는 점을 강조해 주세요. | **Scalp-specific exosome:** Highlight that it contains **scalp-specific exosomes 3,008x smaller than pores**. |
+| 155 | `item` | **실제 사용 장면:** 실제로 **머리를 감고 바르는 장면**을 연출해 주세요. | **Real-life use:** Film yourself actually **washing your hair and applying the product**. |
+| 156 | `item` | **뿌리볼륨:** **젖은 머리에 바른 뒤 말리면 뿌리볼륨이 산다**는 점을 보여주세요. | **Root volume:** Show how **applying it to wet hair and drying it boosts your root volume**. |
+| 157 | `item` | **리프팅 효과는 덤:** **빗질을 하면서 두피 자극**까지 할 수 있어 리프팅 효과는 덤이에요. | **Bonus lifting effect:** **Brushing while stimulating the scalp** gives you a lifting effect as a bonus. |
+| 158 | `item` | 🚫 **절대로 제품만 보여주고 설명하지 말아주세요.** | 🚫 **Never just show the product and talk about it.** |
+| 159 | `item` | 실제로 사용하는 장면을 연출하고, **사용 전과 후의 차이를 시각적으로** 보여주세요. 그 과정 속에서 제품의 특장점을 자연스럽게 언급해 주시면 됩니다. | Film yourself actually using it and **visually show the before & after difference**. Naturally mention the product's key benefits as you go through that process. |
+| 160 | `keyPoint` | 두피 고민 → Before & After → 실제 사용(감고 → 바르고 → 말리고 → 빗질)하며 특장점 전달. | Scalp concerns → before & after → deliver key benefits while actually using it (wash → apply → dry → brush). |
+| 161 | `text` | 메인 제품을 2~3개로 좁혔나요? | Did you narrow it down to 2–3 main products? |
+| 162 | `text` | 직접 얼굴에 바르고 사용 전·후 차이를 화면으로 보여줬나요? | Did you apply them on your face and show the before & after on screen? |
+| 163 | `text` | (메이크업) 직접 착용하고 시간이 지난 뒤의 지속력을 보여줬나요? | (Makeup) Did you wear it and show how it holds up hours later? |
+| 164 | `text` | 사용 전·후(Before & After) 두피 변화를 화면으로 보여줬나요? | Did you show the before & after scalp change on screen? |
+| 165 | `text` | 제품을 실제로 사용하는 장면(감고 → 바르고 → 말리고 → 빗질)을 담았나요? | Did you film yourself actually using it (wash → apply → dry → brush)? |
+| 166 | `text` | 베스트 샘플 영상을 참고했나요? | Did you watch the best sample video? |
+| 167 | `text` | [해당 시] (Amazon 가격 비교 시) 3개 묶음 가격끼리 비교했나요? | [If applicable] (If comparing with Amazon) Did you compare 3-pack prices? |
+| 168 | `title` | 브랜딩 | Branding |
+| 169 | `summary` | 일반 브랜딩 (플랫폼 소개) · 앱 브랜딩 (앱 신규 유저 유입) | General Branding (Platform intro) · App Branding (App user acquisition) |
+| 170 | `intro` | 브랜딩 카테고리는 2가지 유형으로 나뉩니다: **YAMI 플랫폼 자체를 소개하는 일반 브랜딩**과 **YAMI 앱을 통한 신규 고객 유입에 집중하는 앱 브랜딩**이에요. 배정받은 유형의 가이드를 확인해 주세요. | The Branding category is divided into 2 types: **General Branding** (introducing the YAMI platform itself) and **App Branding** (focused on acquiring new users through the YAMI app). Please check the guide that matches your assignment. |
+| 171 | `title` | 1. 일반 브랜딩 (YAMI 플랫폼 소개) | 1. General Branding (Introducing the YAMI Platform) |
+| 172 | `lead` | 일반 브랜딩 영상의 핵심은 시청자가 **YAMI 플랫폼의 강점**을 자연스럽고 흥미롭게 이해하고, *"나도 한번 써보고 싶다"*고 느끼게 만드는 것이에요. | The goal of a General Branding video is to help viewers understand **YAMI's core strengths** in an engaging, relatable way so they feel inspired to try the platform themselves. |
+| 173 | `title` | 제품 선택 (카테고리를 배정받지 않은 경우) | Product selection (if no category is assigned) |
+| 174 | `body` | 브랜딩 영상은 제품을 자유롭게 고를 수 있어요. 구매 전에 아래 내용을 담당자에게 먼저 공유해 주세요. | For branding videos, you're free to choose your products. Before purchasing, please share the following with your Yami contact: |
+| 175 | `item` | 구매 예정 제품 목록 (제품명 또는 링크) | Your planned purchase list (product names or links) |
+| 176 | `item` | 촬영할 카테고리 (예: 식품, 뷰티, 생활용품) | The category you'll feature (e.g., food, beauty, home) |
+| 177 | `closing` | 담당자의 확인을 받은 뒤 구매하고 촬영해 주세요. | Please wait for our confirmation before purchasing and filming. |
+| 178 | `bulletsHeading` | 제품 선택 가이드 | Product Selection Guide |
+| 179 | `item` | 브랜딩 영상에서는 **소개할 제품을 자유롭게 선택**하실 수 있어요. 단, **YAMI의 강점(가격, 관세 부담 없음, 정품 보장, 빠른 배송 등)을 가장 효과적으로 보여줄 수 있는 제품**을 골라주세요. | For branding videos, you can **choose the featured products yourself**—just be sure to pick items that **highlight YAMI's strengths (pricing, no tariffs, authentic products, fast shipping, etc.) most effectively**. |
+| 180 | `item` | 특히 **가격 비교**를 활용하신다면, Amazon 등 미국 내 신뢰할 수 있는 다른 플랫폼보다 **YAMI 가격이 더 경쟁력 있는 제품**을 선택해 주세요. | If you plan to use a **price-comparison angle**, choose products where **YAMI offers better prices than other reliable U.S. platforms** (such as Amazon). |
+| 181 | `heading` | 레퍼런스 영상별 참고 포인트 | Reference Videos & Key Takeaways |
+| 182 | `title` | 레퍼런스 1: Q&A 포맷 (AI 보이스 인터뷰) | Reference 1: Q&A Format (AI Voice Interview) |
+| 183 | `item` | **AI 보이스가 미국 생활에 대해 질문하고 크리에이터가 답하는 Q&A 형식**으로, 지루하지 않고 몰입감 있게 플랫폼을 소개해요. | Uses an engaging **Q&A format where an AI voice asks about life in the U.S.** and the creator answers. |
+| 184 | `item` | 답변 속에 **YAMI의 강점**, 본인이 **YAMI를 이용하는 개인적인 이유**, 그리고 YAMI 덕분에 **미국 생활이 얼마나 편해졌는지**를 자연스럽게 녹여냈어요. | Naturally weaves in **YAMI's strengths**, her **personal reasons for using YAMI**, and **how much more convenient her life in the U.S. became** after using the platform. |
+| 185 | `title` | 레퍼런스 2: 가격 경쟁력 & 핵심 강점 비교 | Reference 2: Competitive Pricing & Core Strengths |
+| 186 | `item` | **경쟁력 있는 가격**, 고객에게 **추가 관세 부담이 없다는 점**, **정품 보장**, **빠른 배송** 등 YAMI의 핵심 강점을 명확하게 강조해요. | Clearly highlights YAMI's core strengths: **competitive pricing**, **no tariffs passed on to customers**, **authentic products**, and **fast shipping**. |
+| 187 | `item` | **실제 가격을 비교**하며, 일부 제품은 **한국 현지 가격보다도 YAMI가 더 저렴하다**는 점을 효과적으로 보여줘요. 단, 영상에서 **특정 리테일러나 매장 이름은 언급하지 말아주세요.** | Shows YAMI's pricing advantage by **comparing real prices**, highlighting that **some products are even cheaper on YAMI than in Korea**. Please **don't name any specific retailer or store** in your video. |
+| 188 | `title` | 레퍼런스 3: 1인 2역 대화 포맷 (신규 고객의 궁금증 해소) | Reference 3: Conversational Format (Answering New-Customer Doubts) |
+| 189 | `item` | **대화형(1인 2역) 포맷**으로 YAMI라는 새로운 플랫폼을 처음 알게 된 여정을 흥미롭게 풀어내요. | Uses a **conversational (dual-role) format** to walk through the creator's journey of discovering YAMI. |
+| 190 | `item` | Amazon보다 훨씬 저렴해서 **신규 고객이 가질 수 있는 의심이나 궁금증**을 또 다른 자아가 질문하고 답하는 방식으로 해소해, 시청자가 플랫폼을 정확히 이해하고 직접 써보고 싶게 만들어요. | Her other self asks the exact **questions and doubts new shoppers might have** (especially since prices are way cheaper than Amazon), educating viewers and motivating them to try YAMI. |
+| 191 | `item` | 실제로 구매한 **뷰티 제품들을 자연스럽게 함께 소개**해 신뢰감과 설득력을 높였어요. | Naturally integrates **beauty products she actually purchased** to build trust and make the video feel authentic. |
+| 192 | `keyPoint` | 흥미로운 포맷(Q&A·대화형·가격 비교) × YAMI 핵심 강점(가격, 관세 부담 없음, 정품 보장, 빠른 배송) × 강점을 잘 보여주는 제품 선택. | Engaging format (Q&A, conversational, price comparison) × YAMI's core strengths (pricing, no tariffs, authentic products, fast shipping) × products that highlight those strengths best. |
+| 193 | `title` | 2. 앱 브랜딩 (YAMI 앱 신규 유저 유입) | 2. App Branding (Acquiring New Users via the App) |
+| 194 | `videoNote` | 3개 레퍼런스 — 앱 다운로드 랜딩 페이지 & 앱 전용 혜택 소개 | 3 references — app download landing page & app-exclusive benefits |
+| 195 | `label` | 레퍼런스 1 | Reference 1 |
+| 196 | `label` | 레퍼런스 2 | Reference 2 |
+| 197 | `label` | 레퍼런스 3 | Reference 3 |
+| 198 | `lead` | 앱 브랜딩 홍보 시 전용 랜딩 페이지 **[미국 최대 아시안 마켓 Yami 앱 다운로드](https://www.yami.com/us/ko/app-download)**를 활용해 주세요. 웹보다 **YAMI 앱의 UI/UX가 훨씬 편리**하고, 실제로 신규 한국 고객은 웹보다 **앱 전환율이 훨씬 높으며 첫 구매부터 앱을 선택**하는 경우가 많아요. 전환율이 높은 앱으로 신규 고객 트래픽을 직접 안내하는 것이 목표입니다. | When promoting the app, please use our dedicated landing page: **[Download the Yami App — America's Largest Asian Market](https://www.yami.com/us/ko/app-download)**. YAMI's **app UI/UX is much smoother than the web**, and among new Korean customers, **app conversion is significantly higher**—many already choose the app even for their first purchase. The goal is to drive new user traffic directly to the higher-converting app. |
+| 199 | `bulletsHeading` | 앱 다운로드 페이지 & 촬영 포인트 | App Download Page & Filming Guidelines |
+| 200 | `item` | **랜딩 페이지 워크스루:** 앱을 다운로드해 첫 구매할 때 받을 수 있는 **앱 전용 쿠폰 혜택**을 중심으로 [미국 최대 아시안 마켓 Yami 앱 다운로드](https://www.yami.com/us/ko/app-download) 페이지를 소개해 주세요. | **Walk through the landing page:** Guide viewers through the [Download the Yami App — America's Largest Asian Market](https://www.yami.com/us/ko/app-download) page, focusing on the **app-exclusive coupon benefits** they unlock when downloading the app for their first purchase. |
+| 201 | `item` | **2번째 섹션 선정 상품 활용:** 랜딩 페이지 2번째 섹션에 뷰티, 주방가전, 홈 & 리빙 등 앱 전용 혜택 상품이 엄선되어 있어요. **선정 상품들을 화면으로 보여주고 그중 하나를 직접 구매**해 소개해 주세요. | **Feature the Section 2 curated picks:** The second section highlights curated app-exclusive products across beauty, kitchen appliances, and home & living. **Show these selected products on screen and purchase one of them** to include in your video. |
+| 202 | `item` | **제품보다 앱 혜택에 집중:** 구매한 제품을 자연스럽게 녹이되, **제품 자체보다 'YAMI 앱 혜택과 앱 사용 경험' 소개에 초점**을 맞춰 주세요. | **Focus on app benefits over the product:** Integrate the product you purchased naturally, but **keep the main spotlight on YAMI's app benefits rather than the product itself**. |
+| 203 | `item` | **레퍼런스 참고:** 위 3개 레퍼런스 영상 모두 이 앱 다운로드 페이지를 소개하고 있어요. 구매한 제품과 앱 전용 혜택을 어떻게 자연스럽게 함께 풀어내는지 참고해 주세요. | **Check the references:** All 3 reference videos above introduce this exact landing page—watch how each creator blends the app introduction, app-exclusive perks, and the products they bought. |
+| 204 | `item` | 꼭 소개해야 할 혜택 / 섹션 | Must-Highlight Benefit / Section |
+| 205 | `item` | 이렇게 안내해 주세요 | What to Share |
+| 206 | `item` | 신규 고객 첫 구매 중복 쿠폰 | Stackable First-Purchase Coupons |
+| 207 | `item` | **$10 할인 쿠폰(KOREA)** + 랜딩 페이지 내 **영상 속에 숨겨진 10% 쿠폰(WELCOME)** → **$10 KOREA + 10% WELCOME 중복 적용 가능!** | **$10 off coupon (KOREA)** stacked with the **10% off coupon (WELCOME) hidden in the landing page video** → **$10 KOREA + 10% WELCOME are stackable!** |
+| 208 | `item` | 할인 금액 계산기 (Calculator) | Discount Calculator Section |
+| 209 | `item` | 랜딩 페이지 내 **계산기 섹션**을 보여주며, 시청자가 본인의 **총 예상 할인 금액**을 직접 확인해 볼 수 있다는 점을 알려주세요. | Point out the **calculator section** on the landing page where shoppers can estimate their **total discount amount**. |
+| 210 | `item` | 재구매 고객 혜택 (2번째 섹션) | Returning Customer Benefit (Section 2) |
+| 211 | `item` | **10% 쿠폰(WELCOME26)**은 **첫 번째 구매를 완료한 뒤 다시 돌아온 재구매 고객**을 위해 설계된 2번째 혜택이에요. 고객이 다시 돌아올 수 있도록, **첫 구매 이후 두 번째 구매 시** 2번째 섹션의 앱 전용 혜택 선정 상품(뷰티, 주방가전, 홈 & 리빙 등)에서 이 혜택을 받을 수 있다는 점을 알려주세요. 해당 쿠폰 역시 **앱에서만 사용 가능**합니다. *(※ 레퍼런스 영상에서는 '기존 고객 혜택'으로 소개하고 있지만, 본래 목적은 첫 구매를 마치고 다시 YAMI를 찾는 재방문 고객을 위한 혜택이므로 이에 맞게 홍보해 주세요.)* | The **10% WELCOME26 coupon** is a second-order perk designed specifically for **returning customers who come back after completing their first purchase**. To encourage repeat visits, let viewers know they can use it on their **second purchase after their first order** across the curated Section 2 app-exclusive products (beauty, kitchen appliances, home & living). This coupon is also **app-only**. *(Note: While the reference videos refer to it as an "existing customer" perk, the real goal is to reward customers returning to YAMI after their first purchase—please promote it that way.)* |
+| 212 | `item` | 앱 전용 쿠폰 유의사항 | App-Only Coupon Note |
+| 213 | `item` | **모든 쿠폰은 YAMI 앱에서만 사용 가능**하다는 점을 꼭 명확하게 안내해 주세요. | Make sure viewers clearly know that **all coupons can only be redeemed through the YAMI app**. |
+| 214 | `title` | 🎟️ 앱 전용 쿠폰, 이렇게 안내해 주세요 | 🎟️ How to Explain App-Only Coupons |
+| 215 | `lead` | 쿠폰은 모두 **YAMI 앱에서만** 사용할 수 있어요. (웹에서는 사용 불가) 시청자가 헷갈리지 않도록 **첫 주문**과 **두 번째 주문** 혜택을 나눠서 안내해 주세요. | All coupons are **app-only**—they can only be used in the **YAMI app** (not on the web). To keep things clear for viewers, break down the **1st order** and **2nd order** benefits separately. |
+| 216 | `item` |  |  |
+| 217 | `item` | 1차 주문 (신규 고객) | 1st Order (New Customer) |
+| 218 | `item` | 2차 주문 (재구매 고객) | 2nd Order (Repeat Purchase) |
+| 219 | `item` | 사용 가능 | Availability |
+| 220 | `item` | YAMI 앱 전용 | YAMI app-only |
+| 221 | `item` | YAMI 앱 전용 | YAMI app-only |
+| 222 | `item` | 쿠폰 | Coupon |
+| 223 | `item` | **$10 신규 고객 쿠폰** (내 쿠폰 코드 또는 **KOREA**) **+ WELCOME 10%**, **중복 사용 가능** | **$10 new-customer coupon** (your coupon code or **KOREA**) **+ WELCOME 10%**, **can be stacked / used together** |
+| 224 | `item` | **WELCOME26** 10% 할인 | **WELCOME26** 10% off |
+| 225 | `item` | 적용 상품 | Eligible items |
+| 226 | `item` | 첫 구매 | First purchase |
+| 227 | `item` | **앱 전용 혜택 상품** (카테고리별로 선정된 상품) | **App-exclusive deal items** (selected items by category) |
+| 228 | `item` | 확인 방법 | How to check |
+| 229 | `item` | 결제 단계에서 두 쿠폰이 모두 적용됐는지 확인 | Confirm both coupons are applied at checkout |
+| 230 | `item` | 앱 랜딩 페이지에서 앱 전용 혜택 상품 확인 | Check the app-exclusive deal items on the app landing page |
+| 231 | `item` | 영상에서는 **1차 주문 혜택**을 중심으로, 쿠폰 코드를 입력하는 **앱 화면**을 보여주세요. ($10 쿠폰 + WELCOME 10% 중복 적용 장면) | In your video, focus on the **1st order benefit** and show the **app screen** where you enter the coupon codes (showing the $10 coupon + WELCOME 10% stacked together). |
+| 232 | `item` | 여유가 있다면 **2차 주문 혜택(WELCOME26)**도 한 줄로 덧붙여 주세요. 재구매까지 이어지게 하는 데 도움이 돼요. | If you have time, add a quick mention of the **2nd order benefit (WELCOME26)** too—it helps encourage repeat purchases. |
+| 233 | `item` | 💬 **멘트 예시:** "YAMI 앱에서 첫 주문하면 **$10 쿠폰에 WELCOME 10%까지 중복 할인**! 두 번째 주문도 앱에서 **WELCOME26**으로 10% 할인받을 수 있어요." | 💬 **Sample script:** "Get **$10 off plus 10% off with WELCOME—stacked together**—on your first order in the YAMI app! And on your second order, you can also get 10% off in the app with **WELCOME26**." |
+| 234 | `item` | ⚠️ 쿠폰을 사용한 주문은 크리에이터 프로그램 커미션 대상이 아니에요. (자세한 내용은 [크리에이터 프로그램 가입 안내](affiliate.html)) | ⚠️ Orders using a coupon are not eligible for Creator Program commissions. (See the [Creator Program Sign-Up Guide](affiliate.html) for details.) |
+| 235 | `keyPoint` | 앱 다운로드 전용 페이지 워크스루 → 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME) & 할인 계산기 → 첫 구매 후 재방문·재구매 고객용 10% WELCOME26(앱 전용) → 제품보다 'YAMI 앱 혜택' 중심 소개. | Walk through the app download page → stackable first-order coupons ($10 KOREA + hidden 10% WELCOME) & discount calculator → 10% WELCOME26 for returning customers on their second purchase (app-only) → spotlight YAMI app benefits over the product itself. |
+| 236 | `text` | [일반 브랜딩] YAMI의 강점(가격 경쟁력, 관세 부담 없음, 정품 보장, 빠른 배송 등)을 잘 보여줄 수 있는 제품을 선택했나요? | [General Branding] Did you choose products that effectively highlight YAMI's strengths (competitive pricing, no tariffs, authentic products, fast shipping, etc.)? |
+| 237 | `text` | [일반 브랜딩] 가격 비교를 활용하는 경우, 미국 내 다른 신뢰할 수 있는 플랫폼보다 YAMI 가격이 더 좋은 제품을 선정했나요? | [General Branding] If using a price-comparison angle, did you pick products with better prices on YAMI than on other reliable U.S. platforms? |
+| 238 | `text` | [일반 브랜딩] Q&A, 대화형, 가격 비교 등 흥미로운 포맷으로 신규 고객의 궁금증을 해소하고 YAMI를 써보고 싶게 만들었나요? | [General Branding] Did you use an engaging format (Q&A, conversational, price comparison, etc.) to answer new shoppers' doubts and inspire them to try YAMI? |
+| 239 | `text` | [앱 브랜딩] 앱 다운로드 랜딩 페이지의 첫 구매 중복 쿠폰($10 KOREA + 영상 속 10% WELCOME), 할인 계산기, 그리고 첫 구매 후 두 번째 구매(재방문 고객)용 10% WELCOME26(모두 앱 전용)을 안내했나요? | [App Branding] Did you walk through the app download landing page's stackable first-purchase coupons ($10 KOREA + hidden 10% WELCOME), discount calculator, and the 10% WELCOME26 coupon for returning customers on their second purchase (all app-only)? |
+| 240 | `text` | [앱 브랜딩] 2번째 섹션 선정 상품들을 보여주고 그중 하나를 구매해 소개하되, 제품 자체보다 YAMI 앱 혜택 소개에 집중했나요? | [App Branding] Did you show the Section 2 curated picks and feature one you purchased while keeping the focus on YAMI app benefits rather than the product itself? |
+| 241 | `title` | 푸드 | Food |
+| 242 | `summary` | 간단하고 맛있는 레시피 · 동원 고추참치 · 저칼로리 | Easy, tasty recipes · Dongwon Spicy Tuna · Low-calorie |
+| 243 | `intro` | 푸드 레퍼런스 영상들의 공통점은 YAMI 식료품으로 만드는 **간단하지만 먹음직스러운 레시피**예요. 복잡한 요리보다는 **누구나 쉽게 따라 할 수 있는 레시피**로, 시청자가 *"나도 이거 사서 만들어 보고 싶다"*고 느끼게 해주세요. | What all great Food reference videos have in common is a **simple yet mouthwatering recipe** made with YAMI groceries. Skip complicated cooking—focus on **easy recipes anyone can follow** so viewers think, *"I want to buy this and make it myself."* |
+| 244 | `videoNote` | 레퍼런스 영상 1–5 | Reference videos 1–5 |
+| 245 | `label` | 레퍼런스 1 · 고추참치 (레시피 중심) | Reference 1 · Dongwon Spicy Tuna (Recipe-Focused) |
+| 246 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on an appetizing recipe and weaves in the YAMI introduction at the end |
+| 247 | `label` | 레퍼런스 2 · 킬로리 (저칼로리 면) | Reference 2 · KILLORIE (Low-Calorie Noodles) |
+| 248 | `caption` | 저칼로리·저당 면 브랜드 킬로리 활용 | Features KILLORIE low-calorie, low-sugar noodles |
+| 249 | `label` | 레퍼런스 3 · 열라면 vs 비빔면 | Reference 3 · Yeul Ramen vs. Paldo Bibim-myeon |
+| 250 | `caption` | 이열치열 vs 이냉치냉 비교·대결 구도로 재미 추가 | Adds fun with a "fighting heat with heat" vs. "fighting cold with cold" face-off |
+| 251 | `label` | 레퍼런스 4 · 물비빔국수 (레시피 중심) | Reference 4 · Mul-Bibim-Guksu (Recipe-Focused) |
+| 252 | `caption` | 먹고 싶게 만드는 레시피에 집중하고, 영상 엔딩에 YAMI 소개를 자연스럽게 연결 | Focuses on a crave-worthy cold spicy noodle recipe and introduces YAMI at the end |
+| 253 | `label` | 레퍼런스 5 · 고추참치 (저당·저칼로리) | Reference 5 · Dongwon Spicy Tuna (Low-Sugar) |
+| 254 | `caption` | 설탕 대신 저칼로리 알룰로스·저당 양념을 활용한 고추참치 레시피 | Spicy tuna recipe using low-calorie allulose and low-sugar seasonings instead of sugar |
+| 255 | `title` | 1. 추천 제품: 동원 고추참치 ⭐ | 1. Recommended Product: Dongwon Spicy Tuna (고추참치) ⭐ |
+| 256 | `item` | **동원 고추참치**는 현재 YAMI에서 **가장 잘 팔리는 제품 중 하나**예요. 푸드 콘텐츠를 요청받으셨다면 이 제품을 우선 추천드려요. | **Dongwon Spicy Tuna (고추참치)** is currently **one of the top-selling products on YAMI**. If you've been assigned a Food video, we recommend starting with this item first. |
+| 257 | `item` | **동원 일반참치**도 꾸준히 잘 팔리는 베스트셀러예요. | **Dongwon Original Tuna** is also a steady best seller. |
+| 258 | `item` | 예: **고추참치비빔밥**처럼 참치 하나로 뚝딱 만드는 한 끼 레시피 | Example: A quick one-bowl meal like **spicy tuna bibimbap** made effortlessly with a single can of tuna |
+| 259 | `title` | 2. 저칼로리·저당 제품 함께 활용하기 | 2. Pair With Low-Calorie & Low-Sugar Products |
+| 260 | `item` | YAMI의 타깃 시청자는 **체중 관리에 관심이 많아요.** 레시피에 **저칼로리·저당 제품**을 함께 활용해 주세요. | YAMI's target audience cares deeply about **weight management**. Try incorporating **low-calorie and low-sugar products** into your recipe. |
+| 261 | `item` | 예: 고추참치비빔밥을 만들 때 설탕 대신 **저칼로리 알룰로스**와 저칼로리 양념을 사용했어요. | Example: When making spicy tuna bibimbap, the creator used **low-calorie allulose** and low-calorie seasonings instead of sugar. |
+| 262 | `item` | **KILLORIE(킬로리)**: 저칼로리 면 브랜드로, YAMI에서 좋은 성과를 냈어요. (한국 쿠팡 저당 제품 베스트셀러, 짜왕을 만든 개발자가 만든 브랜드) | **KILLORIE**: A low-calorie noodle brand that has performed strongly on YAMI (a low-sugar best seller on Coupang in Korea, created by the developer behind Zhawang). |
+| 263 | `item` | 제품 패키지의 **칼로리·당 정보를 클로즈업**하면 저칼로리 포인트가 한눈에 전달돼요. | Getting a **close-up of the calorie and sugar info on the package** makes the low-calorie benefit immediately clear. |
+| 264 | `title` | 3. 재미 요소 넣기 | 3. Add a Fun Element |
+| 265 | `item` | 단순히 조리 과정만 보여주기보다 **재미있는 포인트**를 넣어주세요. | Go beyond just filming cooking steps—add a **fun twist or angle**. |
+| 266 | `item` | 예: 팔도비빔면 영상에서는 **비빔면 vs 열라면**을 비교하며 **이냉치냉 vs 이열치열** 대결 구도로 재미를 더했어요. | Example: The Paldo Bibim-myeon video compared **Paldo Bibim-myeon (spicy cold noodles) vs. Yeul Ramen (spicy hot ramen)** in a fun **"fighting cold with cold" (이냉치냉) vs. "fighting heat with heat" (이열치열)** face-off. |
+| 267 | `item` | 비교, 대결, 의외의 조합처럼 시청자가 끝까지 보고 싶어지는 장치를 활용해 보세요. | Try comparisons, face-offs, or unexpected combos—anything that makes viewers want to keep watching until the end. |
+| 268 | `title` | 4. 레시피 영상 구성 (예시) | 4. Recipe Video Flow (Example) |
+| 269 | `item` | 순서 | Step |
+| 270 | `item` | 이렇게 보여주세요 | How to show it |
+| 271 | `item` | ① 훅 | ① Hook |
+| 272 | `item` | 먹음직스러운 **완성샷** 또는 재미있는 비교 구도로 시작 | Open with an appetizing **finished-dish shot** or a fun comparison setup |
+| 273 | `item` | ② YAMI 언박싱 | ② YAMI unboxing |
+| 274 | `item` | 구매한 식료품을 YAMI 박스에서 꺼내기 (공통 가이드 ①) | Take the groceries you bought out of the YAMI box (Common guide ①) |
+| 275 | `item` | ③ 재료 소개 | ③ Ingredients |
+| 276 | `item` | 사용할 제품을 클로즈업 (베스트셀러, 저칼로리 포인트) | Close-up of the featured products (best seller, low-calorie callouts) |
+| 277 | `item` | ④ 간단 조리 | ④ Quick cooking |
+| 278 | `item` | 누구나 따라 할 수 있게 짧고 쉽게 | Keep it short and simple enough for anyone to follow |
+| 279 | `item` | ⑤ 먹방·리액션 | ⑤ Taste test & reaction |
+| 280 | `item` | 맛있게 먹는 모습과 솔직한 반응 | Enjoying a bite on camera with a genuine reaction |
+| 281 | `item` | ⑥ 앱 & 쿠폰 | ⑥ App & coupon |
+| 282 | `item` | 제품을 찾는 검색 키워드와 $10 쿠폰 등록 (공통 가이드 ②, ④) | Search keywords to find the products and how to apply the $10 coupon (Common guide ②, ④) |
+| 283 | `keyPoint` | 베스트셀러(동원 고추참치) × 간단한 레시피 × 저칼로리 제품 × 재미 요소. 그리고 'YAMI에서 사야 하는 이유'(가격, 빠른 배송, 한국 식료품 셀렉션)를 꼭 연결해 주세요. | Best seller (Dongwon Spicy Tuna (고추참치)) × simple recipe × low-calorie products × fun twist—and always connect it back to why to buy on YAMI (pricing, fast shipping, Korean grocery product selection). |
+| 284 | `text` | 추천 제품(동원 고추참치 등 베스트셀러)을 활용했나요? | Did you feature a recommended best seller (e.g. Dongwon Spicy Tuna)? |
+| 285 | `text` | 누구나 따라 할 수 있는 간단한 레시피인가요? | Is the recipe simple enough for anyone to follow? |
+| 286 | `text` | 저칼로리·저당 제품을 함께 활용했나요? | Did you include low-calorie or low-sugar products? |
+| 287 | `text` | 비교·대결 같은 재미 요소가 있나요? | Is there a fun element, like a comparison or face-off? |
 
 ## 4. Promotional Campaigns (campaign.html — 프로모션 캠페인) (51 strings)
 

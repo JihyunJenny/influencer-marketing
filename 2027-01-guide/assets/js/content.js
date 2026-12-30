@@ -420,11 +420,7 @@ window.GUIDE_CONTENT = {
               ko: "⭐ 베스트 샘플 영상",
               en: "⭐ Best sample video"
             },
-            instagramUrl: "https://www.instagram.com/p/DhRLaDXTHAh/",
-            fallbackCta: {
-              ko: "📺 인스타그램에서 영상 보기",
-              en: "📺 Watch on Instagram"
-            },
+            videoSrc: "assets/videos/home-kitchen/best-sample-living-creator.mp4",
             heading: {
               ko: "⭐ 베스트 샘플 영상: 이렇게 찍어주세요",
               en: "⭐ Best sample video: shoot it like this"
@@ -935,11 +931,7 @@ window.GUIDE_CONTENT = {
               ko: "⭐ 베스트 샘플 영상",
               en: "⭐ Best sample video"
             },
-            instagramUrl: "https://www.instagram.com/p/DhkDSByP2eK/",
-            fallbackCta: {
-              ko: "📺 인스타그램에서 영상 보기",
-              en: "📺 Watch on Instagram"
-            },
+            videoSrc: "assets/videos/beauty-personal-care/best-sample-epais.mp4",
             heading: {
               ko: "⭐ 베스트 샘플 영상: 이렇게 찍어주세요",
               en: "⭐ Best sample video: shoot it like this"

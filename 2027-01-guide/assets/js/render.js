@@ -27,90 +27,6 @@
   /* Cache video elements by src so language toggling does not interrupt playback */
   var videoCache = {};
 
-  /* Cache Instagram embed containers & lazy script loader state */
-  var igEmbedCache = {};
-  var igScriptStatus = "idle"; /* idle | loading | loaded | error */
-
-  function processInstagramEmbeds() {
-    try {
-      if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === "function") {
-        window.instgrm.Embeds.process();
-      }
-    } catch (e) {
-      /* ignore Instagram embed errors; fallback card stays usable */
-    }
-  }
-
-  function loadInstagramEmbedScriptOnce() {
-    if (igScriptStatus === "loaded") {
-      processInstagramEmbeds();
-      return;
-    }
-    if (igScriptStatus === "loading" || igScriptStatus === "error") return;
-    igScriptStatus = "loading";
-    var s = document.createElement("script");
-    s.src = "https://www.instagram.com/embed.js";
-    s.async = true;
-    s.onload = function () {
-      igScriptStatus = "loaded";
-      processInstagramEmbeds();
-    };
-    s.onerror = function () {
-      igScriptStatus = "error";
-    };
-    document.body.appendChild(s);
-  }
-
-  function getOrCreateInstagramEmbed(url, fallbackPair) {
-    var entry = igEmbedCache[url];
-    if (!entry) {
-      var wrap = el("div", "ig-embed-wrap");
-      var bq = document.createElement("blockquote");
-      bq.className = "instagram-media";
-      bq.setAttribute("data-instgrm-permalink", url);
-      bq.setAttribute("data-instgrm-version", "14");
-      bq.setAttribute("data-instgrm-captioned", "");
-
-      var fbLink = el("a", "ig-fallback-card");
-      fbLink.href = url;
-      var fbLabel = el("span", "ig-fallback-cta", escapeHtml(t(fallbackPair)));
-      fbLink.appendChild(fbLabel);
-      bq.appendChild(fbLink);
-      wrap.appendChild(bq);
-
-      var triggered = false;
-      function triggerLazyLoad() {
-        if (triggered) return;
-        triggered = true;
-        loadInstagramEmbedScriptOnce();
-      }
-
-      if (typeof window.IntersectionObserver === "function") {
-        var obs = new window.IntersectionObserver(
-          function (entries) {
-            for (var i = 0; i < entries.length; i++) {
-              if (entries[i].isIntersecting) {
-                obs.disconnect();
-                triggerLazyLoad();
-                break;
-              }
-            }
-          },
-          { rootMargin: "200px 0px" }
-        );
-        obs.observe(wrap);
-      } else {
-        triggerLazyLoad();
-      }
-
-      entry = { wrap: wrap, fbLabel: fbLabel };
-      igEmbedCache[url] = entry;
-    } else if (entry.fbLabel) {
-      entry.fbLabel.textContent = t(fallbackPair);
-    }
-    return entry.wrap;
-  }
-
   function renderBestSampleBlock(bs) {
     var outer = el("div", "best-sample-section");
 
@@ -132,10 +48,16 @@
       });
       card.appendChild(ul);
     }
-    if (bs.instagramUrl) {
-      var embedBox = el("div", "best-sample-embed");
-      embedBox.appendChild(getOrCreateInstagramEmbed(bs.instagramUrl, bs.fallbackCta));
-      card.appendChild(embedBox);
+    if (bs.videoSrc) {
+      var vWrap = el("div", "best-sample-video");
+      var vGrid = el("div", "video-grid");
+      var vItem = el("div", "video-item");
+      var vEl = getOrCreateVideo(bs.videoSrc);
+      vEl.textContent = t(data.ui.videoUnsupported);
+      vItem.appendChild(vEl);
+      vGrid.appendChild(vItem);
+      vWrap.appendChild(vGrid);
+      card.appendChild(vWrap);
     }
     outer.appendChild(card);
 
