@@ -27,6 +27,162 @@
   /* Cache video elements by src so language toggling does not interrupt playback */
   var videoCache = {};
 
+  /* Cache Instagram embed containers & lazy script loader state */
+  var igEmbedCache = {};
+  var igScriptStatus = "idle"; /* idle | loading | loaded | error */
+
+  function processInstagramEmbeds() {
+    try {
+      if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === "function") {
+        window.instgrm.Embeds.process();
+      }
+    } catch (e) {
+      /* ignore Instagram embed errors; fallback card stays usable */
+    }
+  }
+
+  function loadInstagramEmbedScriptOnce() {
+    if (igScriptStatus === "loaded") {
+      processInstagramEmbeds();
+      return;
+    }
+    if (igScriptStatus === "loading" || igScriptStatus === "error") return;
+    igScriptStatus = "loading";
+    var s = document.createElement("script");
+    s.src = "https://www.instagram.com/embed.js";
+    s.async = true;
+    s.onload = function () {
+      igScriptStatus = "loaded";
+      processInstagramEmbeds();
+    };
+    s.onerror = function () {
+      igScriptStatus = "error";
+    };
+    document.body.appendChild(s);
+  }
+
+  function getOrCreateInstagramEmbed(url, fallbackPair) {
+    var entry = igEmbedCache[url];
+    if (!entry) {
+      var wrap = el("div", "ig-embed-wrap");
+      var bq = document.createElement("blockquote");
+      bq.className = "instagram-media";
+      bq.setAttribute("data-instgrm-permalink", url);
+      bq.setAttribute("data-instgrm-version", "14");
+      bq.setAttribute("data-instgrm-captioned", "");
+
+      var fbLink = el("a", "ig-fallback-card");
+      fbLink.href = url;
+      var fbLabel = el("span", "ig-fallback-cta", escapeHtml(t(fallbackPair)));
+      fbLink.appendChild(fbLabel);
+      bq.appendChild(fbLink);
+      wrap.appendChild(bq);
+
+      var triggered = false;
+      function triggerLazyLoad() {
+        if (triggered) return;
+        triggered = true;
+        loadInstagramEmbedScriptOnce();
+      }
+
+      if (typeof window.IntersectionObserver === "function") {
+        var obs = new window.IntersectionObserver(
+          function (entries) {
+            for (var i = 0; i < entries.length; i++) {
+              if (entries[i].isIntersecting) {
+                obs.disconnect();
+                triggerLazyLoad();
+                break;
+              }
+            }
+          },
+          { rootMargin: "200px 0px" }
+        );
+        obs.observe(wrap);
+      } else {
+        triggerLazyLoad();
+      }
+
+      entry = { wrap: wrap, fbLabel: fbLabel };
+      igEmbedCache[url] = entry;
+    } else if (entry.fbLabel) {
+      entry.fbLabel.textContent = t(fallbackPair);
+    }
+    return entry.wrap;
+  }
+
+  function renderBestSampleBlock(bs) {
+    var outer = el("div", "best-sample-section");
+
+    /* Best Sample Video Card */
+    var card = el("div", "best-sample-card");
+    if (bs.badge) {
+      card.appendChild(el("span", "best-sample-badge", escapeHtml(t(bs.badge))));
+    }
+    if (bs.heading) {
+      card.appendChild(el("h4", "best-sample-heading", escapeHtml(t(bs.heading))));
+    }
+    if (bs.intro) {
+      card.appendChild(el("p", "card-lead", formatInline(bs.intro)));
+    }
+    if (bs.bullets && bs.bullets.length > 0) {
+      var ul = el("ul", "guide-list");
+      bs.bullets.forEach(function (b) {
+        ul.appendChild(el("li", "", formatInline(b)));
+      });
+      card.appendChild(ul);
+    }
+    if (bs.instagramUrl) {
+      var embedBox = el("div", "best-sample-embed");
+      embedBox.appendChild(getOrCreateInstagramEmbed(bs.instagramUrl, bs.fallbackCta));
+      card.appendChild(embedBox);
+    }
+    outer.appendChild(card);
+
+    /* Price Comparison Callout */
+    if (bs.priceComparison) {
+      var pc = bs.priceComparison;
+      var pcBox = el("div", "price-compare-callout");
+      if (pc.title) {
+        pcBox.appendChild(el("h4", "price-compare-title", escapeHtml(t(pc.title))));
+      }
+      var pcUl = el("ul", "guide-list");
+      if (pc.leadBullet) {
+        pcUl.appendChild(el("li", "", formatInline(pc.leadBullet)));
+      }
+      if (pc.compareLinks && pc.compareLinks.length > 0) {
+        var cmpLi = document.createElement("li");
+        if (pc.compareHeading) {
+          cmpLi.appendChild(el("span", "", escapeHtml(t(pc.compareHeading))));
+        }
+        var subUl = el("ul", "guide-sublist");
+        pc.compareLinks.forEach(function (lnk) {
+          var subLi = document.createElement("li");
+          subLi.appendChild(document.createTextNode(lnk.platform + ": "));
+          var a = el("a", "inline-link", escapeHtml(t(lnk.label)));
+          var href = lnk.href || (state.lang === "en" ? lnk.hrefEn : lnk.hrefKo);
+          a.href = href;
+          subLi.appendChild(a);
+          subUl.appendChild(subLi);
+        });
+        cmpLi.appendChild(subUl);
+        pcUl.appendChild(cmpLi);
+      }
+      if (pc.closingBullet) {
+        pcUl.appendChild(el("li", "", formatInline(pc.closingBullet)));
+      }
+      pcBox.appendChild(pcUl);
+      outer.appendChild(pcBox);
+    }
+
+    /* Claim Wording Small Note */
+    if (bs.claimNote) {
+      outer.appendChild(el("div", "claim-wording-note", formatInline(bs.claimNote)));
+    }
+
+    return outer;
+  }
+
   /* ---------- Safe storage helpers ---------- */
   function safeGet(key) {
     try {
@@ -595,6 +751,11 @@
       card.appendChild(pn);
     }
 
+    /* Optional Best Sample Video + Price Comparison + Claim Note (before existing reference videos) */
+    if (sec.bestSample) {
+      card.appendChild(renderBestSampleBlock(sec.bestSample));
+    }
+
     /* Reference Videos */
     if (sec.videos && sec.videos.length > 0) {
       card.appendChild(createVideoBlock(sec.videos, sec.videoNote, sec.videoLayout, sec.videoAlert));
@@ -1017,7 +1178,7 @@
       .concat(topReqItems)
       .concat(category.checklist || [])
       .concat(data.common.checklist || []);
-    var optionalItems = data.common.optionalChecklist || [];
+    var optionalItems = (category.optionalChecklist || []).concat(data.common.optionalChecklist || []);
     var totalReq = requiredItems.length;
 
     function countRequiredChecked() {

@@ -415,6 +415,47 @@ window.GUIDE_CONTENT = {
             ko: "1-3. 밀폐진공용기 & 식기",
             en: "1-3. Vacuum-Seal Airtight Containers & Dishware"
           },
+          bestSample: {
+            badge: {
+              ko: "⭐ 베스트 샘플 영상",
+              en: "⭐ Best sample video"
+            },
+            instagramUrl: "https://www.instagram.com/p/DhRLaDXTHAh/",
+            fallbackCta: {
+              ko: "📺 인스타그램에서 영상 보기",
+              en: "📺 Watch on Instagram"
+            },
+            heading: {
+              ko: "⭐ 베스트 샘플 영상: 이렇게 찍어주세요",
+              en: "⭐ Best sample video: shoot it like this"
+            },
+            intro: {
+              ko: "리빙크리에이터(Living Creator) 제품의 장점을 **눈에 보이게** 잘 보여준 베스트 예시예요. 촬영 전 꼭 참고해 주세요.",
+              en: "A best-practice example of showing Living Creator's product benefits **visually**. Please watch it before you shoot."
+            },
+            bullets: [
+              {
+                ko: "**소재:** 브랜드가 사용하는 **소재의 장점**을 클로즈업으로 보여줘요.",
+                en: "**Material:** Close-ups that show the advantages of the **material** the brand uses."
+              },
+              {
+                ko: "**전자레인지 사용 가능:** 용기째 전자레인지에 데우는 장면을 보여줘요.",
+                en: "**Microwave-safe:** Heating food in the container directly in the microwave."
+              },
+              {
+                ko: "**분리 세척:** 겉 용기에서 **스테인리스 용기를 분리**해 간편하게 세척하는 과정을 보여줘요.",
+                en: "**Detachable for easy washing:** **Removing the stainless steel container** from the outer case and washing it easily."
+              },
+              {
+                ko: "**도시락 활용:** **김밥이 딱 맞게 들어가는 사이즈**처럼, 도시락으로 활용하기 좋은 실제 사용 장면을 보여줘요.",
+                en: "**Lunch-box ready:** Real use, like a **container that fits gimbap perfectly**, perfect for a lunch box."
+              },
+              {
+                ko: "기능을 말로만 설명하지 않고, **하나하나 직접 시연**하는 것이 포인트예요.",
+                en: "The key is to **demonstrate each feature**, not just talk about it."
+              }
+            ]
+          },
           videos: [
             {
               src: "assets/videos/home-kitchen/container-dishware-ref.mp4"
@@ -559,6 +600,15 @@ window.GUIDE_CONTENT = {
           text: {
             ko: "네오플램 제품 특징 5가지를 모두 화면으로 보여줬나요?",
             en: "Did you show all 5 Neoflam product features visually on screen?"
+          }
+        }
+      ],
+      optionalChecklist: [
+        {
+          id: "hk-opt-best-sample",
+          text: {
+            ko: "[해당 시] 밀폐용기·식기 제품이라면 베스트 샘플 영상을 참고했나요?",
+            en: "[If applicable] For containers and dishware, did you watch the best sample video?"
           }
         }
       ]
@@ -880,6 +930,76 @@ window.GUIDE_CONTENT = {
               en: "Shop U.S.-shipped EPAIS products"
             }
           },
+          bestSample: {
+            badge: {
+              ko: "⭐ 베스트 샘플 영상",
+              en: "⭐ Best sample video"
+            },
+            instagramUrl: "https://www.instagram.com/p/DhkDSByP2eK/",
+            fallbackCta: {
+              ko: "📺 인스타그램에서 영상 보기",
+              en: "📺 Watch on Instagram"
+            },
+            heading: {
+              ko: "⭐ 베스트 샘플 영상: 이렇게 찍어주세요",
+              en: "⭐ Best sample video: shoot it like this"
+            },
+            intro: {
+              ko: "이 영상은 **제품의 장점을 눈에 보이게** 잘 보여준 베스트 예시예요. 촬영 전 꼭 참고해 주세요.",
+              en: "This video is a best-practice example of **showing the product's benefits visually**. Please watch it before you shoot."
+            },
+            bullets: [
+              {
+                ko: "**사용감:** 바를 때 어떤 느낌인지(쿨링감, 제형, 떡지지 않는 마무리)를 실제 사용 장면으로 보여줘요.",
+                en: "**How it feels:** Shows what it's like to apply (cooling feel, texture, non-greasy finish) through real use."
+              },
+              {
+                ko: "**베네핏:** 꾸준히 사용했을 때 얻을 수 있는 변화(**풍성해 보이는 볼륨, 뿌리 볼륨, 두피 영양**)를 사용 전·후로 보여줘요.",
+                en: "**Benefits:** Shows the change you can see with regular use (**fuller-looking volume, root lift, scalp nourishment**) with a before & after."
+              },
+              {
+                ko: "**가격 경쟁력:** **Amazon과 비교했을 때 YAMI가 더 저렴하다**는 점을 강조해요.",
+                en: "**Price advantage:** Highlights that **YAMI is cheaper than Amazon**."
+              }
+            ],
+            priceComparison: {
+              title: {
+                ko: "💡 Amazon과 가격을 비교할 때는 '묶음 가격'끼리 비교해 주세요",
+                en: "💡 When comparing with Amazon, compare bundle prices"
+              },
+              leadBullet: {
+                ko: "EPAIS는 **묶음(번들) 상품의 가격 혜택이 더 커요.** 단품끼리 비교하지 말고, **3개 묶음 가격끼리** 비교해 주세요.",
+                en: "EPAIS bundles offer **bigger savings**. Don't compare single items; compare the **3-pack prices**."
+              },
+              compareHeading: {
+                ko: "비교 기준 상품:",
+                en: "Products to compare:"
+              },
+              compareLinks: [
+                {
+                  platform: "YAMI",
+                  label: {
+                    ko: "EPAIS 두피 강화 앰플 5.07 fl oz × 3개 세트",
+                    en: "EPAIS Scalp Boosting Ampoule 5.07 fl oz × 3"
+                  },
+                  hrefKo: "https://www.yami.com/us/ko/p/scalp-boosting-ampoule-5-07-fl-oz-3-3-packs-deep-nourishing-cooling-soothing/1190165171",
+                  hrefEn: "https://www.yami.com/us/en/p/scalp-boosting-ampoule-5-07-fl-oz-3-3-packs-deep-nourishing-cooling-soothing/1190165171"
+                },
+                {
+                  platform: "Amazon",
+                  label: {
+                    ko: "EPAIS PDRN Scalp Serum, pack of 3",
+                    en: "EPAIS PDRN Scalp Serum, pack of 3"
+                  },
+                  href: "https://www.amazon.com/dp/B0H8PDWTJF"
+                }
+              ],
+              closingBullet: {
+                ko: "가격은 바뀔 수 있으니, **촬영 당일 두 사이트의 실제 가격을 확인**한 뒤 언급해 주세요.",
+                en: "Prices change, so **check both sites' actual prices on the day you shoot** before mentioning them."
+              }
+            }
+          },
           videoLayout: "stack",
           videos: [
             {
@@ -1006,6 +1126,22 @@ window.GUIDE_CONTENT = {
           text: {
             ko: "제품을 실제로 사용하는 장면(감고 → 바르고 → 말리고 → 빗질)을 담았나요?",
             en: "Did you film yourself actually using it (wash → apply → dry → brush)?"
+          }
+        },
+        {
+          id: "bpc-chk-best-sample",
+          text: {
+            ko: "베스트 샘플 영상을 참고했나요?",
+            en: "Did you watch the best sample video?"
+          }
+        }
+      ],
+      optionalChecklist: [
+        {
+          id: "bpc-chk-amazon-bundle",
+          text: {
+            ko: "[해당 시] (Amazon 가격 비교 시) 3개 묶음 가격끼리 비교했나요?",
+            en: "[If applicable] (If comparing with Amazon) Did you compare 3-pack prices?"
           }
         }
       ]
